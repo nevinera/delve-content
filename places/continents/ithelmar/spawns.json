@@ -25914,7 +25914,8 @@
         12,
         12
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhodile1"
     },
     {
       "id": "nhvarn01",
@@ -25931,7 +25932,8 @@
         9,
         9
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhvarn01"
     },
     {
       "id": "nhpike01",
@@ -25952,7 +25954,8 @@
         14,
         14
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhpike01"
     },
     {
       "id": "nhjory01",
@@ -25969,7 +25972,8 @@
         10,
         10
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhjory01"
     },
     {
       "id": "nhberti1",
@@ -25986,7 +25990,8 @@
         12,
         12
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhberti1"
     },
     {
       "id": "nhhetti1",
@@ -26002,7 +26007,8 @@
         8,
         8
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhhetti1"
     },
     {
       "id": "nhcrake1",
@@ -26053,7 +26059,8 @@
         9,
         9
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhcrake1"
     },
     {
       "id": "bfgarow1",
@@ -26198,7 +26205,8 @@
         9,
         9
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "bftilda1"
     },
     {
       "id": "bfedric1",
@@ -26330,7 +26338,8 @@
         9,
         9
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "bfjessa1"
     },
     {
       "id": "bfmili01",

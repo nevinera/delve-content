@@ -1,0 +1,64 @@
+{
+  "id": "nhodile1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Reeve Marchbank. If you have business with the Council, I will hear it. If you have a complaint against the Council, I will hear that too. I hear a great many.",
+      "choices": [
+        {
+          "text": "What does a reeve do?",
+          "next": "reeve"
+        },
+        {
+          "text": "Why was the statue pulled down?",
+          "next": "statue"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "reeve": {
+      "text": "I keep the true measure, the Council's peace and its accounts, in that order. The revolution promised fair weight to every farm. Someone must see that it is kept.",
+      "choices": [
+        {
+          "text": "Someone must.",
+          "next": "hello"
+        }
+      ]
+    },
+    "statue": {
+      "text": "Because the town wanted it down, the night the Council came. I did not stop them. I would not stop them now. I would not have done it either.",
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
+    },
+    "moved": {
+      "text": "Varn has gone to the Abbey. The measure is true again. I have written to the Council of the wagons to Tennely Hall, in my own hand, and I am waiting to learn whether that was brave or merely foolish.",
+      "choices": [
+        {
+          "text": "What does a reeve do?",
+          "next": "reeve"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "moved",
+      "when": {
+        "finished": [
+          "bfvarn01"
+        ]
+      }
+    }
+  ]
+}

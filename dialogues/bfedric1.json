@@ -14,8 +14,21 @@
           "do": "train"
         },
         {
+          "text": "Anything new?",
+          "next": "gossip"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
+        }
+      ]
+    },
+    "gossip": {
+      "text": "Mm. The militia wants every coat let out. Half the men gone, and the half that stayed eat for two. Not that I'd say so to the sergeant.",
+      "choices": [
+        {
+          "text": "Your secret's safe.",
+          "next": "hello"
         }
       ]
     }

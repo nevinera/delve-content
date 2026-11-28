@@ -14,8 +14,21 @@
           "do": "home"
         },
         {
+          "text": "What's the news, Moll?",
+          "next": "news"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
+        }
+      ]
+    },
+    "news": {
+      "text": "Oh, sweetheart. Varn Ostrey eats alone in that corner every night and jumps when the door goes. The loggers say the elves are shooting at them. And the sergeant's had no sleep since the levy. Not that I listen.",
+      "choices": [
+        {
+          "text": "Not at all.",
+          "next": "hello"
         }
       ]
     }

@@ -1,0 +1,32 @@
+{
+  "id": "bftilda1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Rope, packs, thread, vials. Coin first, goods after. No credit. Not even for Wakers.",
+      "choices": [
+        {
+          "text": "Show me your goods.",
+          "do": "vendor"
+        },
+        {
+          "text": "How's trade?",
+          "next": "trade"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "trade": {
+      "text": "Better than under the Tennelys. Council pays its bills. Mostly. Four, five, six. Sorry, counting.",
+      "choices": [
+        {
+          "text": "Carry on.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

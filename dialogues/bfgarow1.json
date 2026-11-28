@@ -14,8 +14,21 @@
           "do": "train"
         },
         {
+          "text": "Busy?",
+          "next": "busy"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
+        }
+      ]
+    },
+    "busy": {
+      "text": "Horses. Militia. Wakers. Gap takes the good iron. I make do. Iron. Doesn't. Argue.",
+      "choices": [
+        {
+          "text": "Fair enough.",
+          "next": "hello"
         }
       ]
     }

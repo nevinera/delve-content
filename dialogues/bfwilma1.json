@@ -14,8 +14,21 @@
           "do": "train"
         },
         {
+          "text": "Where do your herbs come from?",
+          "next": "herbs"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
+        }
+      ]
+    },
+    "herbs": {
+      "text": "Sniff. The Abbey, mostly. Nell Sallow's garden. Good woman, good sage. Better than anything that grows in Brightford's ditches.",
+      "choices": [
+        {
+          "text": "I'll tell her.",
+          "next": "hello"
         }
       ]
     }

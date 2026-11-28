@@ -1,0 +1,47 @@
+{
+  "id": "nhvarn01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Sorry, sorry, I'm in the middle of... Forty-one sacks, less the tenth, four point one... You're not from the Council? You're not. Good. Not good. Sorry. Was there something?",
+      "choices": [
+        {
+          "text": "What are you working on?",
+          "next": "figures"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "figures": {
+      "text": "The tithe. Every farm, every sack, every ounce, all in the ledger, all exactly as the scales say. I'm very careful. Nobody can say I'm not careful. Has somebody said I'm not careful?",
+      "choices": [
+        {
+          "text": "Nobody's said so.",
+          "next": "hello"
+        }
+      ]
+    },
+    "moved": {
+      "text": "I'm packing. The Abbey's books! Duvane says their barrels agree to the barrel. Imagine that. I've never been anywhere where things agree. Sorry. Thank you. Sorry.",
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "moved",
+      "when": {
+        "finished": [
+          "bfvarn01"
+        ]
+      }
+    }
+  ]
+}

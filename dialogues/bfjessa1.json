@@ -1,0 +1,32 @@
+{
+  "id": "bfjessa1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Jerkins! Boots! Bows! Best hide this side of the crags, and cheaper than you'll find over them!",
+      "choices": [
+        {
+          "text": "Let me see.",
+          "do": "vendor"
+        },
+        {
+          "text": "Who makes it all?",
+          "next": "brother"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "brother": {
+      "text": "My brother, up in the hills. Won't come to town. Hates people. I love people! I sell to them!",
+      "choices": [
+        {
+          "text": "Good arrangement.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

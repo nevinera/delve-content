@@ -1,0 +1,64 @@
+{
+  "id": "nhjory01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Ah, a visitor! I'd stand, but I've been asked to stay put. Pull up a bit of floor. Jory Venn, Greycoat, robber of no carts whatever.",
+      "choices": [
+        {
+          "text": "Did you do it?",
+          "next": "did"
+        },
+        {
+          "text": "Do you need anything?",
+          "next": "need"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "did": {
+      "text": "Rob a cart? On the north road? With my knees? I was in Hallam's barn with a cider in each hand, and old Tobin will tell you so, if anyone asks him. Nobody asks him.",
+      "choices": [
+        {
+          "text": "I'll keep it in mind.",
+          "next": "hello"
+        }
+      ]
+    },
+    "need": {
+      "text": "A key. Failing that, a blanket. Failing that, Bertil, who brings both stories and bread. He's late. He's always late.",
+      "choices": [
+        {
+          "text": "I'll tell him.",
+          "next": "hello"
+        }
+      ]
+    },
+    "sent": {
+      "text": "Did Hale read it? Good. Then somebody up there knows, and I can sit in here a bit longer without going mad. Mostly.",
+      "choices": [
+        {
+          "text": "Do you need anything?",
+          "next": "need"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "sent",
+      "when": {
+        "finished": [
+          "bfjory02"
+        ]
+      }
+    }
+  ]
+}
