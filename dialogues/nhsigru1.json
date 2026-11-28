@@ -1,0 +1,55 @@
+{
+  "id": "nhsigru1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Sigrun. I herd. You want something, ask.",
+      "choices": [
+        {
+          "text": "What do you sell?",
+          "do": "vendor"
+        },
+        {
+          "text": "Why do the farmers dislike you?",
+          "next": "farmers"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "farmers": {
+      "text": "My herd eats grass. They say it's their grass. I say grass grows. We both lose calves to the same wolves. That should count for something.",
+      "choices": [
+        {
+          "text": "It should.",
+          "next": "hello"
+        }
+      ]
+    },
+    "shared": {
+      "text": "The meadow's sung shared. The farmers heard it at Hild's. One bought me a drink. One. That's a start.",
+      "choices": [
+        {
+          "text": "What do you sell?",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "shared",
+      "when": {
+        "finished": [
+          "ngsaga01"
+        ]
+      }
+    }
+  ]
+}

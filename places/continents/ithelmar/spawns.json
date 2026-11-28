@@ -27021,7 +27021,8 @@
         11,
         11
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhsigru1"
     },
     {
       "id": "nharnbj1",
@@ -27038,7 +27039,8 @@
         10,
         10
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nharnbj1"
     },
     {
       "id": "nghild01",
