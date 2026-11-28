@@ -14,10 +14,75 @@
           "do": "home"
         },
         {
+          "text": "Why bar the door?",
+          "next": "door"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "door": {
+      "text": "Because the dead walk up the beach at night, and they don't knock. Pass me that float. No, the cork one.",
+      "choices": [
+        {
+          "text": "Here.",
+          "next": "hello"
+        }
+      ]
+    },
+    "knows": {
+      "text": "I know whose hand that is. Don't say it. Bed and bowl, if you want them.",
+      "choices": [
+        {
+          "text": "What have you got to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'll stay here.",
+          "do": "home"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "home": {
+      "text": "Corwin's mending nets. Badly, but he's mending them. Sit down. You eat free here, I said so.",
+      "choices": [
+        {
+          "text": "What have you got to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'll stay here.",
+          "do": "home"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
         }
       ]
     }
-  }
+  },
+  "openings": [
+    {
+      "line": "home",
+      "when": {
+        "finished": [
+          "wrcorwn1"
+        ]
+      }
+    },
+    {
+      "line": "knows",
+      "when": {
+        "finished": [
+          "wrcave01"
+        ]
+      }
+    }
+  ]
 }
