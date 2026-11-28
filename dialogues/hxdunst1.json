@@ -1,0 +1,32 @@
+{
+  "id": "hxdunst1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Ash for shafts. Elm for hubs. What's yours?",
+      "choices": [
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "What do you make?",
+          "next": "wood"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "wood": {
+      "text": "Wheels. Ploughs. Mend what the Hallams break. Good oak's gone for the gap's palisades. Make do with elm.",
+      "choices": [
+        {
+          "text": "Right.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

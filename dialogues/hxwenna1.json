@@ -1,0 +1,85 @@
+{
+  "id": "hxwenna1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You're welcome at the cross if you'll work. Most who stop here do. The rest don't stop long.",
+      "choices": [
+        {
+          "text": "Why are you short?",
+          "next": "short"
+        },
+        {
+          "text": "Where's the shrine's bell?",
+          "next": "bell"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "short": {
+      "text": "We aren't. The Council says we are. Their measure says a sack is more than a sack. I can't prove it. Yet.",
+      "choices": [
+        {
+          "text": "Yet.",
+          "next": "hello"
+        }
+      ]
+    },
+    "bell": {
+      "text": "The militia took it for scrap for the gap. Iron is iron, they said. Grandfather hasn't forgiven them. Nor have I. I'm only quieter about it.",
+      "choices": [
+        {
+          "text": "I'm sorry.",
+          "next": "hello"
+        }
+      ]
+    },
+    "weighed": {
+      "text": "Full sacks, and you saw them weighed. That's one stranger's word beside mine. It's more than I had.",
+      "choices": [
+        {
+          "text": "Where's the shrine's bell?",
+          "next": "bell"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "true": {
+      "text": "The reeve sent word. The measure was false, Varn's moved, and our cart's struck off. I said it was wrong. It's better to have it said by someone else.",
+      "choices": [
+        {
+          "text": "Where's the shrine's bell?",
+          "next": "bell"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "true",
+      "when": {
+        "finished": [
+          "bfvarn01"
+        ]
+      }
+    },
+    {
+      "line": "weighed",
+      "when": {
+        "finished": [
+          "hcsacks1"
+        ]
+      }
+    }
+  ]
+}

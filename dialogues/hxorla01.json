@@ -1,0 +1,32 @@
+{
+  "id": "hxorla01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mm. Something's moving up on the rise. Not you, though. What do you want?",
+      "choices": [
+        {
+          "text": "Teach me to skin.",
+          "do": "train"
+        },
+        {
+          "text": "What do you hunt?",
+          "next": "hunt"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "hunt": {
+      "text": "Whatever the boars leave. Hares, deer, now and then a fox that's been at the Abbey's hens. Skin it, eat it, sell the hide. Nobody's tithed a hare yet.",
+      "choices": [
+        {
+          "text": "Good hunting.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

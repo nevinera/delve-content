@@ -1,0 +1,105 @@
+{
+  "id": "nhtobin1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Sit down, sit down. In the old lord's day a stranger at the cross got a cup before he got a question. I'll give you the cup. The questions I've forgotten.",
+      "choices": [
+        {
+          "text": "Teach me to cook.",
+          "do": "train"
+        },
+        {
+          "text": "Tell me about the old lord.",
+          "next": "lord"
+        },
+        {
+          "text": "What's in the cider?",
+          "next": "cider"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "lord": {
+      "text": "Lord Tennely? Fair man. Big laugh. Rode through here every harvest and stood the whole cross a barrel. His luck came out of the ground, they said. Don't ask me what that means. My father said it, and he'd had a barrel. Where was I? The barrel.",
+      "choices": [
+        {
+          "text": "The barrel.",
+          "next": "hello"
+        }
+      ]
+    },
+    "cider": {
+      "text": "Hedge apples, rain, patience, and a thing my grandmother did with the cask that I'll take to my grave. And no tithe. The Council never asks, and I never tell them.",
+      "choices": [
+        {
+          "text": "Your secret's safe.",
+          "next": "hello"
+        }
+      ]
+    },
+    "grey": {
+      "text": "Ah, you. Seen any more grey wool on the hedges? No? Nor have I. Funny, that. Sit down.",
+      "choices": [
+        {
+          "text": "Teach me to cook.",
+          "do": "train"
+        },
+        {
+          "text": "Tell me about the old lord.",
+          "next": "lord"
+        },
+        {
+          "text": "What's in the cider?",
+          "next": "cider"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "bell": {
+      "text": "Hear that? No, you don't, I rang it this morning. Gently, mind. First time since the old lord's wedding there's been a bell on that shrine and a Hallam alive to ring it.",
+      "choices": [
+        {
+          "text": "Teach me to cook.",
+          "do": "train"
+        },
+        {
+          "text": "Tell me about the old lord.",
+          "next": "lord"
+        },
+        {
+          "text": "What's in the cider?",
+          "next": "cider"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "bell",
+      "when": {
+        "finished": [
+          "bfbell02"
+        ]
+      }
+    },
+    {
+      "line": "grey",
+      "when": {
+        "finished": [
+          "hcgrain1"
+        ]
+      }
+    }
+  ]
+}

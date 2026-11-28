@@ -25762,7 +25762,8 @@
         7,
         7
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "hxwenna1"
     },
     {
       "id": "nhtobin1",
@@ -25783,7 +25784,8 @@
         6,
         6
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhtobin1"
     },
     {
       "id": "hxdunst1",
@@ -25834,7 +25836,8 @@
         7,
         7
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "hxdunst1"
     },
     {
       "id": "hxorla01",
@@ -25855,7 +25858,8 @@
         7,
         7
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "hxorla01"
     },
     {
       "id": "nhmoll01",
@@ -26379,7 +26383,8 @@
         8,
         8
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "hxbryn01"
     },
     {
       "id": "hxmaud01",
@@ -26400,7 +26405,8 @@
         9,
         9
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "hxmaud01"
     },
     {
       "id": "wrmarra1",

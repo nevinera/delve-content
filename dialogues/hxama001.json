@@ -14,10 +14,50 @@
           "do": "home"
         },
         {
+          "text": "Any news?",
+          "next": "news"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "news": {
+      "text": "News? You're asking me? Well. Someone leaves grain on the Hallams' step, and nobody asks who. Would you ask? Would I? I would, wouldn't I. More stew?",
+      "choices": [
+        {
+          "text": "Maybe later.",
+          "next": "hello"
+        }
+      ]
+    },
+    "slade": {
+      "text": "Back again! Is it true, about the robber in the hills? Slade? Did you see him? Did he yield, or did you have to... no, don't tell me. Tell me. Sit down first.",
+      "choices": [
+        {
+          "text": "What have you got to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like a bed here.",
+          "do": "home"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
         }
       ]
     }
-  }
+  },
+  "openings": [
+    {
+      "line": "slade",
+      "when": {
+        "finished": [
+          "thslade1"
+        ]
+      }
+    }
+  ]
 }

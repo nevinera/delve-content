@@ -1,0 +1,32 @@
+{
+  "id": "hxmaud01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You're pale. Eat something. And don't pick the hemlock in the ditch, it looks like parsley and it isn't. Now. What is it?",
+      "choices": [
+        {
+          "text": "Teach me about herbs.",
+          "do": "train"
+        },
+        {
+          "text": "What grows round here?",
+          "next": "hedges"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "hedges": {
+      "text": "Chamomile on the field edges, burdock under the hedges, and nettles everywhere, which you'll thank me for when you've a cough. Sit down. You're still pale.",
+      "choices": [
+        {
+          "text": "Thank you, Gran.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

@@ -6,6 +6,10 @@
       "text": "Mind the comfrey. No, that's tansy, mind it too. Hello! Did you want something, or are you just lost? Everyone's a bit lost here.",
       "choices": [
         {
+          "text": "Teach me about herbs.",
+          "do": "train"
+        },
+        {
           "text": "What are you making?",
           "next": "making"
         },
@@ -40,6 +44,10 @@
     "slept": {
       "text": "You're up! Head clear? The valerian does that, a bit of fog for an hour. Sit on the bench if you like. Not on the chamomile.",
       "choices": [
+        {
+          "text": "Teach me about herbs.",
+          "do": "train"
+        },
         {
           "text": "What are you making?",
           "next": "making"

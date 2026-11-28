@@ -1,0 +1,32 @@
+{
+  "id": "hxbryn01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Hello! You've got the arms for a pick. Not a good pick, ha! An ordinary one. Sorry. That was better in my head.",
+      "choices": [
+        {
+          "text": "Teach me to mine.",
+          "do": "train"
+        },
+        {
+          "text": "What do you dig?",
+          "next": "dig"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "dig": {
+      "text": "Stone and a bit of iron, out of the bank by the stream. Dunstan says it's poor iron. I say it's iron. Ha! He doesn't laugh either.",
+      "choices": [
+        {
+          "text": "I laughed.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}
