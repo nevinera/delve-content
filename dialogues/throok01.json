@@ -1,0 +1,64 @@
+{
+  "id": "throok01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You're a long way off the road. May I ask who sent you, before I ask anything else?",
+      "choices": [
+        {
+          "text": "Who are you?",
+          "next": "who"
+        },
+        {
+          "text": "Who are the Greycoats?",
+          "next": "grey"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "who": {
+      "text": "Elsbet Rook. A captain, once, of men who kept the roads. Now I keep a burned lodge and a few friends. That's enough about me, I think.",
+      "choices": [
+        {
+          "text": "For now.",
+          "next": "hello"
+        }
+      ]
+    },
+    "grey": {
+      "text": "The old lord's guard. Grey because alder dye was cheap and didn't show mud. We kept the roads. Now we keep out of sight, and someone else robs the roads in our coats.",
+      "choices": [
+        {
+          "text": "Not for long.",
+          "next": "hello"
+        }
+      ]
+    },
+    "kept": {
+      "text": "You still have it? Good. Don't tell me where. I'd rather not know. Wystan and I stood a watch together, years ago. Tell him the lodge still stands. Mostly.",
+      "choices": [
+        {
+          "text": "Who are the Greycoats?",
+          "next": "grey"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "kept",
+      "when": {
+        "finished": [
+          "thlodge1"
+        ]
+      }
+    }
+  ]
+}

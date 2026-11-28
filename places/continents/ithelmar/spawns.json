@@ -26722,7 +26722,8 @@
         14,
         14
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhhale01"
     },
     {
       "id": "thbram01",
@@ -26830,7 +26831,8 @@
         11,
         11
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "thrafe01"
     },
     {
       "id": "thlies01",
@@ -27673,7 +27675,8 @@
         12,
         12
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "throok01"
     },
     {
       "id": "thgrey01",

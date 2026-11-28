@@ -14,8 +14,21 @@
           "do": "home"
         },
         {
+          "text": "Busy road?",
+          "next": "road"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
+        }
+      ]
+    },
+    "road": {
+      "text": "Wagons up full, wagons down empty. The wagoners talk, and I listen. The grey mare spooks at wolves before anyone hears them. I groomed her mother, in the old lord's day.",
+      "choices": [
+        {
+          "text": "Good horse.",
+          "next": "hello"
         }
       ]
     }

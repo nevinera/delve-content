@@ -14,8 +14,21 @@
           "do": "train"
         },
         {
+          "text": "Who laid them?",
+          "next": "wards"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
+        }
+      ]
+    },
+    "wards": {
+      "text": "Not the Tennelys. They only kept them. I kept the Tennelys' books, and in forty years there is no line for their making. Note that down, if you like. I did.",
+      "choices": [
+        {
+          "text": "Strange.",
+          "next": "hello"
         }
       ]
     }
