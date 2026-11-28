@@ -14,8 +14,21 @@
           "do": "home"
         },
         {
+          "text": "How do you feed them all?",
+          "next": "feed"
+        },
+        {
           "text": "Goodbye.",
           "do": "close"
+        }
+      ]
+    },
+    "feed": {
+      "text": "OI! DELL! THE BARLEY! ...Sorry, love. Barley, onions, whatever the hunters bring, and a great deal of salt. Loggers'll eat a boot if it's hot. I've seen it.",
+      "choices": [
+        {
+          "text": "I believe you.",
+          "next": "hello"
         }
       ]
     }

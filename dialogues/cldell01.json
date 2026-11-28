@@ -1,0 +1,32 @@
+{
+  "id": "cldell01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Rope, four. Sacks, eleven. Whetstones, six. Six. You buying, or mending? Coin, mind. Not the Council's tally.",
+      "choices": [
+        {
+          "text": "Show me what you've got.",
+          "do": "vendor"
+        },
+        {
+          "text": "Why count twice?",
+          "next": "count"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "count": {
+      "text": "Because the Council counts once, and the Council's always short. One, two... it's easier if you don't talk.",
+      "choices": [
+        {
+          "text": "Sorry.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

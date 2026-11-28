@@ -26535,7 +26535,8 @@
         12,
         12
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhtarra1"
     },
     {
       "id": "clnan001",
@@ -26625,7 +26626,8 @@
         9,
         9
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "cldell01"
     },
     {
       "id": "clossie1",
@@ -27575,7 +27577,8 @@
         12,
         12
       ],
-      "respawn": 300
+      "respawn": 300,
+      "dialogue": "nhithri1"
     },
     {
       "id": "mobnlh9w",
