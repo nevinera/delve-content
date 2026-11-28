@@ -4890,6 +4890,39 @@
    "thickness": 1,
    "surface": "logs",
    "road": "roadg7vm"
+  },
+  {
+   "id": "slab310q",
+   "at": [
+    9243.601,
+    27.3,
+    18816.644
+   ],
+   "turn": [
+    91.03,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     0,
+     0
+    ],
+    [
+     55.609,
+     0
+    ],
+    [
+     55.609,
+     16
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "thickness": 2,
+   "surface": "floorboards"
   }
  ],
  "structures": [
