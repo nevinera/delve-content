@@ -1197,7 +1197,8 @@
           {
             "item": "heartland/hcgbk001"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -1414,7 +1415,8 @@
           {
             "item": "heartland/bfgha003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -1483,7 +1485,8 @@
           {
             "item": "heartland/bfgfi001"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -1620,7 +1623,10 @@
           "bring": "heartland/bfmesg01",
           "count": 1
         }
-      ]
+      ],
+      "rewards": {
+        "xpScale": 0.5
+      }
     },
     {
       "id": "bfguard1",
@@ -1645,7 +1651,10 @@
           "talk": "nhhale01",
           "text": "Report to Captain Hale"
         }
-      ]
+      ],
+      "rewards": {
+        "xpScale": 0.5
+      }
     },
     {
       "id": "bfeels01",
@@ -1713,7 +1722,8 @@
           {
             "item": "heartland/bfgft003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -1754,7 +1764,8 @@
           {
             "item": "heartland/bfgwr003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -1912,7 +1923,10 @@
             }
           ]
         }
-      ]
+      ],
+      "rewards": {
+        "xpScale": 0.5
+      }
     },
     {
       "id": "bfbell02",
@@ -1954,7 +1968,8 @@
           {
             "item": "heartland/bfghe003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -1977,7 +1992,10 @@
           "talk": "nhtarra1",
           "text": "Talk to Foreman Gus Tarrant"
         }
-      ]
+      ],
+      "rewards": {
+        "xpScale": 0.5
+      }
     },
     {
       "id": "bfshell1",
@@ -2025,7 +2043,10 @@
             }
           ]
         }
-      ]
+      ],
+      "rewards": {
+        "xpScale": 0.5
+      }
     },
     {
       "id": "bftoads1",
@@ -2046,7 +2067,10 @@
           "kill": "stock/giant-toad",
           "count": 8
         }
-      ]
+      ],
+      "rewards": {
+        "xpScale": 0.5
+      }
     },
     {
       "id": "csdigs01",
@@ -2250,7 +2274,10 @@
           "text": "The deepest tunnel's end",
           "doneText": "The tunnel ends at a fall of fresh rock. Cold, wet air comes through the gaps, smelling of deep water. You put your ear to the stones. Far behind them, something is singing, one long low note, and then another."
         }
-      ]
+      ],
+      "rewards": {
+        "xpScale": 0.5
+      }
     },
     {
       "id": "csarrow1",
@@ -2331,7 +2358,10 @@
             }
           ]
         }
-      ]
+      ],
+      "rewards": {
+        "xpScale": 0.5
+      }
     },
     {
       "id": "csanswe1",
@@ -2528,7 +2558,8 @@
           {
             "item": "heartland/csgwa003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -2666,7 +2697,8 @@
           {
             "item": "heartland/csgbk002"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -2701,7 +2733,8 @@
           {
             "item": "heartland/thgft003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -3181,7 +3214,8 @@
           {
             "item": "heartland/ngbac001"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -3313,7 +3347,8 @@
           {
             "item": "heartland/ngnec001"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -3352,7 +3387,8 @@
           {
             "item": "heartland/ngwri003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -3377,7 +3413,8 @@
           {
             "item": "heartland/ngfin001"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -3420,7 +3457,8 @@
           {
             "item": "heartland/ngwea003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -3460,7 +3498,8 @@
           {
             "item": "heartland/ngwai003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     },
     {
@@ -3601,7 +3640,8 @@
           {
             "item": "heartland/nghan003"
           }
-        ]
+        ],
+        "xpScale": 0.5
       }
     }
   ]
