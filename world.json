@@ -107,5 +107,11 @@
   ],
   "itemCollections": {
     "heartland": "items/heartland.json"
-  }
+  },
+  "stockClasses": [
+    "stock/knight",
+    "stock/cleric",
+    "stock/monk",
+    "stock/druid"
+  ]
 }
