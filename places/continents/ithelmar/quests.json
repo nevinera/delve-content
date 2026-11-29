@@ -38,7 +38,10 @@
           "id": "foxes",
           "kill": "nhfox001",
           "count": 6,
-          "area": "nhca0001"
+          "area": "nhca0001",
+          "mapAreas": [
+            "nhca0001"
+          ]
         }
       ]
     },
@@ -68,6 +71,9 @@
               "pool": "rushes",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            "pool:rushes"
           ]
         }
       ],
@@ -212,6 +218,9 @@
               "area": "nhca0002",
               "chance": 0.6
             }
+          ],
+          "mapAreas": [
+            "nhca0002"
           ]
         }
       ],
@@ -256,6 +265,9 @@
               "pool": "dreamroot",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            "pool:dreamroot"
           ]
         }
       ],
@@ -392,7 +404,10 @@
           ],
           "count": 1,
           "text": "Slept on the stone by the falls pool",
-          "doneText": "You lie down on the cold stone and drink. The draught tastes of rain. Water closes over you, and you're falling, slowly, through a dark that glows. Far below, something is listening. Then the falls are loud, and you're awake, wet with spray."
+          "doneText": "You lie down on the cold stone and drink. The draught tastes of rain. Water closes over you, and you're falling, slowly, through a dark that glows. Far below, something is listening. Then the falls are loud, and you're awake, wet with spray.",
+          "mapAreas": [
+            "pool:stone"
+          ]
         }
       ],
       "objectPools": [
@@ -484,17 +499,125 @@
         {
           "id": "barrels",
           "use": "objc5rgh",
-          "text": "Barrel stack counted"
+          "text": "Barrel stack counted",
+          "mapAreas": [
+            [
+              [
+                14860,
+                21920
+              ],
+              [
+                14851,
+                21941
+              ],
+              [
+                14830,
+                21950
+              ],
+              [
+                14809,
+                21941
+              ],
+              [
+                14800,
+                21920
+              ],
+              [
+                14809,
+                21899
+              ],
+              [
+                14830,
+                21890
+              ],
+              [
+                14851,
+                21899
+              ]
+            ]
+          ]
         },
         {
           "id": "crates",
           "use": "obj9ly34",
-          "text": "Crate stack counted"
+          "text": "Crate stack counted",
+          "mapAreas": [
+            [
+              [
+                14850,
+                21929
+              ],
+              [
+                14841,
+                21950
+              ],
+              [
+                14820,
+                21959
+              ],
+              [
+                14799,
+                21950
+              ],
+              [
+                14790,
+                21929
+              ],
+              [
+                14799,
+                21908
+              ],
+              [
+                14820,
+                21899
+              ],
+              [
+                14841,
+                21908
+              ]
+            ]
+          ]
         },
         {
           "id": "big",
           "use": "objh1qre",
-          "text": "Large crate counted, up the tower"
+          "text": "Large crate counted, up the tower",
+          "mapAreas": [
+            [
+              [
+                14848,
+                21916
+              ],
+              [
+                14839,
+                21937
+              ],
+              [
+                14818,
+                21946
+              ],
+              [
+                14797,
+                21937
+              ],
+              [
+                14788,
+                21916
+              ],
+              [
+                14797,
+                21895
+              ],
+              [
+                14818,
+                21886
+              ],
+              [
+                14839,
+                21895
+              ]
+            ]
+          ]
         }
       ]
     },
@@ -556,6 +679,9 @@
               "area": "nhca0003",
               "chance": 0.8
             }
+          ],
+          "mapAreas": [
+            "nhca0003"
           ]
         }
       ],
@@ -600,6 +726,9 @@
               "area": "nhca0004",
               "chance": 0.6
             }
+          ],
+          "mapAreas": [
+            "nhca0004"
           ]
         }
       ]
@@ -625,7 +754,10 @@
           "id": "chief",
           "kill": "nhtallo1",
           "count": 1,
-          "area": "nhburrow"
+          "area": "nhburrow",
+          "mapAreas": [
+            "nhburrow"
+          ]
         },
         {
           "id": "lantern",
@@ -636,6 +768,42 @@
               "creature": "nhtallo1",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                15140,
+                21430
+              ],
+              [
+                15131,
+                21451
+              ],
+              [
+                15110,
+                21460
+              ],
+              [
+                15089,
+                21451
+              ],
+              [
+                15080,
+                21430
+              ],
+              [
+                15089,
+                21409
+              ],
+              [
+                15110,
+                21400
+              ],
+              [
+                15131,
+                21409
+              ]
+            ]
           ]
         }
       ],
@@ -701,7 +869,10 @@
           "id": "rats",
           "kill": "hcrat001",
           "count": 8,
-          "area": "nhca0005"
+          "area": "nhca0005",
+          "mapAreas": [
+            "nhca0005"
+          ]
         }
       ]
     },
@@ -749,6 +920,13 @@
               "area": "nhca002g",
               "chance": 0.7
             }
+          ],
+          "mapAreas": [
+            "nhca0006",
+            "nhca0014",
+            "nhca003m",
+            "nhca001e",
+            "nhca002g"
           ]
         }
       ],
@@ -786,7 +964,43 @@
         {
           "id": "bristle",
           "kill": "hcbrist1",
-          "count": 1
+          "count": 1,
+          "mapAreas": [
+            [
+              [
+                10180,
+                21560
+              ],
+              [
+                10171,
+                21581
+              ],
+              [
+                10150,
+                21590
+              ],
+              [
+                10129,
+                21581
+              ],
+              [
+                10120,
+                21560
+              ],
+              [
+                10129,
+                21539
+              ],
+              [
+                10150,
+                21530
+              ],
+              [
+                10171,
+                21539
+              ]
+            ]
+          ]
         },
         {
           "id": "tusks",
@@ -797,6 +1011,42 @@
               "creature": "hcbrist1",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                10180,
+                21560
+              ],
+              [
+                10171,
+                21581
+              ],
+              [
+                10150,
+                21590
+              ],
+              [
+                10129,
+                21581
+              ],
+              [
+                10120,
+                21560
+              ],
+              [
+                10129,
+                21539
+              ],
+              [
+                10150,
+                21530
+              ],
+              [
+                10171,
+                21539
+              ]
+            ]
           ]
         }
       ],
@@ -837,7 +1087,10 @@
           "count": 3,
           "time": 3,
           "text": "Tithe sacks weighed on the steelyard",
-          "doneText": "Each time, the beam swings, then settles level at the Council's mark, with grain to spare. The sacks are full."
+          "doneText": "Each time, the beam swings, then settles level at the Council's mark, with grain to spare. The sacks are full.",
+          "mapAreas": [
+            "pool:sacks"
+          ]
         }
       ],
       "objectPools": [
@@ -965,6 +1218,9 @@
               "chance": 1,
               "time": 1.5
             }
+          ],
+          "mapAreas": [
+            "pool:hedge"
           ]
         }
       ],
@@ -1173,6 +1429,9 @@
               "chance": 1,
               "time": 2
             }
+          ],
+          "mapAreas": [
+            "pool:gap"
           ]
         }
       ],
@@ -1229,7 +1488,10 @@
             }
           ],
           "count": 5,
-          "text": "Web nests burned"
+          "text": "Web nests burned",
+          "mapAreas": [
+            "pool:nests"
+          ]
         }
       ],
       "objectPools": [
@@ -1364,7 +1626,43 @@
             }
           ],
           "text": "The standard weighed on Varn's scales",
-          "doneText": "You set the brass weight in the pan. The beam swings and settles, and the mark reads a tenth short of what the weight is stamped. You try it twice more. A tenth short, each time."
+          "doneText": "You set the brass weight in the pan. The beam swings and settles, and the mark reads a tenth short of what the weight is stamped. You try it twice more. A tenth short, each time.",
+          "mapAreas": [
+            [
+              [
+                8425,
+                23852
+              ],
+              [
+                8416,
+                23873
+              ],
+              [
+                8395,
+                23882
+              ],
+              [
+                8374,
+                23873
+              ],
+              [
+                8365,
+                23852
+              ],
+              [
+                8374,
+                23831
+              ],
+              [
+                8395,
+                23822
+              ],
+              [
+                8416,
+                23831
+              ]
+            ]
+          ]
         }
       ]
     },
@@ -1447,6 +1745,42 @@
               "chance": 1,
               "time": 8
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                8398,
+                23822
+              ],
+              [
+                8389,
+                23843
+              ],
+              [
+                8368,
+                23852
+              ],
+              [
+                8347,
+                23843
+              ],
+              [
+                8338,
+                23822
+              ],
+              [
+                8347,
+                23801
+              ],
+              [
+                8368,
+                23792
+              ],
+              [
+                8389,
+                23801
+              ]
+            ]
           ]
         }
       ]
@@ -1523,6 +1857,9 @@
               "area": "nhca000a",
               "chance": 0.6
             }
+          ],
+          "mapAreas": [
+            "nhca000a"
           ]
         }
       ],
@@ -1578,6 +1915,9 @@
               "area": "nhca000a",
               "chance": 0.35
             }
+          ],
+          "mapAreas": [
+            "nhca000a"
           ]
         }
       ],
@@ -1680,6 +2020,9 @@
               "area": "nhca0008",
               "chance": 0.75
             }
+          ],
+          "mapAreas": [
+            "nhca0008"
           ]
         }
       ]
@@ -1708,6 +2051,9 @@
               "area": "nhca0009",
               "chance": 0.7
             }
+          ],
+          "mapAreas": [
+            "nhca0009"
           ]
         }
       ],
@@ -1750,6 +2096,42 @@
               "chance": 1,
               "time": 4
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                8292,
+                23712
+              ],
+              [
+                8283,
+                23733
+              ],
+              [
+                8262,
+                23742
+              ],
+              [
+                8241,
+                23733
+              ],
+              [
+                8232,
+                23712
+              ],
+              [
+                8241,
+                23691
+              ],
+              [
+                8262,
+                23682
+              ],
+              [
+                8283,
+                23691
+              ]
+            ]
           ]
         }
       ],
@@ -1792,6 +2174,9 @@
               "chance": 1,
               "time": 2
             }
+          ],
+          "mapAreas": [
+            "pool:carts"
           ]
         }
       ],
@@ -2041,6 +2426,13 @@
               "area": "nhca002s",
               "chance": 0.7
             }
+          ],
+          "mapAreas": [
+            "nhca000k",
+            "nhca001l",
+            "nhca001x",
+            "nhca0023",
+            "nhca002s"
           ]
         }
       ],
@@ -2065,7 +2457,12 @@
         {
           "id": "toads",
           "kill": "stock/giant-toad",
-          "count": 8
+          "count": 8,
+          "mapAreas": [
+            "nhca001j",
+            "nhca0018",
+            "nhca0022"
+          ]
         }
       ],
       "rewards": {
@@ -2090,7 +2487,10 @@
           "id": "diggers",
           "kill": "csdigr01",
           "count": 8,
-          "area": "nhca000b"
+          "area": "nhca000b",
+          "mapAreas": [
+            "nhca000b"
+          ]
         }
       ]
     },
@@ -2120,6 +2520,348 @@
               "creature": "csglowd1",
               "chance": 0.7
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                15150,
+                19060
+              ],
+              [
+                15141,
+                19081
+              ],
+              [
+                15120,
+                19090
+              ],
+              [
+                15098,
+                19081
+              ],
+              [
+                15090,
+                19060
+              ],
+              [
+                15098,
+                19039
+              ],
+              [
+                15120,
+                19030
+              ],
+              [
+                15141,
+                19039
+              ]
+            ],
+            [
+              [
+                15233,
+                19078
+              ],
+              [
+                15224,
+                19099
+              ],
+              [
+                15203,
+                19108
+              ],
+              [
+                15182,
+                19099
+              ],
+              [
+                15173,
+                19078
+              ],
+              [
+                15182,
+                19056
+              ],
+              [
+                15203,
+                19048
+              ],
+              [
+                15224,
+                19056
+              ]
+            ],
+            [
+              [
+                15299,
+                19105
+              ],
+              [
+                15290,
+                19126
+              ],
+              [
+                15269,
+                19135
+              ],
+              [
+                15248,
+                19126
+              ],
+              [
+                15239,
+                19105
+              ],
+              [
+                15248,
+                19084
+              ],
+              [
+                15269,
+                19075
+              ],
+              [
+                15290,
+                19084
+              ]
+            ],
+            [
+              [
+                15239,
+                19004
+              ],
+              [
+                15230,
+                19025
+              ],
+              [
+                15209,
+                19034
+              ],
+              [
+                15188,
+                19025
+              ],
+              [
+                15179,
+                19004
+              ],
+              [
+                15188,
+                18983
+              ],
+              [
+                15209,
+                18974
+              ],
+              [
+                15230,
+                18983
+              ]
+            ],
+            [
+              [
+                15275,
+                18930
+              ],
+              [
+                15266,
+                18951
+              ],
+              [
+                15245,
+                18960
+              ],
+              [
+                15224,
+                18951
+              ],
+              [
+                15215,
+                18930
+              ],
+              [
+                15224,
+                18909
+              ],
+              [
+                15245,
+                18900
+              ],
+              [
+                15266,
+                18909
+              ]
+            ],
+            [
+              [
+                15301,
+                18903
+              ],
+              [
+                15292,
+                18924
+              ],
+              [
+                15271,
+                18933
+              ],
+              [
+                15250,
+                18924
+              ],
+              [
+                15241,
+                18903
+              ],
+              [
+                15250,
+                18882
+              ],
+              [
+                15271,
+                18873
+              ],
+              [
+                15292,
+                18882
+              ]
+            ],
+            [
+              [
+                15285,
+                18903
+              ],
+              [
+                15276,
+                18924
+              ],
+              [
+                15255,
+                18933
+              ],
+              [
+                15234,
+                18924
+              ],
+              [
+                15225,
+                18903
+              ],
+              [
+                15234,
+                18882
+              ],
+              [
+                15255,
+                18873
+              ],
+              [
+                15276,
+                18882
+              ]
+            ],
+            [
+              [
+                15375,
+                19135
+              ],
+              [
+                15366,
+                19156
+              ],
+              [
+                15345,
+                19165
+              ],
+              [
+                15324,
+                19156
+              ],
+              [
+                15315,
+                19135
+              ],
+              [
+                15324,
+                19114
+              ],
+              [
+                15345,
+                19105
+              ],
+              [
+                15366,
+                19114
+              ]
+            ],
+            [
+              [
+                15405,
+                19160
+              ],
+              [
+                15396,
+                19181
+              ],
+              [
+                15375,
+                19190
+              ],
+              [
+                15354,
+                19181
+              ],
+              [
+                15345,
+                19160
+              ],
+              [
+                15354,
+                19139
+              ],
+              [
+                15375,
+                19130
+              ],
+              [
+                15396,
+                19139
+              ]
+            ],
+            [
+              [
+                15425,
+                19140
+              ],
+              [
+                15416,
+                19161
+              ],
+              [
+                15395,
+                19170
+              ],
+              [
+                15374,
+                19161
+              ],
+              [
+                15365,
+                19140
+              ],
+              [
+                15374,
+                19119
+              ],
+              [
+                15395,
+                19110
+              ],
+              [
+                15416,
+                19119
+              ]
+            ]
           ]
         }
       ],
@@ -2154,7 +2896,10 @@
           "count": 3,
           "time": 2,
           "text": "Shrines pulled apart",
-          "doneText": "You pull the heap apart. Glass shards spill out from among stolen lamps, axe heads and a saw blade, all polished bright."
+          "doneText": "You pull the heap apart. Glass shards spill out from among stolen lamps, axe heads and a saw blade, all polished bright.",
+          "mapAreas": [
+            "pool:shrines"
+          ]
         }
       ],
       "objectPools": [
@@ -2233,6 +2978,42 @@
               "creature": "csglowm1",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                15432,
+                19160
+              ],
+              [
+                15423,
+                19181
+              ],
+              [
+                15402,
+                19190
+              ],
+              [
+                15381,
+                19181
+              ],
+              [
+                15372,
+                19160
+              ],
+              [
+                15381,
+                19138
+              ],
+              [
+                15402,
+                19130
+              ],
+              [
+                15423,
+                19138
+              ]
+            ]
           ]
         }
       ],
@@ -2272,7 +3053,43 @@
           "use": "objij1ix",
           "time": 3,
           "text": "The deepest tunnel's end",
-          "doneText": "The tunnel ends at a fall of fresh rock. Cold, wet air comes through the gaps, smelling of deep water. You put your ear to the stones. Far behind them, something is singing, one long low note, and then another."
+          "doneText": "The tunnel ends at a fall of fresh rock. Cold, wet air comes through the gaps, smelling of deep water. You put your ear to the stones. Far behind them, something is singing, one long low note, and then another.",
+          "mapAreas": [
+            [
+              [
+                15671,
+                19259
+              ],
+              [
+                15663,
+                19280
+              ],
+              [
+                15641,
+                19289
+              ],
+              [
+                15620,
+                19280
+              ],
+              [
+                15611,
+                19259
+              ],
+              [
+                15620,
+                19238
+              ],
+              [
+                15641,
+                19229
+              ],
+              [
+                15663,
+                19238
+              ]
+            ]
+          ]
         }
       ],
       "rewards": {
@@ -2299,7 +3116,10 @@
           "count": 3,
           "time": 2,
           "text": "Arrow-struck stumps looked at",
-          "doneText": "Another stump, cut this season, the sap still wet. Three arrows stand in it, fletched with grey feathers, in a tight ring round the heart of the wood."
+          "doneText": "Another stump, cut this season, the sap still wet. Three arrows stand in it, fletched with grey feathers, in a tight ring round the heart of the wood.",
+          "mapAreas": [
+            "pool:stumps"
+          ]
         }
       ],
       "objectPools": [
@@ -2416,7 +3236,10 @@
           "count": 3,
           "time": 2,
           "text": "Slumped ground looked at",
-          "doneText": "A lip of earth has broken away and slid, taking stones with it. Dead roots hang out of the scar like cut string, and above them a crack runs up into the cliff."
+          "doneText": "A lip of earth has broken away and slid, taking stones with it. Dead roots hang out of the scar like cut string, and above them a crack runs up into the cliff.",
+          "mapAreas": [
+            "pool:slumps"
+          ]
         }
       ],
       "objectPools": [
@@ -2544,6 +3367,9 @@
               "area": "nhca000c",
               "chance": 0.7
             }
+          ],
+          "mapAreas": [
+            "nhca000c"
           ]
         }
       ],
@@ -2686,6 +3512,15 @@
               "area": "nhca003a",
               "chance": 0.4
             }
+          ],
+          "mapAreas": [
+            "nhca000s",
+            "nhca000x",
+            "nhca0013",
+            "nhca0016",
+            "nhca0031",
+            "nhca0036",
+            "nhca003a"
           ]
         }
       ],
@@ -2719,7 +3554,10 @@
           "id": "wolves",
           "kill": "stock/wolf",
           "count": 8,
-          "area": "nhca000g"
+          "area": "nhca000g",
+          "mapAreas": [
+            "nhca000g"
+          ]
         }
       ],
       "rewards": {
@@ -2764,21 +3602,129 @@
           "use": "obj01c4g",
           "time": 3,
           "text": "The north bay counted",
-          "doneText": "You count the north bay twice. It matches the wagon book to the sack."
+          "doneText": "You count the north bay twice. It matches the wagon book to the sack.",
+          "mapAreas": [
+            [
+              [
+                10363,
+                18321
+              ],
+              [
+                10354,
+                18342
+              ],
+              [
+                10333,
+                18351
+              ],
+              [
+                10312,
+                18342
+              ],
+              [
+                10303,
+                18321
+              ],
+              [
+                10312,
+                18300
+              ],
+              [
+                10333,
+                18291
+              ],
+              [
+                10354,
+                18300
+              ]
+            ]
+          ]
         },
         {
           "id": "middle",
           "use": "obj62lrc",
           "time": 3,
           "text": "The middle bay counted",
-          "doneText": "The middle bay matches the book too, down to a half-sack Hale has noted as \"split, rat\"."
+          "doneText": "The middle bay matches the book too, down to a half-sack Hale has noted as \"split, rat\".",
+          "mapAreas": [
+            [
+              [
+                10364,
+                18330
+              ],
+              [
+                10355,
+                18351
+              ],
+              [
+                10334,
+                18360
+              ],
+              [
+                10313,
+                18351
+              ],
+              [
+                10304,
+                18330
+              ],
+              [
+                10313,
+                18308
+              ],
+              [
+                10334,
+                18300
+              ],
+              [
+                10355,
+                18308
+              ]
+            ]
+          ]
         },
         {
           "id": "south",
           "use": "objteoal",
           "time": 3,
           "text": "The south bay counted",
-          "doneText": "The south bay matches. Every sack the Council asked for is here, and not one more."
+          "doneText": "The south bay matches. Every sack the Council asked for is here, and not one more.",
+          "mapAreas": [
+            [
+              [
+                10364,
+                18338
+              ],
+              [
+                10355,
+                18359
+              ],
+              [
+                10334,
+                18368
+              ],
+              [
+                10313,
+                18359
+              ],
+              [
+                10304,
+                18338
+              ],
+              [
+                10313,
+                18317
+              ],
+              [
+                10334,
+                18308
+              ],
+              [
+                10355,
+                18317
+              ]
+            ]
+          ]
         }
       ],
       "rewards": {
@@ -2811,21 +3757,129 @@
           "use": "objefiij",
           "time": 2,
           "text": "Where the ruts leave the grain road",
-          "doneText": "Fresh wheel ruts turn off the road here, deep under a full load. A sack has split on a stone, and grain is spilled along the ruts into the trees."
+          "doneText": "Fresh wheel ruts turn off the road here, deep under a full load. A sack has split on a stone, and grain is spilled along the ruts into the trees.",
+          "mapAreas": [
+            [
+              [
+                10425,
+                20462
+              ],
+              [
+                10416,
+                20483
+              ],
+              [
+                10395,
+                20492
+              ],
+              [
+                10374,
+                20483
+              ],
+              [
+                10365,
+                20462
+              ],
+              [
+                10374,
+                20441
+              ],
+              [
+                10395,
+                20432
+              ],
+              [
+                10416,
+                20441
+              ]
+            ]
+          ]
         },
         {
           "id": "wheel",
           "use": "objm7u5b",
           "time": 2,
           "text": "The saddle",
-          "doneText": "At the top of the saddle a wagon has cast a wheel and left it. The ruts go on west, down the far side, with one rut shallower than the other."
+          "doneText": "At the top of the saddle a wagon has cast a wheel and left it. The ruts go on west, down the far side, with one rut shallower than the other.",
+          "mapAreas": [
+            [
+              [
+                9080,
+                20428
+              ],
+              [
+                9071,
+                20449
+              ],
+              [
+                9050,
+                20458
+              ],
+              [
+                9029,
+                20449
+              ],
+              [
+                9020,
+                20428
+              ],
+              [
+                9029,
+                20407
+              ],
+              [
+                9050,
+                20398
+              ],
+              [
+                9071,
+                20407
+              ]
+            ]
+          ]
         },
         {
           "id": "road",
           "use": "objz8o0g",
           "time": 2,
           "text": "Where the ruts meet the north road",
-          "doneText": "The ruts end at the north road, at a heap of sacks under a tarp. The sacks are stamped with the Council's mark, and the road beyond runs north to Northgate."
+          "doneText": "The ruts end at the north road, at a heap of sacks under a tarp. The sacks are stamped with the Council's mark, and the road beyond runs north to Northgate.",
+          "mapAreas": [
+            [
+              [
+                7478,
+                20425
+              ],
+              [
+                7469,
+                20446
+              ],
+              [
+                7448,
+                20455
+              ],
+              [
+                7427,
+                20446
+              ],
+              [
+                7418,
+                20425
+              ],
+              [
+                7427,
+                20404
+              ],
+              [
+                7448,
+                20395
+              ],
+              [
+                7469,
+                20404
+              ]
+            ]
+          ]
         }
       ],
       "rewards": {
@@ -2868,6 +3922,42 @@
               "creature": "thtallym",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                11485,
+                18440
+              ],
+              [
+                11476,
+                18461
+              ],
+              [
+                11455,
+                18470
+              ],
+              [
+                11434,
+                18461
+              ],
+              [
+                11425,
+                18440
+              ],
+              [
+                11434,
+                18419
+              ],
+              [
+                11455,
+                18410
+              ],
+              [
+                11476,
+                18419
+              ]
+            ]
           ]
         }
       ],
@@ -2906,7 +3996,10 @@
           "id": "band",
           "kill": "stock/bandit-raider",
           "count": 10,
-          "area": "nhca000e"
+          "area": "nhca000e",
+          "mapAreas": [
+            "nhca000e"
+          ]
         }
       ],
       "rewards": {
@@ -2949,6 +4042,42 @@
               "creature": "thslade1",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                12728,
+                18150
+              ],
+              [
+                12719,
+                18171
+              ],
+              [
+                12698,
+                18180
+              ],
+              [
+                12677,
+                18171
+              ],
+              [
+                12668,
+                18150
+              ],
+              [
+                12677,
+                18129
+              ],
+              [
+                12698,
+                18120
+              ],
+              [
+                12719,
+                18129
+              ]
+            ]
           ]
         }
       ],
@@ -3021,7 +4150,10 @@
           "id": "dead",
           "kill": "stock/zombie",
           "count": 6,
-          "area": "nhca001c"
+          "area": "nhca001c",
+          "mapAreas": [
+            "nhca001c"
+          ]
         }
       ],
       "rewards": {
@@ -3060,14 +4192,86 @@
           "use": "objh0e9h",
           "time": 2,
           "text": "The Old Wreck",
-          "doneText": "The wreck's ribs stand out of the water, black with weed. The sand round them is churned, and wet footprints come up out of the sea, a dozen of them, all walking the same way."
+          "doneText": "The wreck's ribs stand out of the water, black with weed. The sand round them is churned, and wet footprints come up out of the sea, a dozen of them, all walking the same way.",
+          "mapAreas": [
+            [
+              [
+                6644,
+                22662
+              ],
+              [
+                6635,
+                22683
+              ],
+              [
+                6614,
+                22692
+              ],
+              [
+                6593,
+                22683
+              ],
+              [
+                6584,
+                22662
+              ],
+              [
+                6593,
+                22641
+              ],
+              [
+                6614,
+                22632
+              ],
+              [
+                6635,
+                22641
+              ]
+            ]
+          ]
         },
         {
           "id": "mast",
           "use": "objhd6yd",
           "time": 2,
           "text": "Where the footprints go",
-          "doneText": "The footprints pass the broken mast and go on north, up the slope of Gull Head to a hole in the turf, as straight as if someone were calling them."
+          "doneText": "The footprints pass the broken mast and go on north, up the slope of Gull Head to a hole in the turf, as straight as if someone were calling them.",
+          "mapAreas": [
+            [
+              [
+                6672,
+                22628
+              ],
+              [
+                6663,
+                22649
+              ],
+              [
+                6642,
+                22658
+              ],
+              [
+                6621,
+                22649
+              ],
+              [
+                6612,
+                22628
+              ],
+              [
+                6621,
+                22607
+              ],
+              [
+                6642,
+                22598
+              ],
+              [
+                6663,
+                22607
+              ]
+            ]
+          ]
         }
       ],
       "rewards": {
@@ -3106,14 +4310,86 @@
           "use": "objbo09s",
           "time": 2,
           "text": "Bones in the passage",
-          "doneText": "Bones from the wreck lie in a heap in the passage, sorted, as if someone had been choosing among them."
+          "doneText": "Bones from the wreck lie in a heap in the passage, sorted, as if someone had been choosing among them.",
+          "mapAreas": [
+            [
+              [
+                6724,
+                22378
+              ],
+              [
+                6715,
+                22399
+              ],
+              [
+                6694,
+                22408
+              ],
+              [
+                6673,
+                22399
+              ],
+              [
+                6664,
+                22378
+              ],
+              [
+                6673,
+                22357
+              ],
+              [
+                6694,
+                22348
+              ],
+              [
+                6715,
+                22357
+              ]
+            ]
+          ]
         },
         {
           "id": "notes",
           "use": "objl6vev",
           "time": 3,
           "text": "Notes on a lectern",
-          "doneText": "Notes in a neat, schoolroom hand: what the drowned can be made to do, what they can't, and how many he managed last night. Each page is signed C. Tidwell. From further in, someone reads aloud, and stumbles, and starts again."
+          "doneText": "Notes in a neat, schoolroom hand: what the drowned can be made to do, what they can't, and how many he managed last night. Each page is signed C. Tidwell. From further in, someone reads aloud, and stumbles, and starts again.",
+          "mapAreas": [
+            [
+              [
+                6752,
+                22250
+              ],
+              [
+                6743,
+                22271
+              ],
+              [
+                6722,
+                22280
+              ],
+              [
+                6701,
+                22271
+              ],
+              [
+                6692,
+                22250
+              ],
+              [
+                6701,
+                22229
+              ],
+              [
+                6722,
+                22220
+              ],
+              [
+                6743,
+                22229
+              ]
+            ]
+          ]
         }
       ],
       "rewards": {
@@ -3156,6 +4432,42 @@
               "creature": "wrcorwn1",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                6738,
+                22128
+              ],
+              [
+                6729,
+                22149
+              ],
+              [
+                6708,
+                22158
+              ],
+              [
+                6687,
+                22149
+              ],
+              [
+                6678,
+                22128
+              ],
+              [
+                6687,
+                22107
+              ],
+              [
+                6708,
+                22098
+              ],
+              [
+                6729,
+                22107
+              ]
+            ]
           ]
         }
       ],
@@ -3192,21 +4504,129 @@
           "use": "objl97eh",
           "time": 2,
           "text": "The west stone",
-          "doneText": "The marks are worn almost smooth, but you can make them out: a road, and beasts grazing either side of it."
+          "doneText": "The marks are worn almost smooth, but you can make them out: a road, and beasts grazing either side of it.",
+          "mapAreas": [
+            [
+              [
+                7480,
+                19050
+              ],
+              [
+                7471,
+                19071
+              ],
+              [
+                7450,
+                19080
+              ],
+              [
+                7429,
+                19071
+              ],
+              [
+                7420,
+                19050
+              ],
+              [
+                7429,
+                19029
+              ],
+              [
+                7450,
+                19020
+              ],
+              [
+                7471,
+                19029
+              ]
+            ]
+          ]
         },
         {
           "id": "east",
           "use": "objxjcn2",
           "time": 2,
           "text": "The east stone",
-          "doneText": "Under the lichen, an old hand has cut: \"Grass for every herd that keeps the road.\""
+          "doneText": "Under the lichen, an old hand has cut: \"Grass for every herd that keeps the road.\"",
+          "mapAreas": [
+            [
+              [
+                7990,
+                19120
+              ],
+              [
+                7981,
+                19141
+              ],
+              [
+                7960,
+                19150
+              ],
+              [
+                7939,
+                19141
+              ],
+              [
+                7930,
+                19120
+              ],
+              [
+                7939,
+                19099
+              ],
+              [
+                7960,
+                19090
+              ],
+              [
+                7981,
+                19099
+              ]
+            ]
+          ]
         },
         {
           "id": "south",
           "use": "objwnb7w",
           "time": 2,
           "text": "The south stone",
-          "doneText": "The same words again, and below them, the marks of the road's keepers: a gate, and a horn."
+          "doneText": "The same words again, and below them, the marks of the road's keepers: a gate, and a horn.",
+          "mapAreas": [
+            [
+              [
+                7550,
+                19480
+              ],
+              [
+                7541,
+                19501
+              ],
+              [
+                7520,
+                19510
+              ],
+              [
+                7499,
+                19501
+              ],
+              [
+                7490,
+                19480
+              ],
+              [
+                7499,
+                19459
+              ],
+              [
+                7520,
+                19450
+              ],
+              [
+                7541,
+                19459
+              ]
+            ]
+          ]
         }
       ],
       "rewards": {
@@ -3265,6 +4685,13 @@
               "area": "nhca000o",
               "chance": 0.5
             }
+          ],
+          "mapAreas": [
+            "nhca000h",
+            "nhca001z",
+            "nhca002d",
+            "nhca001o",
+            "nhca000o"
           ]
         }
       ],
@@ -3308,6 +4735,42 @@
               "creature": "nghbear1",
               "chance": 1
             }
+          ],
+          "mapAreas": [
+            [
+              [
+                8330,
+                17866
+              ],
+              [
+                8321,
+                17887
+              ],
+              [
+                8300,
+                17896
+              ],
+              [
+                8279,
+                17887
+              ],
+              [
+                8270,
+                17866
+              ],
+              [
+                8279,
+                17845
+              ],
+              [
+                8300,
+                17836
+              ],
+              [
+                8321,
+                17845
+              ]
+            ]
           ]
         }
       ],
@@ -3373,7 +4836,43 @@
           "use": "obj9y4ix",
           "time": 2,
           "text": "Under the hides on Ottar's cart",
-          "doneText": "Ottar waves you on, laughing, and you lift the hides. Under them are sacks of grain, every one stamped with Brightford's tithe mark."
+          "doneText": "Ottar waves you on, laughing, and you lift the hides. Under them are sacks of grain, every one stamped with Brightford's tithe mark.",
+          "mapAreas": [
+            [
+              [
+                7332,
+                18596
+              ],
+              [
+                7323,
+                18617
+              ],
+              [
+                7302,
+                18626
+              ],
+              [
+                7281,
+                18617
+              ],
+              [
+                7272,
+                18596
+              ],
+              [
+                7281,
+                18575
+              ],
+              [
+                7302,
+                18566
+              ],
+              [
+                7323,
+                18575
+              ]
+            ]
+          ]
         }
       ],
       "rewards": {
@@ -3484,6 +4983,11 @@
               "creature": "stock/black-bear",
               "chance": 0.6
             }
+          ],
+          "mapAreas": [
+            "nhca0035",
+            "nhca001y",
+            "areax6g7"
           ]
         }
       ],
@@ -3626,7 +5130,10 @@
           "use": "pool:drift",
           "count": 8,
           "time": 1.5,
-          "text": "Driftwood gathered"
+          "text": "Driftwood gathered",
+          "mapAreas": [
+            "pool:drift"
+          ]
         }
       ],
       "rewards": {
