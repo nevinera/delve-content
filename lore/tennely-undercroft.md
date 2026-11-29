@@ -3,10 +3,10 @@ name: The Tennely Undercroft
 type: place
 status: draft
 tags: [ithelmar, dungeon, empire-of-ange, age-of-myth, tennely-overthrow]
-summary: The cellars under the burned Tennely House, and the Age of Myth warlord's vault beneath them that the Tennelys found, robbed and sealed.
+summary: The cellars under burned Crownhill, and the Age of Myth warlord's vault beneath them that the Tennelys found, robbed and sealed.
 ---
 
-Tennely House was the seat of the Tennely family, in the Southern heartland south of the Lake river. It burned in [[tennely-overthrow]]. Its cellars, the undercroft, survived.
+Crownhill, the Tennelys' house on its hill, was the family's seat, in the Southern heartland south of the Lake river. It burned in [[tennely-overthrow]]. Its cellars, the undercroft, survived.
 
 ## The family's secret
 
@@ -38,7 +38,7 @@ Places and people that point to the undercroft before players can go in:
 - **The Northern heartland:**
   - Old Bertil in Brightford says the old lord never let anyone into the cellars.
   - Grandsire Tobin Hallam says the old lord's luck "came out of the ground".
-  - The Greycoat captain's letter names Tennely House.
+  - The Greycoat captain's letter names Crownhill.
 - **The Southern heartland:**
   - Sowerby's salvage contract is posted for anyone to read, and it pays very well.
   - Brask's carters stop coming up to collect their pay.
