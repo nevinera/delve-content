@@ -19,9 +19,9 @@
   "tags": [
     "melee"
   ],
-  "health": 2.4,
-  "damage": 1.2,
-  "armor": 1.1,
+  "health": 1.6,
+  "damage": 0.9,
+  "armor": 1.0,
   "look": {
     "body": "bear",
     "coloration": "black",
