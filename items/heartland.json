@@ -622,7 +622,7 @@
     {
       "id": "bfbell01",
       "name": "The Hallams' Shrine Bell",
-      "icon": "cooking-pot",
+      "icon": "ringing-bell",
       "quality": "common",
       "itemLevel": 30,
       "kind": "quest",
@@ -1610,7 +1610,7 @@
     {
       "id": "ngbell01",
       "name": "Calf Bell",
-      "icon": "sewing-string",
+      "icon": "ringing-bell",
       "quality": "common",
       "itemLevel": 45,
       "kind": "quest",
