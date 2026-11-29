@@ -38,9 +38,10 @@
           "id": "foxes",
           "kill": "nhfox001",
           "count": 6,
-          "area": "nhca0001",
           "mapAreas": [
-            "nhca0001"
+            "nhca0001",
+            "area8b6b",
+            "areaym5k"
           ]
         }
       ]
