@@ -1,0 +1,520 @@
+{
+  "id": "bstk0051",
+  "version": 1,
+  "name": "Burned farmhouse",
+  "tags": [
+    "ruin",
+    "burned",
+    "house",
+    "farm"
+  ],
+  "theme": "burned",
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 12,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [
+            -18,
+            -44,
+            18,
+            0
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "from": [
+            -18,
+            0
+          ],
+          "to": [
+            0,
+            0
+          ]
+        },
+        {
+          "from": [
+            8,
+            0
+          ],
+          "to": [
+            18,
+            0
+          ]
+        },
+        {
+          "from": [
+            18,
+            0
+          ],
+          "to": [
+            18,
+            -22
+          ]
+        },
+        {
+          "from": [
+            18,
+            -22
+          ],
+          "to": [
+            18,
+            -44
+          ]
+        },
+        {
+          "from": [
+            18,
+            -44
+          ],
+          "to": [
+            4,
+            -44
+          ]
+        },
+        {
+          "from": [
+            4,
+            -44
+          ],
+          "to": [
+            -18,
+            -44
+          ]
+        },
+        {
+          "from": [
+            -18,
+            -44
+          ],
+          "to": [
+            -18,
+            -26
+          ]
+        },
+        {
+          "from": [
+            -18,
+            -26
+          ],
+          "to": [
+            -18,
+            -18
+          ]
+        },
+        {
+          "from": [
+            -18,
+            -18
+          ],
+          "to": [
+            -18,
+            0
+          ]
+        },
+        {
+          "from": [
+            -18,
+            -26
+          ],
+          "to": [
+            -12,
+            -26
+          ]
+        },
+        {
+          "from": [
+            -12,
+            -26
+          ],
+          "to": [
+            -12,
+            -18
+          ]
+        },
+        {
+          "from": [
+            -12,
+            -18
+          ],
+          "to": [
+            -18,
+            -18
+          ]
+        }
+      ],
+      "areas": [
+        [
+          [
+            -18,
+            -44
+          ],
+          [
+            18,
+            -44
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            -18,
+            0
+          ]
+        ]
+      ],
+      "walls": [
+        {
+          "from": [
+            -18,
+            0
+          ],
+          "to": [
+            0,
+            0
+          ],
+          "height": 2.5,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            8,
+            0
+          ],
+          "to": [
+            18,
+            0
+          ],
+          "height": 2,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            18,
+            0
+          ],
+          "to": [
+            18,
+            -22
+          ],
+          "height": 2.5,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            18,
+            -22
+          ],
+          "to": [
+            18,
+            -44
+          ],
+          "height": 2,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            18,
+            -44
+          ],
+          "to": [
+            4,
+            -44
+          ],
+          "height": 3,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            4,
+            -44
+          ],
+          "to": [
+            -18,
+            -44
+          ],
+          "height": 2,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            -18,
+            -44
+          ],
+          "to": [
+            -18,
+            -26
+          ],
+          "height": 2.5,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            -18,
+            -26
+          ],
+          "to": [
+            -18,
+            -18
+          ],
+          "height": 30,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            -18,
+            -18
+          ],
+          "to": [
+            -18,
+            0
+          ],
+          "height": 2,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            -18,
+            -26
+          ],
+          "to": [
+            -12,
+            -26
+          ],
+          "height": 30,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            -12,
+            -26
+          ],
+          "to": [
+            -12,
+            -18
+          ],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 4,
+              "height": 4,
+              "along": 2
+            }
+          ],
+          "height": 30,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        },
+        {
+          "from": [
+            -12,
+            -18
+          ],
+          "to": [
+            -18,
+            -18
+          ],
+          "height": 30,
+          "paint": {
+            "left": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            },
+            "right": {
+              "color": "#5a554e",
+              "preset": "stoneBlocks"
+            }
+          }
+        }
+      ],
+      "objects": [
+        {
+          "type": "built:b16e224c",
+          "at": [
+            -13,
+            -40.5
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [
+              5.94,
+              1.6
+            ]
+          },
+          "height": 9.1
+        },
+        {
+          "type": "built:b16e224c",
+          "at": [
+            13.5,
+            -40.5
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [
+              5.94,
+              1.6
+            ]
+          },
+          "height": 9.1
+        },
+        {
+          "type": "built:b16e224c",
+          "at": [
+            13.5,
+            -3.5
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [
+              5.94,
+              1.6
+            ]
+          },
+          "height": 9.1
+        },
+        {
+          "type": "built:b16e224c",
+          "at": [
+            -5,
+            -3.5
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [
+              5.94,
+              1.6
+            ]
+          },
+          "height": 9.1
+        },
+        {
+          "type": "built:b16e224c",
+          "at": [
+            0,
+            -40.5
+          ],
+          "yaw": 0,
+          "scale": 1,
+          "footprint": {
+            "rect": [
+              5.94,
+              1.6
+            ]
+          },
+          "height": 9.1
+        }
+      ],
+      "lights": []
+    }
+  ],
+  "roofs": [],
+  "collection": "tcoroy5e"
+}
