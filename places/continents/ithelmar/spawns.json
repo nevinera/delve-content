@@ -7,8 +7,8 @@
       "notes": "Lakeshore foxes (camp d71g810p)",
       "spawns": [
         {
-          "density": 31.5,
-          "respawn": 300,
+          "density": 63,
+          "respawn": 120,
           "creature": "nhfox001",
           "levels": [
             1,
@@ -3211,86 +3211,6 @@
       "yaw": 0,
       "levels": 9,
       "respawn": 3600
-    },
-    {
-      "id": "mobgel6h",
-      "creature": "nhfox001",
-      "at": [
-        13484,
-        null,
-        21890
-      ],
-      "yaw": 6,
-      "levels": [
-        1,
-        2
-      ],
-      "respawn": 300,
-      "spawnArea": "spwn5p7d"
-    },
-    {
-      "id": "mob6h91m",
-      "creature": "nhfox001",
-      "at": [
-        13613.8,
-        null,
-        21922.5
-      ],
-      "yaw": 288,
-      "levels": [
-        1,
-        2
-      ],
-      "respawn": 300,
-      "spawnArea": "spwn5p7d"
-    },
-    {
-      "id": "mobz1529",
-      "creature": "nhfox001",
-      "at": [
-        13565.2,
-        null,
-        21857.6
-      ],
-      "yaw": 328,
-      "levels": [
-        1,
-        2
-      ],
-      "respawn": 300,
-      "spawnArea": "spwn5p7d"
-    },
-    {
-      "id": "mob2e9lw",
-      "creature": "nhfox001",
-      "at": [
-        13565.2,
-        null,
-        21954.9
-      ],
-      "yaw": 27,
-      "levels": [
-        1,
-        2
-      ],
-      "respawn": 300,
-      "spawnArea": "spwn5p7d"
-    },
-    {
-      "id": "mobm5ft5",
-      "creature": "nhfox001",
-      "at": [
-        13467.8,
-        null,
-        21971.2
-      ],
-      "yaw": 280,
-      "levels": [
-        1,
-        2
-      ],
-      "respawn": 300,
-      "spawnArea": "spwn5p7d"
     },
     {
       "id": "mob6y4ms",
@@ -27741,6 +27661,166 @@
         9
       ],
       "respawn": 300
+    },
+    {
+      "id": "mobg34gx",
+      "creature": "nhfox001",
+      "at": [
+        13497.1,
+        null,
+        21903.1
+      ],
+      "yaw": 109,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mob7w72f",
+      "creature": "nhfox001",
+      "at": [
+        13611.8,
+        null,
+        21868.6
+      ],
+      "yaw": 85,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mobzymx0",
+      "creature": "nhfox001",
+      "at": [
+        13497.1,
+        null,
+        21845.7
+      ],
+      "yaw": 124,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mob0iqm4",
+      "creature": "nhfox001",
+      "at": [
+        13577.4,
+        null,
+        21971.9
+      ],
+      "yaw": 227,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mobd2kx3",
+      "creature": "nhfox001",
+      "at": [
+        13451.2,
+        null,
+        21891.6
+      ],
+      "yaw": 163,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mob9qxn9",
+      "creature": "nhfox001",
+      "at": [
+        13554.4,
+        null,
+        21914.5
+      ],
+      "yaw": 150,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mobu9o8s",
+      "creature": "nhfox001",
+      "at": [
+        13497.1,
+        null,
+        21960.4
+      ],
+      "yaw": 117,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mobsj5vp",
+      "creature": "nhfox001",
+      "at": [
+        13554.4,
+        null,
+        21845.7
+      ],
+      "yaw": 194,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mob13kah",
+      "creature": "nhfox001",
+      "at": [
+        13611.8,
+        null,
+        21926
+      ],
+      "yaw": 157,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
+    },
+    {
+      "id": "mob8oj2a",
+      "creature": "nhfox001",
+      "at": [
+        13439.7,
+        null,
+        21960.4
+      ],
+      "yaw": 349,
+      "levels": [
+        1,
+        2
+      ],
+      "respawn": 120,
+      "spawnArea": "spwn5p7d"
     }
   ]
 }
