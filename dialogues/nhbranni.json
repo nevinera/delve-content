@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sleeper. On your feet. You stand like a sack of meal.",
+      "text": "Sleeper. You stand like a sack of meal. Straighten up.",
       "choices": [
         {
           "text": "What needs doing?",
