@@ -45,7 +45,7 @@
         "where": "On a bench above the lake's north-east shore, under the plateau cliff, looking across the water to the falls.",
         "mood": "Gentle, odd and a little sad. Short of hands: the Council's levy took the lay brothers for the gap, so the Wakers do the chores.",
         "people": [
-          "Abbess Corra Lindqvist, the abbess",
+          "Abbess Corra Lind, the abbess",
           "Keeper Brannick, the warden",
           "Keeper Nell Sallow, the herbalist",
           "Keeper Aubin, the dream-keeper",
@@ -1262,7 +1262,7 @@
     },
     "npcs": {
       "nhcorra1": {
-        "name": "Abbess Corra Lindqvist",
+        "name": "Abbess Corra Lind",
         "hub": "yrm6ylej",
         "traits": [
           "warm",
@@ -1801,7 +1801,7 @@
         "areas": [
           "Wakewell Abbey"
         ],
-        "giver": "Abbess Corra Lindqvist",
+        "giver": "Abbess Corra Lind",
         "handIn": "Keeper Brannick",
         "chain": "newwoken",
         "after": [],
@@ -1886,7 +1886,7 @@
           "Wakewell Abbey"
         ],
         "giver": "Keeper Aubin",
-        "handIn": "Abbess Corra Lindqvist",
+        "handIn": "Abbess Corra Lind",
         "chain": "newwoken",
         "after": [
           "nhwisps1"
@@ -1922,7 +1922,7 @@
           "the north shore",
           "Hallam's cross"
         ],
-        "giver": "Abbess Corra Lindqvist",
+        "giver": "Abbess Corra Lind",
         "handIn": "Wenna Hallam",
         "chain": "newwoken",
         "after": [
