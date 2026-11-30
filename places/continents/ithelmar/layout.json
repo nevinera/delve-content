@@ -2001,8 +2001,8 @@
       "name": "estate hub",
       "type": "dwelling",
       "at": [
-        5900,
-        25900
+        6000,
+        26350
       ],
       "levels": [
         11,
@@ -2015,8 +2015,8 @@
       "name": "bridge hub",
       "type": "outpost",
       "at": [
-        14300,
-        26000
+        14250,
+        25580
       ],
       "levels": [
         13,
@@ -2029,8 +2029,8 @@
       "name": "mill hub",
       "type": "dwelling",
       "at": [
-        10000,
-        28700
+        9700,
+        28500
       ],
       "levels": [
         14,
