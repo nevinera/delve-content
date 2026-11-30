@@ -1994,7 +1994,8 @@
         10,
         15
       ],
-      "shown": true
+      "shown": true,
+      "goal": 2.1
     },
     {
       "id": "mswuo9jr",
@@ -2008,7 +2009,8 @@
         11,
         14
       ],
-      "shown": true
+      "shown": true,
+      "goal": 1.3
     },
     {
       "id": "r7k3g73t",
@@ -2022,7 +2024,8 @@
         13,
         17
       ],
-      "shown": true
+      "shown": true,
+      "goal": 1.6
     },
     {
       "id": "s1tobk6p",
@@ -2036,7 +2039,8 @@
         14,
         18
       ],
-      "shown": true
+      "shown": true,
+      "goal": 1.5
     },
     {
       "id": "2gr1aqiw",
@@ -2050,7 +2054,8 @@
         16,
         20
       ],
-      "shown": true
+      "shown": true,
+      "goal": 0.9
     }
   ],
   "dungeons": [],
@@ -3638,6 +3643,17 @@
         "r322s8fi",
         "d908slex",
         "fx4u6pd9"
+      ]
+    },
+    {
+      "id": "jf80vif9",
+      "zone": "s6b02igy",
+      "hubs": [
+        "0t6osdv5",
+        "mswuo9jr",
+        "r7k3g73t",
+        "s1tobk6p",
+        "2gr1aqiw"
       ]
     }
   ]
