@@ -1984,11 +1984,11 @@
     },
     {
       "id": "0t6osdv5",
-      "name": "market hub",
+      "name": "Sowerby",
       "type": "town",
       "at": [
-        7900,
-        27500
+        8100,
+        27250
       ],
       "levels": [
         10,
@@ -1998,7 +1998,7 @@
     },
     {
       "id": "mswuo9jr",
-      "name": "estate hub",
+      "name": "Hollins estate",
       "type": "dwelling",
       "at": [
         6000,
@@ -2012,7 +2012,7 @@
     },
     {
       "id": "r7k3g73t",
-      "name": "bridge hub",
+      "name": "Tollbridge",
       "type": "outpost",
       "at": [
         14250,
@@ -2026,11 +2026,11 @@
     },
     {
       "id": "s1tobk6p",
-      "name": "mill hub",
+      "name": "Brennock mill",
       "type": "dwelling",
       "at": [
-        9700,
-        28500
+        10100,
+        28820
       ],
       "levels": [
         14,
@@ -2040,7 +2040,7 @@
     },
     {
       "id": "2gr1aqiw",
-      "name": "watch hub",
+      "name": "Moor's camp",
       "type": "front",
       "at": [
         12300,
