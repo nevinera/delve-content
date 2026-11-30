@@ -65,6 +65,745 @@
         "situation": "In sight of the ruins on the hill's top but hidden from the farms and the road: the Greycoats watch without being watched."
       }
     },
+    "camps": {
+      "tx02x5e8": {
+        "name": "Wheat wolves",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves come down off the hills into the standing wheat south of Sowerby.",
+        "quests": [
+          "swwolve1"
+        ]
+      },
+      "1ska6uhg": {
+        "name": "Wheat wolves, the barley",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves in the barley south-east of Sowerby.",
+        "quests": [
+          "swwolve1"
+        ]
+      },
+      "54gedylr": {
+        "name": "Kell's thugs",
+        "zone": "s6b02igy",
+        "levels": "13",
+        "why": "The thugs Kell hired to see him to a boat, waiting on the coast road.",
+        "quests": [
+          "swkell02"
+        ]
+      },
+      "n2i88tvc": {
+        "name": "Gull Bluff gulls",
+        "zone": "s6b02igy",
+        "levels": "10",
+        "why": "Gulls nesting on the bluff south of the river mouth.",
+        "quests": [
+          "swgull01"
+        ]
+      },
+      "6p0duymw": {
+        "name": "Hollins straw men",
+        "zone": "s6b02igy",
+        "levels": "11-12",
+        "why": "The estate's scarecrows, wandered off the work into the wheat.",
+        "quests": [
+          "hostraw1",
+          "hoheart1"
+        ]
+      },
+      "kbw5bszx": {
+        "name": "Hollins straw men, the east fields",
+        "zone": "s6b02igy",
+        "levels": "11-12",
+        "why": "More straw men, out toward the river meadows.",
+        "quests": [
+          "hostraw1",
+          "hoheart1"
+        ]
+      },
+      "0jd0knem": {
+        "name": "Hollins crows",
+        "zone": "s6b02igy",
+        "levels": "11",
+        "why": "Crows in the estate's wheat, now the scarecrows don't keep them off.",
+        "quests": [
+          "hocrows1"
+        ]
+      },
+      "76bj3yi4": {
+        "name": "Scattered sheep",
+        "zone": "s6b02igy",
+        "levels": "13",
+        "why": "The estate's flock, scattered along the river meadows the night the straw men walked.",
+        "quests": [
+          "hosheep1"
+        ]
+      },
+      "z2j6xcel": {
+        "name": "The Tall Man",
+        "zone": "s6b02igy",
+        "levels": "14",
+        "why": "The first scarecrow, in the big barn, feeding on the rest.",
+        "quests": [
+          "hotall01"
+        ]
+      },
+      "6ydennwd": {
+        "name": "Falls snappers",
+        "zone": "s6b02igy",
+        "levels": "13",
+        "why": "Snappers in the shallows below the falls, drawn by the smugglers' leavings.",
+        "quests": [
+          "tbsnap01"
+        ]
+      },
+      "0b5128w0": {
+        "name": "Falls snappers, the pool's foot",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "More snappers where the falls pool runs out.",
+        "quests": [
+          "tbsnap01"
+        ]
+      },
+      "01r9tafb": {
+        "name": "The reed camp",
+        "zone": "s6b02igy",
+        "levels": "15-16",
+        "why": "The smugglers' camp in the reeds below the bridge, with their boatmaster.",
+        "quests": [
+          "tbreed01",
+          "tbcrate1",
+          "tbboat01"
+        ]
+      },
+      "3hs53jb1": {
+        "name": "The bridge pike",
+        "zone": "s6b02igy",
+        "levels": "16",
+        "why": "The huge pike that took Edda's dog, under the bridge.",
+        "quests": [
+          "tbpike01"
+        ]
+      },
+      "ednpjfw5": {
+        "name": "Mill-pond snakes",
+        "zone": "s6b02igy",
+        "levels": "15",
+        "why": "Water snakes in the mill pond and the brook's pools.",
+        "quests": [
+          "bmsnake1"
+        ]
+      },
+      "mscgk9p1": {
+        "name": "Heath wolves",
+        "zone": "s6b02igy",
+        "levels": "17",
+        "why": "Wolves on the south rise, hunting the Burrages' goats.",
+        "quests": [
+          "bmgoats1"
+        ]
+      },
+      "1vwtoshk": {
+        "name": "Brask's watch",
+        "zone": "s6b02igy",
+        "levels": "17-18",
+        "why": "Brask's crew, silent and sleepless, guarding the ruins on Crownhill.",
+        "quests": [
+          "mcwatch1",
+          "mccoins1"
+        ]
+      },
+      "4k3xdu13": {
+        "name": "Brask's watch, the cellars' mouth",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "More of the crew round the cellar steps.",
+        "quests": [
+          "mcwatch1",
+          "mccoins1"
+        ]
+      },
+      "pxkol38x": {
+        "name": "Crown-touched foxes",
+        "zone": "s6b02igy",
+        "levels": "19",
+        "why": "Foxes in the old park, changed by whatever is under the hill.",
+        "quests": [
+          "mccrown2"
+        ]
+      },
+      "uaxq7rwj": {
+        "name": "Crown-touched badgers",
+        "zone": "s6b02igy",
+        "levels": "19",
+        "why": "Badgers in the park's west woods, changed too.",
+        "quests": [
+          "mccrown2"
+        ]
+      },
+      "2zi1j8wo": {
+        "name": "Crabs, Gull Bluff",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crabs on the low ground near Gull Bluff.",
+        "quests": []
+      },
+      "txe5g6hn": {
+        "name": "Crabs, Gull Bluff",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crabs on the low ground near Gull Bluff.",
+        "quests": []
+      },
+      "4ey177h7": {
+        "name": "Crabs, Gull Bluff",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crabs on the low ground near Gull Bluff.",
+        "quests": []
+      },
+      "f4m16r57": {
+        "name": "Wolves, the Coast Road",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near the Coast Road.",
+        "quests": []
+      },
+      "vxq4ffwv": {
+        "name": "Crabs, Hollins estate",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crabs on the low ground near Hollins estate.",
+        "quests": []
+      },
+      "0igto1sj": {
+        "name": "Crabs, Hollins estate",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crabs on the low ground near Hollins estate.",
+        "quests": []
+      },
+      "fn7nmtkf": {
+        "name": "Crows, Hollins estate",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near Hollins estate.",
+        "quests": []
+      },
+      "ygq5x4qp": {
+        "name": "Wolves, the Coast Road",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near the Coast Road.",
+        "quests": []
+      },
+      "k3jigcnb": {
+        "name": "Wolves, the Coast Road",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near the Coast Road.",
+        "quests": []
+      },
+      "1kflchlo": {
+        "name": "Wolves, the Coast Road",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near the Coast Road.",
+        "quests": []
+      },
+      "uf73bo81": {
+        "name": "Wolves, Hollins estate",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near Hollins estate.",
+        "quests": []
+      },
+      "6eiebsa1": {
+        "name": "Wolves, Gull Bluff",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near Gull Bluff.",
+        "quests": []
+      },
+      "vw82bl95": {
+        "name": "Wolves, Gull Bluff",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near Gull Bluff.",
+        "quests": []
+      },
+      "xtsjndj7": {
+        "name": "Wolves, the Coast Road",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near the Coast Road.",
+        "quests": []
+      },
+      "ywjiuwv0": {
+        "name": "Crows, Hollins Fields",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near Hollins Fields.",
+        "quests": []
+      },
+      "qp280gsr": {
+        "name": "Wolves, Sowerby Fields",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near Sowerby Fields.",
+        "quests": []
+      },
+      "6bxclozq": {
+        "name": "Wolves, Sowerby Fields",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near Sowerby Fields.",
+        "quests": []
+      },
+      "s5hf9kdv": {
+        "name": "Wolves, the Coast Road",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near the Coast Road.",
+        "quests": []
+      },
+      "wl75a21v": {
+        "name": "Wolves, the Coast Road",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the high ground near the Coast Road.",
+        "quests": []
+      },
+      "0u79klxc": {
+        "name": "Crows, Hollins Fields",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near Hollins Fields.",
+        "quests": []
+      },
+      "mydyl7dc": {
+        "name": "Wolves, Sowerby",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near Sowerby.",
+        "quests": []
+      },
+      "wuepen0z": {
+        "name": "Heath adders, Sowerby Fields",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Heath adders on the high ground near Sowerby Fields.",
+        "quests": []
+      },
+      "jnw2j0wz": {
+        "name": "Heath adders, Brennock Heath",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Heath adders on the high ground near Brennock Heath.",
+        "quests": []
+      },
+      "le2day1j": {
+        "name": "Crows, the Hanger",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near the Hanger.",
+        "quests": []
+      },
+      "ibrqb85t": {
+        "name": "Crows, the Hanger",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near the Hanger.",
+        "quests": []
+      },
+      "lzgtzcdw": {
+        "name": "Wolves, Sowerby Fields",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Wolves on the low ground near Sowerby Fields.",
+        "quests": []
+      },
+      "6nqs4f9j": {
+        "name": "Heath adders, Brennock Heath",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Heath adders on the high ground near Brennock Heath.",
+        "quests": []
+      },
+      "jynlhrwr": {
+        "name": "Heath adders, Brennock Heath",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Heath adders on the high ground near Brennock Heath.",
+        "quests": []
+      },
+      "1o3pbdij": {
+        "name": "Crows, the Hanger",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near the Hanger.",
+        "quests": []
+      },
+      "d0c4skgf": {
+        "name": "Crows, the Hanger",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near the Hanger.",
+        "quests": []
+      },
+      "h1dy9bds": {
+        "name": "Boars, Sowerby",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Boars on the low ground near Sowerby.",
+        "quests": []
+      },
+      "qgj9mtx6": {
+        "name": "Heath adders, Brennock Heath",
+        "zone": "s6b02igy",
+        "levels": "15-16",
+        "why": "Heath adders on the high ground near Brennock Heath.",
+        "quests": []
+      },
+      "3nxu5r6r": {
+        "name": "Crows, the Hanger",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near the Hanger.",
+        "quests": []
+      },
+      "m8t68fno": {
+        "name": "Crows, the Hanger",
+        "zone": "s6b02igy",
+        "levels": "10-11",
+        "why": "Crows on the low ground near the Hanger.",
+        "quests": []
+      },
+      "2fm18v9j": {
+        "name": "Boars, Brook Vale",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Boars on the high ground near Brook Vale.",
+        "quests": []
+      },
+      "a8o9ikxt": {
+        "name": "Heath adders, Brennock mill",
+        "zone": "s6b02igy",
+        "levels": "15-16",
+        "why": "Heath adders on the high ground near Brennock mill.",
+        "quests": []
+      },
+      "wr7e1tef": {
+        "name": "Brown bears, Stepping Vale",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Brown bears on the high ground near Stepping Vale.",
+        "quests": []
+      },
+      "93qy2h0d": {
+        "name": "Hill boars, Crown Ford",
+        "zone": "s6b02igy",
+        "levels": "12-13",
+        "why": "Hill boars on the low ground near Crown Ford.",
+        "quests": []
+      },
+      "nik6o7fy": {
+        "name": "Boars, Crown Ford",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Boars on the high ground near Crown Ford.",
+        "quests": []
+      },
+      "1ckaa6jy": {
+        "name": "Boars, Crown Ford",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Boars on the low ground near Crown Ford.",
+        "quests": []
+      },
+      "e0kkrx3f": {
+        "name": "Crown-touched badgers, Crown Ford",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "Crown-touched badgers on the high ground near Crown Ford.",
+        "quests": []
+      },
+      "lv87v91p": {
+        "name": "Crown-touched badgers, Crownhill",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "Crown-touched badgers on the high ground near Crownhill.",
+        "quests": []
+      },
+      "yzqvodrl": {
+        "name": "Crown-touched badgers, Brennock mill",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "Crown-touched badgers on the high ground near Brennock mill.",
+        "quests": []
+      },
+      "uw8pj2ul": {
+        "name": "Brown bears, Stepping Vale",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Brown bears on the high ground near Stepping Vale.",
+        "quests": []
+      },
+      "pvkv7u84": {
+        "name": "Brown bears, Stepping Vale",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Brown bears on the high ground near Stepping Vale.",
+        "quests": []
+      },
+      "k6cz9vzi": {
+        "name": "Crown-touched badgers, Crown Ford",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "Crown-touched badgers on the high ground near Crown Ford.",
+        "quests": []
+      },
+      "2wzeabka": {
+        "name": "Crown-touched foxes, Crownhill",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "Crown-touched foxes on the high ground near Crownhill.",
+        "quests": []
+      },
+      "b5iask2d": {
+        "name": "Brown bears, the East Hills",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Brown bears on the high ground near the East Hills.",
+        "quests": []
+      },
+      "wwnwu1v8": {
+        "name": "Hill boars, the East Hills",
+        "zone": "s6b02igy",
+        "levels": "12-13",
+        "why": "Hill boars on the low ground near the East Hills.",
+        "quests": []
+      },
+      "xprmsp7s": {
+        "name": "Crown-touched foxes, Crownhill Park",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "Crown-touched foxes on the high ground near Crownhill Park.",
+        "quests": []
+      },
+      "l2b9sbqz": {
+        "name": "Crown-touched foxes, Crownhill Park",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "Crown-touched foxes on the high ground near Crownhill Park.",
+        "quests": []
+      },
+      "8j488w5d": {
+        "name": "Brown bears, the East Hills",
+        "zone": "s6b02igy",
+        "levels": "13-14",
+        "why": "Brown bears on the high ground near the East Hills.",
+        "quests": []
+      },
+      "zxb15ob2": {
+        "name": "Hill boars, the East Hills",
+        "zone": "s6b02igy",
+        "levels": "12-13",
+        "why": "Hill boars on the low ground near the East Hills.",
+        "quests": []
+      },
+      "kk3mo3qy": {
+        "name": "Boars, Moor's camp",
+        "zone": "s6b02igy",
+        "levels": "15-16",
+        "why": "Boars on the low ground near Moor's camp.",
+        "quests": []
+      },
+      "wcz1r9ha": {
+        "name": "Crown-touched foxes, Crownhill Park",
+        "zone": "s6b02igy",
+        "levels": "18-19",
+        "why": "Crown-touched foxes on the high ground near Crownhill Park.",
+        "quests": []
+      },
+      "9lnjivia": {
+        "name": "Cliff spiders, the East Hills",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the high ground near the East Hills.",
+        "quests": []
+      },
+      "k0j3w6fe": {
+        "name": "Cliff spiders, the East Hills",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the high ground near the East Hills.",
+        "quests": []
+      },
+      "i32d0tt1": {
+        "name": "Cliff spiders, the Reeds",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the low ground near the Reeds.",
+        "quests": []
+      },
+      "5392m6fe": {
+        "name": "Boars, the Reeds",
+        "zone": "s6b02igy",
+        "levels": "15-16",
+        "why": "Boars on the high ground near the Reeds.",
+        "quests": []
+      },
+      "xcledyhd": {
+        "name": "Wolves, East Heath",
+        "zone": "s6b02igy",
+        "levels": "16-17",
+        "why": "Wolves on the high ground near East Heath.",
+        "quests": []
+      },
+      "4c1ncjbz": {
+        "name": "Wolves, East Heath",
+        "zone": "s6b02igy",
+        "levels": "16-17",
+        "why": "Wolves on the high ground near East Heath.",
+        "quests": []
+      },
+      "go62pglw": {
+        "name": "Cliff spiders, Tollbridge",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the low ground near Tollbridge.",
+        "quests": []
+      },
+      "otvg7g9h": {
+        "name": "Cliff spiders, Tollbridge",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the low ground near Tollbridge.",
+        "quests": []
+      },
+      "35p2avjy": {
+        "name": "Cliff spiders, Tollbridge",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the high ground near Tollbridge.",
+        "quests": []
+      },
+      "6cfhjwat": {
+        "name": "Cliff spiders, the Reeds",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the high ground near the Reeds.",
+        "quests": []
+      },
+      "0aqlp0t1": {
+        "name": "Boars, the Reeds",
+        "zone": "s6b02igy",
+        "levels": "15-16",
+        "why": "Boars on the high ground near the Reeds.",
+        "quests": []
+      },
+      "rv9l2iex": {
+        "name": "Wolves, East Heath",
+        "zone": "s6b02igy",
+        "levels": "16-17",
+        "why": "Wolves on the high ground near East Heath.",
+        "quests": []
+      },
+      "dyl4bo07": {
+        "name": "Wolves, East Heath",
+        "zone": "s6b02igy",
+        "levels": "16-17",
+        "why": "Wolves on the high ground near East Heath.",
+        "quests": []
+      },
+      "suzx7aok": {
+        "name": "Cliff spiders, Tollbridge",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the low ground near Tollbridge.",
+        "quests": []
+      },
+      "s0vn4l5n": {
+        "name": "Cliff spiders, Tollbridge",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the low ground near Tollbridge.",
+        "quests": []
+      },
+      "giqqjjum": {
+        "name": "Cliff spiders, Tollbridge",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the low ground near Tollbridge.",
+        "quests": []
+      },
+      "i8j62b3x": {
+        "name": "Wolves, East Heath",
+        "zone": "s6b02igy",
+        "levels": "16-17",
+        "why": "Wolves on the high ground near East Heath.",
+        "quests": []
+      },
+      "b1ix3x0i": {
+        "name": "Wolves, East Heath",
+        "zone": "s6b02igy",
+        "levels": "16-17",
+        "why": "Wolves on the high ground near East Heath.",
+        "quests": []
+      },
+      "entghhe8": {
+        "name": "Cliff spiders, Tollbridge",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the high ground near Tollbridge.",
+        "quests": []
+      },
+      "bmiej5ue": {
+        "name": "Cliff spiders, Tollbridge",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the low ground near Tollbridge.",
+        "quests": []
+      },
+      "036ehq3g": {
+        "name": "Cliff spiders, Wenn Falls",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the low ground near Wenn Falls.",
+        "quests": []
+      },
+      "qgso6ak5": {
+        "name": "Cliff spiders, Wenn Falls",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the high ground near Wenn Falls.",
+        "quests": []
+      },
+      "7t9ix4tr": {
+        "name": "Boars, Wenn Falls",
+        "zone": "s6b02igy",
+        "levels": "15-16",
+        "why": "Boars on the high ground near Wenn Falls.",
+        "quests": []
+      },
+      "1a9ai3w9": {
+        "name": "Cliff spiders, Wenn Falls",
+        "zone": "s6b02igy",
+        "levels": "14-15",
+        "why": "Cliff spiders on the high ground near Wenn Falls.",
+        "quests": []
+      },
+      "knbnkisv": {
+        "name": "Boars, Wenn Falls",
+        "zone": "s6b02igy",
+        "levels": "15-16",
+        "why": "Boars on the low ground near Wenn Falls.",
+        "quests": []
+      }
+    },
     "npcs": {
       "swreeve1": {
         "name": "Reeve Odile Marchbank",
