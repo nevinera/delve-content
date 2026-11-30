@@ -1981,6 +1981,76 @@
         8
       ],
       "shown": true
+    },
+    {
+      "id": "0t6osdv5",
+      "name": "market hub",
+      "type": "town",
+      "at": [
+        7900,
+        27500
+      ],
+      "levels": [
+        10,
+        15
+      ],
+      "shown": true
+    },
+    {
+      "id": "mswuo9jr",
+      "name": "estate hub",
+      "type": "dwelling",
+      "at": [
+        5900,
+        25900
+      ],
+      "levels": [
+        11,
+        14
+      ],
+      "shown": true
+    },
+    {
+      "id": "r7k3g73t",
+      "name": "bridge hub",
+      "type": "outpost",
+      "at": [
+        14300,
+        26000
+      ],
+      "levels": [
+        13,
+        17
+      ],
+      "shown": true
+    },
+    {
+      "id": "s1tobk6p",
+      "name": "mill hub",
+      "type": "dwelling",
+      "at": [
+        10000,
+        28700
+      ],
+      "levels": [
+        14,
+        18
+      ],
+      "shown": true
+    },
+    {
+      "id": "2gr1aqiw",
+      "name": "watch hub",
+      "type": "front",
+      "at": [
+        12300,
+        27000
+      ],
+      "levels": [
+        16,
+        20
+      ],
+      "shown": true
     }
   ],
   "dungeons": [],

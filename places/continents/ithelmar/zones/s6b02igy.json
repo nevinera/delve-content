@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "notes": {
+    "zones": {
+      "s6b02igy": {
+        "name": "Southern heartland",
+        "story": "Levels 10 to 20, south of the start over the south-bank hills. The Tennelys' own country, open farmland round their burned seat at Crownhill. The Council promised the land to the families who farmed it and sold some fairly, some twice, and kept the best. The trouble is mostly people, short of hands with the young men levied for the gap. Its one buried horror is under Crownhill.",
+        "parts": [
+          "The hills: the south slopes of the south-bank hills along the north border, rough and wooded, crossed from the Northern heartland at the ford gap above Sowerby and the stepping-stones gap. Opens south onto the river meadows.",
+          "Hollins and the coast: wheat country on the coast plain north of the river mouth, under the hills' west end, with the Hollins estate's barns. Opens east along the river meadows and south over the river by Sowerby's crossing.",
+          "Sowerby's fields: open farmland south of the river round the market town, down to the coast road and the sea cliffs. Opens north over the river, east past Crownhill's park and south-east up the brook to Brennock.",
+          "Crownhill: the hill in the middle with the burned house on top, its old park and woods round it, and Moor's camp in the woods on its north-east side. Opens west to Sowerby's fields, south to Brennock and east to the cliff foot.",
+          "The cliff foot: the corridor between the hills' east end and the plateau cliff, where the river comes off the plateau in a falls, with Tollbridge below it and the smugglers' reeds downstream. Opens north to the lake road into the Northern heartland, west down the river, and up the cliff to the Cascade wood.",
+          "The south rise: a low wooded rise along the south border, with Brennock mill where its brook drops toward the river. Opens south over the fords on the road to Wyeford in the Riverlands."
+        ],
+        "barriers": [
+          "The south-bank hills, hard, along the north border: crossed only at the ford gap, the stepping-stones gap and the cliff-foot corridor.",
+          "The plateau cliff, hard, along the east border: one climb, near Tollbridge, up to the Cascade wood.",
+          "The river, soft, across the zone from the falls west to the sea: crossed at Tollbridge, by the ford below Crownhill and by Sowerby's crossing.",
+          "Crownhill's park and woods, soft, between Sowerby's fields and the cliff foot: a wall and thick woods round the hill, crossed by the old drive and the park's gaps.",
+          "The south rise, soft, along the south border: wooded, crossed by the Wyeford road's fords."
+        ]
+      }
+    },
+    "hubs": {
+      "0t6osdv5": {
+        "name": "market hub",
+        "zone": "s6b02igy",
+        "site": "A low rise just above the river's south-bank meadows, dry, with a well and flat ground for a market square.",
+        "situation": "Where the ford road down from the Northern heartland crosses the river and meets the coast road: every cart in the west of the zone passes through."
+      },
+      "mswuo9jr": {
+        "name": "estate hub",
+        "zone": "s6b02igy",
+        "site": "Sheltered coast plain under the hills' west end, with a brook off the hills for the barns and stock.",
+        "situation": "The edge between the hills and the wheat land, the best ground on the coast, which is why the Tennelys kept it and the Council kept it after them."
+      },
+      "r7k3g73t": {
+        "name": "bridge hub",
+        "zone": "s6b02igy",
+        "site": "The river's north bank below the falls, on a terrace above floods, at the narrows between the hills' east end and the plateau cliff.",
+        "situation": "The one bridge on the lake road south, at a narrows nobody can go round, so a toll pays; and the foot of the climb to the Cascade wood."
+      },
+      "s1tobk6p": {
+        "name": "mill hub",
+        "zone": "s6b02igy",
+        "site": "A green beside the brook where it drops off the south rise, with a mill pond above the drop.",
+        "situation": "The brook's fall, the only head of water for a mill in the flat south, and the crossroads of the Wyeford road and the lane to Sowerby."
+      },
+      "2gr1aqiw": {
+        "name": "watch hub",
+        "zone": "s6b02igy",
+        "site": "A clearing in the park's woods on Crownhill's north-east slope, with a spring, out of sight of the road.",
+        "situation": "In sight of the ruins on the hill's top but hidden from the farms and the road: the Greycoats watch without being watched."
+      }
+    }
+  }
+}
