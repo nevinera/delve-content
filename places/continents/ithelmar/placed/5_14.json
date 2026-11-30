@@ -1,0 +1,39 @@
+{
+ "version": 2,
+ "objects": [
+  {
+   "id": "obja9ye5",
+   "type": "built:broad011",
+   "at": [
+    10295.4,
+    29200.1
+   ],
+   "yaw": 1.9262,
+   "scale": 1,
+   "road": "roada7sd"
+  },
+  {
+   "id": "objg43aa",
+   "type": "built:broad011",
+   "at": [
+    10372,
+    29357
+   ],
+   "yaw": 5.0991,
+   "scale": 1,
+   "road": "roada7sd"
+  },
+  {
+   "id": "objg9db3",
+   "type": "built:broad011",
+   "at": [
+    10420.4,
+    29494.9
+   ],
+   "yaw": 1.9189,
+   "scale": 1,
+   "road": "roada7sd"
+  }
+ ],
+ "slabs": []
+}

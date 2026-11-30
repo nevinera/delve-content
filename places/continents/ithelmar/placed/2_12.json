@@ -1,0 +1,160 @@
+{
+ "version": 2,
+ "objects": [
+  {
+   "id": "obj08knl",
+   "type": "built:broad010",
+   "at": [
+    6135.5,
+    26378.7
+   ],
+   "yaw": 2.9144,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objv7ku4",
+   "type": "built:broad010",
+   "at": [
+    6136.8,
+    26362.4
+   ],
+   "yaw": 6.2288,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj956ip",
+   "type": "built:broad010",
+   "at": [
+    6115.1,
+    26375.9
+   ],
+   "yaw": 2.9664,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objr0b44",
+   "type": "built:broad010",
+   "at": [
+    6118.7,
+    26359.9
+   ],
+   "yaw": 5.9473,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj4btnp",
+   "type": "built:broad010",
+   "at": [
+    6096.3,
+    26370.4
+   ],
+   "yaw": 2.9852,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objtifjs",
+   "type": "built:broad010",
+   "at": [
+    6101.2,
+    26354.8
+   ],
+   "yaw": 5.8214,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objou90u",
+   "type": "built:broad010",
+   "at": [
+    6076.6,
+    26366.1
+   ],
+   "yaw": 3.1558,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj8pusf",
+   "type": "built:broad010",
+   "at": [
+    6077.9,
+    26349.8
+   ],
+   "yaw": 6.0265,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj6ufw6",
+   "type": "built:broad010",
+   "at": [
+    6057.4,
+    26366.3
+   ],
+   "yaw": 3.1879,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objo4ytx",
+   "type": "built:broad010",
+   "at": [
+    6056.8,
+    26349.9
+   ],
+   "yaw": 0.1955,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objhkxhy",
+   "type": "built:broad010",
+   "at": [
+    6038.6,
+    26365.8
+   ],
+   "yaw": 2.8747,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objmmygx",
+   "type": "built:broad010",
+   "at": [
+    6040.2,
+    26349.5
+   ],
+   "yaw": 5.9977,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objg7vbe",
+   "type": "built:broad010",
+   "at": [
+    6016.4,
+    26361
+   ],
+   "yaw": 3.058,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj9pq0i",
+   "type": "built:broad010",
+   "at": [
+    6019.7,
+    26344.9
+   ],
+   "yaw": 6.2646,
+   "scale": 1.4,
+   "road": "roadw197"
+  }
+ ],
+ "slabs": []
+}

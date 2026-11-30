@@ -1,0 +1,4395 @@
+{
+ "version": 2,
+ "objects": [
+  {
+   "id": "obj94l82",
+   "type": "built:broad010",
+   "at": [
+    8130.7,
+    26629.1
+   ],
+   "yaw": 4.3798,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj0pe5i",
+   "type": "built:broad010",
+   "at": [
+    8126.4,
+    26645.7
+   ],
+   "yaw": 4.6212,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objn0sk8",
+   "type": "built:broad010",
+   "at": [
+    8110.1,
+    26643.6
+   ],
+   "yaw": 1.4797,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj5m7x3",
+   "type": "built:broad010",
+   "at": [
+    8125.3,
+    26662.7
+   ],
+   "yaw": 4.8188,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj73sn1",
+   "type": "built:broad010",
+   "at": [
+    8108.9,
+    26662.2
+   ],
+   "yaw": 1.6657,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objsraiv",
+   "type": "built:broad010",
+   "at": [
+    8122.7,
+    26686.4
+   ],
+   "yaw": 4.4635,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objbigtz",
+   "type": "built:broad010",
+   "at": [
+    8106.6,
+    26683.2
+   ],
+   "yaw": 1.4875,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objo1wvz",
+   "type": "built:broad010",
+   "at": [
+    8119.1,
+    26701.7
+   ],
+   "yaw": 4.3604,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj0xu8n",
+   "type": "built:broad010",
+   "at": [
+    8103.2,
+    26697.9
+   ],
+   "yaw": 1.2345,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objcbl9l",
+   "type": "built:broad010",
+   "at": [
+    8115.1,
+    26720.7
+   ],
+   "yaw": 4.5349,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objlgv6v",
+   "type": "built:broad010",
+   "at": [
+    8099,
+    26717.6
+   ],
+   "yaw": 1.4573,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj7fyxw",
+   "type": "built:broad010",
+   "at": [
+    8110.1,
+    26742.2
+   ],
+   "yaw": 4.5329,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj77gw7",
+   "type": "built:broad010",
+   "at": [
+    8094.4,
+    26737.7
+   ],
+   "yaw": 1.2645,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objh6rqd",
+   "type": "built:broad010",
+   "at": [
+    8103.4,
+    26762.8
+   ],
+   "yaw": 4.4879,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objzz75y",
+   "type": "built:broad010",
+   "at": [
+    8087.6,
+    26758.4
+   ],
+   "yaw": 1.3308,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objxtggo",
+   "type": "built:broad010",
+   "at": [
+    8100.2,
+    26780.7
+   ],
+   "yaw": 4.7556,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj7mq60",
+   "type": "built:broad010",
+   "at": [
+    8083.8,
+    26780
+   ],
+   "yaw": 1.6506,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj8f45g",
+   "type": "built:broad010",
+   "at": [
+    8087.7,
+    26860.4
+   ],
+   "yaw": 4.8719,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objj473g",
+   "type": "built:broad010",
+   "at": [
+    8071.4,
+    26861.3
+   ],
+   "yaw": 1.7616,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj3qwbb",
+   "type": "built:broad010",
+   "at": [
+    8088.7,
+    26877.1
+   ],
+   "yaw": 4.6902,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objdsw8q",
+   "type": "built:broad010",
+   "at": [
+    8072.3,
+    26877.6
+   ],
+   "yaw": 1.7217,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objev7gx",
+   "type": "built:broad010",
+   "at": [
+    8089.1,
+    26895.9
+   ],
+   "yaw": 4.7183,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objz1xu7",
+   "type": "built:broad010",
+   "at": [
+    8072.7,
+    26896.4
+   ],
+   "yaw": 1.7955,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objc6rg3",
+   "type": "built:broad010",
+   "at": [
+    8091.8,
+    26918.5
+   ],
+   "yaw": 4.8922,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objd19jq",
+   "type": "built:broad010",
+   "at": [
+    8075.7,
+    26921.6
+   ],
+   "yaw": 1.952,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objk9bbk",
+   "type": "built:broad010",
+   "at": [
+    8095.3,
+    26937.3
+   ],
+   "yaw": 4.8835,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objsb9hh",
+   "type": "built:broad010",
+   "at": [
+    8079,
+    26939.3
+   ],
+   "yaw": 1.6771,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objkpzqs",
+   "type": "built:broad010",
+   "at": [
+    8095.4,
+    26956.2
+   ],
+   "yaw": 4.7277,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj91a0o",
+   "type": "built:broad010",
+   "at": [
+    8079.1,
+    26954.9
+   ],
+   "yaw": 1.4145,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objh2sls",
+   "type": "built:broad010",
+   "at": [
+    8092.7,
+    26979.9
+   ],
+   "yaw": 4.4558,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj1lsgp",
+   "type": "built:broad010",
+   "at": [
+    8076.3,
+    26978.8
+   ],
+   "yaw": 1.5466,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj9esl9",
+   "type": "built:broad010",
+   "at": [
+    8093.5,
+    26996.8
+   ],
+   "yaw": 4.7301,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objtd7nv",
+   "type": "built:broad010",
+   "at": [
+    8077.3,
+    26999.1
+   ],
+   "yaw": 1.9039,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objlwzch",
+   "type": "built:broad010",
+   "at": [
+    8096.6,
+    27018.4
+   ],
+   "yaw": 4.9441,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objhso54",
+   "type": "built:broad010",
+   "at": [
+    8080.3,
+    27020.3
+   ],
+   "yaw": 1.634,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objj6vqy",
+   "type": "built:broad010",
+   "at": [
+    8097.9,
+    27035.4
+   ],
+   "yaw": 4.7267,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objf9ddc",
+   "type": "built:broad010",
+   "at": [
+    8081.5,
+    27036.4
+   ],
+   "yaw": 1.4645,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objstifz",
+   "type": "built:broad010",
+   "at": [
+    8099.6,
+    27056
+   ],
+   "yaw": 4.7156,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj18b8w",
+   "type": "built:broad010",
+   "at": [
+    8083.3,
+    27057.9
+   ],
+   "yaw": 1.7493,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj935db",
+   "type": "built:broad010",
+   "at": [
+    8101.5,
+    27075.6
+   ],
+   "yaw": 4.8509,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objdyp5u",
+   "type": "built:broad010",
+   "at": [
+    8085.1,
+    27076
+   ],
+   "yaw": 1.4082,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj95nbx",
+   "type": "built:broad010",
+   "at": [
+    8100.2,
+    27098.3
+   ],
+   "yaw": 4.392,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objgr5t4",
+   "type": "built:broad010",
+   "at": [
+    8083.9,
+    27096.2
+   ],
+   "yaw": 1.3594,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objcgwrg",
+   "type": "built:broad010",
+   "at": [
+    8098.6,
+    27117.9
+   ],
+   "yaw": 4.6576,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj3ub60",
+   "type": "built:broad010",
+   "at": [
+    8082.2,
+    27118.2
+   ],
+   "yaw": 1.4803,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objkcz5d",
+   "type": "built:broad010",
+   "at": [
+    8101.3,
+    27135.7
+   ],
+   "yaw": 4.8022,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objz5am0",
+   "type": "built:broad010",
+   "at": [
+    8085.3,
+    27139.4
+   ],
+   "yaw": 1.7575,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objqmcp0",
+   "type": "built:broad010",
+   "at": [
+    8105.1,
+    27154.7
+   ],
+   "yaw": 4.9814,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objr30u4",
+   "type": "built:broad010",
+   "at": [
+    8088.8,
+    27156.7
+   ],
+   "yaw": 1.4987,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj6f413",
+   "type": "built:broad010",
+   "at": [
+    8106,
+    27175.3
+   ],
+   "yaw": 4.5952,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj2mgih",
+   "type": "built:broad010",
+   "at": [
+    8089.6,
+    27174.9
+   ],
+   "yaw": 1.4121,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objx2682",
+   "type": "built:broad010",
+   "at": [
+    8106,
+    27198.8
+   ],
+   "yaw": 4.6678,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objhij9z",
+   "type": "built:broad010",
+   "at": [
+    8089.6,
+    27199.5
+   ],
+   "yaw": 1.6084,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj34dfy",
+   "type": "built:broad010",
+   "at": [
+    8106.6,
+    27214.7
+   ],
+   "yaw": 4.7477,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objj8a7b",
+   "type": "built:broad010",
+   "at": [
+    8090.2,
+    27214.9
+   ],
+   "yaw": 1.3958,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objci7t1",
+   "type": "built:broad010",
+   "at": [
+    8107,
+    27234.2
+   ],
+   "yaw": 4.9734,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "obj65lew",
+   "type": "built:broad010",
+   "at": [
+    8090.7,
+    27235.3
+   ],
+   "yaw": 1.7055,
+   "scale": 1.4,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objfs04o",
+   "type": "built:broad001",
+   "at": [
+    8075.8,
+    26966.3
+   ],
+   "yaw": 1.2666,
+   "scale": 1,
+   "road": "roadf2ki"
+  },
+  {
+   "id": "objfr8hl",
+   "type": "built:broad010",
+   "at": [
+    8067.4,
+    26851.9
+   ],
+   "yaw": 2.7319,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objuw5g3",
+   "type": "built:broad010",
+   "at": [
+    7983.6,
+    26801.8
+   ],
+   "yaw": 2.5553,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objulrid",
+   "type": "built:broad010",
+   "at": [
+    7990.6,
+    26787
+   ],
+   "yaw": 5.693,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objvyyud",
+   "type": "built:broad010",
+   "at": [
+    7964.7,
+    26790.4
+   ],
+   "yaw": 2.3325,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objr8r9z",
+   "type": "built:broad010",
+   "at": [
+    7975.1,
+    26777.8
+   ],
+   "yaw": 5.4056,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objbccrs",
+   "type": "built:broad010",
+   "at": [
+    7948.9,
+    26776.4
+   ],
+   "yaw": 2.5352,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objxj3py",
+   "type": "built:broad010",
+   "at": [
+    7959.6,
+    26764
+   ],
+   "yaw": 5.4926,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj61qml",
+   "type": "built:broad010",
+   "at": [
+    7931.6,
+    26764.4
+   ],
+   "yaw": 2.5207,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj4gbiw",
+   "type": "built:broad010",
+   "at": [
+    7939.1,
+    26749.9
+   ],
+   "yaw": 5.8975,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objgh4ku",
+   "type": "built:broad010",
+   "at": [
+    7918.3,
+    26757.7
+   ],
+   "yaw": 2.5155,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objegp3q",
+   "type": "built:broad010",
+   "at": [
+    7925.8,
+    26743.1
+   ],
+   "yaw": 5.8785,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objx6b5c",
+   "type": "built:broad010",
+   "at": [
+    7897.6,
+    26745.9
+   ],
+   "yaw": 2.7434,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objkjn6s",
+   "type": "built:broad010",
+   "at": [
+    7906.2,
+    26731.9
+   ],
+   "yaw": 5.7542,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objfankq",
+   "type": "built:broad010",
+   "at": [
+    7882.4,
+    26737
+   ],
+   "yaw": 2.7623,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj4d6qq",
+   "type": "built:broad010",
+   "at": [
+    7890.1,
+    26722.5
+   ],
+   "yaw": 5.9301,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objyxorb",
+   "type": "built:broad010",
+   "at": [
+    7864.6,
+    26727.5
+   ],
+   "yaw": 2.7578,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objzopdp",
+   "type": "built:broad010",
+   "at": [
+    7873.1,
+    26713.5
+   ],
+   "yaw": 5.6364,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objp2exf",
+   "type": "built:broad010",
+   "at": [
+    7846.8,
+    26714.6
+   ],
+   "yaw": 2.4768,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj3qpbk",
+   "type": "built:broad010",
+   "at": [
+    7857.7,
+    26702.3
+   ],
+   "yaw": 5.4648,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objasmvg",
+   "type": "built:broad010",
+   "at": [
+    7832.4,
+    26701.9
+   ],
+   "yaw": 2.5081,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj01i3g",
+   "type": "built:broad010",
+   "at": [
+    7842.3,
+    26688.7
+   ],
+   "yaw": 5.5641,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj5i175",
+   "type": "built:broad010",
+   "at": [
+    7817.7,
+    26693
+   ],
+   "yaw": 2.5465,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj91qmt",
+   "type": "built:broad010",
+   "at": [
+    7824.6,
+    26678.2
+   ],
+   "yaw": 6.0205,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objtxz6g",
+   "type": "built:broad010",
+   "at": [
+    7797,
+    26684.2
+   ],
+   "yaw": 2.8417,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objzznhp",
+   "type": "built:broad010",
+   "at": [
+    7804.2,
+    26669.5
+   ],
+   "yaw": 5.9481,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objd9rnn",
+   "type": "built:broad010",
+   "at": [
+    7778.2,
+    26672.9
+   ],
+   "yaw": 2.6504,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objx4s3k",
+   "type": "built:broad010",
+   "at": [
+    7787.6,
+    26659.5
+   ],
+   "yaw": 5.6836,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objipug0",
+   "type": "built:broad010",
+   "at": [
+    7761.8,
+    26661.5
+   ],
+   "yaw": 2.4414,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj39v0d",
+   "type": "built:broad010",
+   "at": [
+    7770.8,
+    26647.8
+   ],
+   "yaw": 5.7991,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objab2w6",
+   "type": "built:broad010",
+   "at": [
+    7745.9,
+    26651.3
+   ],
+   "yaw": 2.6858,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objetrf2",
+   "type": "built:broad010",
+   "at": [
+    7755,
+    26637.7
+   ],
+   "yaw": 5.5615,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objztr9n",
+   "type": "built:broad010",
+   "at": [
+    7729.2,
+    26639.1
+   ],
+   "yaw": 2.6099,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objqptqd",
+   "type": "built:broad010",
+   "at": [
+    7739.4,
+    26626.2
+   ],
+   "yaw": 5.531,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objgmocj",
+   "type": "built:broad010",
+   "at": [
+    7711.8,
+    26626.7
+   ],
+   "yaw": 2.773,
+   "scale": 1.4,
+   "road": "roadw197"
+  },
+  {
+   "id": "objju6rw",
+   "type": "built:broad001",
+   "at": [
+    7823.1,
+    26697.8
+   ],
+   "yaw": 2.7512,
+   "scale": 1,
+   "road": "roadw197"
+  },
+  {
+   "id": "obj3h747",
+   "type": "built:broad010",
+   "at": [
+    8087.9,
+    27250.3
+   ],
+   "yaw": 0.6382,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj2srv2",
+   "type": "built:broad010",
+   "at": [
+    8081.4,
+    27277.8
+   ],
+   "yaw": 3.6879,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objk0x2w",
+   "type": "built:broad010",
+   "at": [
+    8072.2,
+    27264.3
+   ],
+   "yaw": 0.526,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objz1ru8",
+   "type": "built:broad010",
+   "at": [
+    8067.2,
+    27287.4
+   ],
+   "yaw": 3.9412,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj82qhf",
+   "type": "built:broad010",
+   "at": [
+    8056.8,
+    27274.8
+   ],
+   "yaw": 0.8524,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxztlx",
+   "type": "built:broad010",
+   "at": [
+    8051.8,
+    27302.8
+   ],
+   "yaw": 4.0838,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objkttli",
+   "type": "built:broad010",
+   "at": [
+    8039.7,
+    27291.8
+   ],
+   "yaw": 0.7879,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objdhutf",
+   "type": "built:broad010",
+   "at": [
+    8037.3,
+    27317.8
+   ],
+   "yaw": 3.9903,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objwc462",
+   "type": "built:broad010",
+   "at": [
+    8026.1,
+    27305.8
+   ],
+   "yaw": 0.8893,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objhqtiq",
+   "type": "built:broad010",
+   "at": [
+    8025.3,
+    27328.9
+   ],
+   "yaw": 3.9751,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objb102o",
+   "type": "built:broad010",
+   "at": [
+    8014,
+    27316.9
+   ],
+   "yaw": 0.568,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj3g1ij",
+   "type": "built:broad010",
+   "at": [
+    8012.4,
+    27341.7
+   ],
+   "yaw": 3.8901,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj3wqss",
+   "type": "built:broad010",
+   "at": [
+    8000.6,
+    27330.3
+   ],
+   "yaw": 0.9137,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objjlytn",
+   "type": "built:broad010",
+   "at": [
+    7994.4,
+    27358.1
+   ],
+   "yaw": 3.5938,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj70dct",
+   "type": "built:broad010",
+   "at": [
+    7984.5,
+    27345
+   ],
+   "yaw": 0.7233,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objuen85",
+   "type": "built:broad010",
+   "at": [
+    7979.6,
+    27367.8
+   ],
+   "yaw": 3.8671,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj91f87",
+   "type": "built:broad010",
+   "at": [
+    7971,
+    27353.9
+   ],
+   "yaw": 0.6176,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obju2tz9",
+   "type": "built:broad010",
+   "at": [
+    7964.6,
+    27378.9
+   ],
+   "yaw": 3.8701,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj94kt9",
+   "type": "built:broad010",
+   "at": [
+    7953,
+    27367.3
+   ],
+   "yaw": 0.6999,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objj8w5n",
+   "type": "built:broad010",
+   "at": [
+    7950.6,
+    27395.4
+   ],
+   "yaw": 3.9866,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxlh0j",
+   "type": "built:broad010",
+   "at": [
+    7937.7,
+    27385.3
+   ],
+   "yaw": 0.7736,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objs1kg1",
+   "type": "built:broad010",
+   "at": [
+    7937.4,
+    27410
+   ],
+   "yaw": 3.7782,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objhhdcf",
+   "type": "built:broad010",
+   "at": [
+    7926.4,
+    27397.9
+   ],
+   "yaw": 0.8862,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objd3w6g",
+   "type": "built:broad010",
+   "at": [
+    7922.2,
+    27422.6
+   ],
+   "yaw": 3.8922,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objyww6x",
+   "type": "built:broad010",
+   "at": [
+    7912,
+    27409.7
+   ],
+   "yaw": 0.5955,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objrle1j",
+   "type": "built:broad010",
+   "at": [
+    7905.5,
+    27436.6
+   ],
+   "yaw": 3.7874,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objonxof",
+   "type": "built:broad010",
+   "at": [
+    7894.6,
+    27424.3
+   ],
+   "yaw": 0.8976,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objcw3ef",
+   "type": "built:broad010",
+   "at": [
+    7892.1,
+    27448
+   ],
+   "yaw": 3.9775,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objv2jd1",
+   "type": "built:broad010",
+   "at": [
+    7881.8,
+    27435.3
+   ],
+   "yaw": 0.7932,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj29l16",
+   "type": "built:broad010",
+   "at": [
+    7872.3,
+    27462.9
+   ],
+   "yaw": 3.9851,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objnnday",
+   "type": "built:broad010",
+   "at": [
+    7861.9,
+    27450.2
+   ],
+   "yaw": 0.6813,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objqgpu7",
+   "type": "built:broad010",
+   "at": [
+    7862.2,
+    27472.5
+   ],
+   "yaw": 4.1278,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj1b4mp",
+   "type": "built:broad010",
+   "at": [
+    7850.2,
+    27461.3
+   ],
+   "yaw": 0.8287,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objpkopz",
+   "type": "built:broad010",
+   "at": [
+    7849.5,
+    27488.6
+   ],
+   "yaw": 3.9745,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objfhdsw",
+   "type": "built:broad010",
+   "at": [
+    7836.7,
+    27478.3
+   ],
+   "yaw": 0.9666,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objmng5u",
+   "type": "built:broad010",
+   "at": [
+    7830.9,
+    27506.3
+   ],
+   "yaw": 3.6703,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj1y8mf",
+   "type": "built:broad010",
+   "at": [
+    7821.6,
+    27492.8
+   ],
+   "yaw": 0.8076,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objpwuaz",
+   "type": "built:broad010",
+   "at": [
+    7814.4,
+    27517.3
+   ],
+   "yaw": 3.5902,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj0aqc1",
+   "type": "built:broad010",
+   "at": [
+    7805.2,
+    27503.7
+   ],
+   "yaw": 0.6557,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objpm115",
+   "type": "built:broad010",
+   "at": [
+    7799.2,
+    27529.9
+   ],
+   "yaw": 3.975,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objfoidj",
+   "type": "built:broad010",
+   "at": [
+    7787.9,
+    27518
+   ],
+   "yaw": 0.6988,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj60ojp",
+   "type": "built:broad010",
+   "at": [
+    7787,
+    27541.5
+   ],
+   "yaw": 3.9994,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objt39wc",
+   "type": "built:broad010",
+   "at": [
+    7775.9,
+    27529.5
+   ],
+   "yaw": 0.763,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objqwvzq",
+   "type": "built:broad010",
+   "at": [
+    7770.6,
+    27556.2
+   ],
+   "yaw": 3.9678,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objpd3yh",
+   "type": "built:broad010",
+   "at": [
+    7759.6,
+    27544
+   ],
+   "yaw": 0.8296,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj1on6g",
+   "type": "built:broad010",
+   "at": [
+    7758.5,
+    27568.7
+   ],
+   "yaw": 3.8,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objr5doy",
+   "type": "built:broad010",
+   "at": [
+    7746.1,
+    27558
+   ],
+   "yaw": 1.0008,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj2we9r",
+   "type": "built:broad010",
+   "at": [
+    7743.1,
+    27585.9
+   ],
+   "yaw": 4.0415,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objlxt65",
+   "type": "built:broad010",
+   "at": [
+    7731.9,
+    27573.9
+   ],
+   "yaw": 0.6847,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objp6jxd",
+   "type": "built:broad010",
+   "at": [
+    7727.5,
+    27597.8
+   ],
+   "yaw": 3.8834,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objq1g7t",
+   "type": "built:broad010",
+   "at": [
+    7718.7,
+    27584
+   ],
+   "yaw": 0.6769,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objml9ui",
+   "type": "built:broad010",
+   "at": [
+    7709.7,
+    27609.1
+   ],
+   "yaw": 3.8596,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objtzjnr",
+   "type": "built:broad010",
+   "at": [
+    7699.6,
+    27596.2
+   ],
+   "yaw": 0.7456,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxsl40",
+   "type": "built:broad010",
+   "at": [
+    7696.9,
+    27621.1
+   ],
+   "yaw": 3.8634,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objlmdki",
+   "type": "built:broad010",
+   "at": [
+    7684.8,
+    27610.1
+   ],
+   "yaw": 0.9853,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objnd2hd",
+   "type": "built:broad010",
+   "at": [
+    7682.8,
+    27637.1
+   ],
+   "yaw": 4.072,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj4jptj",
+   "type": "built:broad010",
+   "at": [
+    7671.1,
+    27625.6
+   ],
+   "yaw": 0.6673,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objynyqo",
+   "type": "built:broad010",
+   "at": [
+    7667.5,
+    27651.4
+   ],
+   "yaw": 4.0198,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj0sd8m",
+   "type": "built:broad010",
+   "at": [
+    7656.6,
+    27639.1
+   ],
+   "yaw": 0.5616,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj26exf",
+   "type": "built:broad010",
+   "at": [
+    7655,
+    27663
+   ],
+   "yaw": 3.8418,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxivub",
+   "type": "built:broad010",
+   "at": [
+    7643.6,
+    27651.2
+   ],
+   "yaw": 0.8525,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objbuw0j",
+   "type": "built:broad010",
+   "at": [
+    7639.4,
+    27677.6
+   ],
+   "yaw": 4.0376,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj43gww",
+   "type": "built:broad010",
+   "at": [
+    7628.7,
+    27665.2
+   ],
+   "yaw": 0.5415,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj36bvs",
+   "type": "built:broad010",
+   "at": [
+    7625.3,
+    27687.9
+   ],
+   "yaw": 3.8535,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objcn5kr",
+   "type": "built:broad010",
+   "at": [
+    7616.3,
+    27674.2
+   ],
+   "yaw": 0.6093,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj4611k",
+   "type": "built:broad010",
+   "at": [
+    7607.1,
+    27700.7
+   ],
+   "yaw": 3.7711,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objldhjj",
+   "type": "built:broad010",
+   "at": [
+    7596.5,
+    27688.2
+   ],
+   "yaw": 0.8744,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj9fi20",
+   "type": "built:broad010",
+   "at": [
+    7591.7,
+    27714.6
+   ],
+   "yaw": 4.0284,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj92e5t",
+   "type": "built:broad010",
+   "at": [
+    7580.2,
+    27702.9
+   ],
+   "yaw": 0.7469,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objkzm9t",
+   "type": "built:broad010",
+   "at": [
+    7577,
+    27727.8
+   ],
+   "yaw": 3.6876,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objaz03b",
+   "type": "built:broad010",
+   "at": [
+    7566.9,
+    27714.9
+   ],
+   "yaw": 0.663,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objkz9zv",
+   "type": "built:broad010",
+   "at": [
+    7561,
+    27737.8
+   ],
+   "yaw": 3.4766,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxrlji",
+   "type": "built:broad010",
+   "at": [
+    7553.3,
+    27723.4
+   ],
+   "yaw": 0.5309,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objynplj",
+   "type": "built:broad010",
+   "at": [
+    7540.8,
+    27749.2
+   ],
+   "yaw": 3.8782,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objij7rz",
+   "type": "built:broad010",
+   "at": [
+    7532,
+    27735.4
+   ],
+   "yaw": 0.6726,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj1p2bj",
+   "type": "built:broad010",
+   "at": [
+    7523.9,
+    27760.1
+   ],
+   "yaw": 3.7512,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objdj9p8",
+   "type": "built:broad010",
+   "at": [
+    7515.3,
+    27746.1
+   ],
+   "yaw": 0.7466,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objh99j4",
+   "type": "built:broad010",
+   "at": [
+    7508.6,
+    27769
+   ],
+   "yaw": 3.7369,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objrvfuq",
+   "type": "built:broad010",
+   "at": [
+    7500.6,
+    27754.7
+   ],
+   "yaw": 0.5212,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objuqgit",
+   "type": "built:broad010",
+   "at": [
+    7490.7,
+    27780.7
+   ],
+   "yaw": 3.8101,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objp3kbp",
+   "type": "built:broad010",
+   "at": [
+    7480.2,
+    27768.1
+   ],
+   "yaw": 0.7449,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj1cxt0",
+   "type": "built:broad010",
+   "at": [
+    7477.2,
+    27793.1
+   ],
+   "yaw": 3.7219,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objhxbhm",
+   "type": "built:broad010",
+   "at": [
+    7465.9,
+    27781.3
+   ],
+   "yaw": 0.8874,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj9op3c",
+   "type": "built:broad010",
+   "at": [
+    7460.1,
+    27806.6
+   ],
+   "yaw": 3.5331,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objzz4kh",
+   "type": "built:broad010",
+   "at": [
+    7451.3,
+    27792.7
+   ],
+   "yaw": 0.7539,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objmkwi9",
+   "type": "built:broad010",
+   "at": [
+    7440.5,
+    27816.1
+   ],
+   "yaw": 3.499,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objj7lzi",
+   "type": "built:broad010",
+   "at": [
+    7433.8,
+    27801.2
+   ],
+   "yaw": 0.3951,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objbdgno",
+   "type": "built:broad010",
+   "at": [
+    7425.8,
+    27823.8
+   ],
+   "yaw": 3.6256,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objdw9nw",
+   "type": "built:broad010",
+   "at": [
+    7417,
+    27809.9
+   ],
+   "yaw": 0.4131,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objfrprh",
+   "type": "built:broad010",
+   "at": [
+    7411.8,
+    27833.8
+   ],
+   "yaw": 3.6919,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj2zooe",
+   "type": "built:broad010",
+   "at": [
+    7401.9,
+    27820.7
+   ],
+   "yaw": 0.7366,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objnz4a0",
+   "type": "built:broad010",
+   "at": [
+    7393.2,
+    27847.2
+   ],
+   "yaw": 3.8251,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objp2umq",
+   "type": "built:broad010",
+   "at": [
+    7384,
+    27833.5
+   ],
+   "yaw": 0.5337,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objy3o73",
+   "type": "built:broad010",
+   "at": [
+    7378.5,
+    27857.4
+   ],
+   "yaw": 3.6873,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obje5zh3",
+   "type": "built:broad010",
+   "at": [
+    7368.5,
+    27844.4
+   ],
+   "yaw": 0.6446,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj2apse",
+   "type": "built:broad010",
+   "at": [
+    7362.4,
+    27870.6
+   ],
+   "yaw": 3.7298,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objv808i",
+   "type": "built:broad010",
+   "at": [
+    7352.1,
+    27857.8
+   ],
+   "yaw": 0.832,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj71cqx",
+   "type": "built:broad010",
+   "at": [
+    7343.5,
+    27883
+   ],
+   "yaw": 3.5997,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objeey0g",
+   "type": "built:broad010",
+   "at": [
+    7336,
+    27868.4
+   ],
+   "yaw": 0.3869,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objma74j",
+   "type": "built:broad010",
+   "at": [
+    7326.2,
+    27890.6
+   ],
+   "yaw": 3.5063,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj0non7",
+   "type": "built:broad010",
+   "at": [
+    7319.5,
+    27875.6
+   ],
+   "yaw": 0.4745,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objr296y",
+   "type": "built:broad010",
+   "at": [
+    7311,
+    27899.2
+   ],
+   "yaw": 3.9078,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objjxd8n",
+   "type": "built:broad010",
+   "at": [
+    7301.6,
+    27885.7
+   ],
+   "yaw": 0.6228,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj6hs7l",
+   "type": "built:broad010",
+   "at": [
+    7296.6,
+    27911.6
+   ],
+   "yaw": 3.7147,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objmp5ng",
+   "type": "built:broad010",
+   "at": [
+    7285.6,
+    27899.5
+   ],
+   "yaw": 0.6055,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objcgu89",
+   "type": "built:broad010",
+   "at": [
+    7277.7,
+    27926.3
+   ],
+   "yaw": 3.7323,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objdkcq5",
+   "type": "built:broad010",
+   "at": [
+    7268.6,
+    27912.7
+   ],
+   "yaw": 0.5287,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objbbtr7",
+   "type": "built:broad010",
+   "at": [
+    7259.7,
+    27937.8
+   ],
+   "yaw": 3.6819,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objbbvw3",
+   "type": "built:broad010",
+   "at": [
+    7250.8,
+    27924
+   ],
+   "yaw": 0.4904,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj62l3y",
+   "type": "built:broad010",
+   "at": [
+    7246.1,
+    27947.1
+   ],
+   "yaw": 3.9283,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objbgbk4",
+   "type": "built:broad010",
+   "at": [
+    7236.9,
+    27933.5
+   ],
+   "yaw": 0.6191,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj58x58",
+   "type": "built:broad010",
+   "at": [
+    7226,
+    27958.9
+   ],
+   "yaw": 3.8072,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj09sd7",
+   "type": "built:broad010",
+   "at": [
+    7218.6,
+    27944.3
+   ],
+   "yaw": 0.3429,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objw5qlu",
+   "type": "built:broad010",
+   "at": [
+    7208.8,
+    27967.5
+   ],
+   "yaw": 3.5789,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objkfx40",
+   "type": "built:broad010",
+   "at": [
+    7200.8,
+    27953.2
+   ],
+   "yaw": 0.6155,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj3xk10",
+   "type": "built:broad010",
+   "at": [
+    7195.8,
+    27976.9
+   ],
+   "yaw": 3.7786,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objoe3id",
+   "type": "built:broad010",
+   "at": [
+    7184.7,
+    27964.9
+   ],
+   "yaw": 0.8907,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxcjdb",
+   "type": "built:broad010",
+   "at": [
+    7179.6,
+    27992.3
+   ],
+   "yaw": 3.6787,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj1lvx2",
+   "type": "built:broad010",
+   "at": [
+    7168.8,
+    27980
+   ],
+   "yaw": 0.5529,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objguy6p",
+   "type": "built:broad010",
+   "at": [
+    7164,
+    28003.4
+   ],
+   "yaw": 3.7594,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objqmm5l",
+   "type": "built:broad010",
+   "at": [
+    7155.7,
+    27989.2
+   ],
+   "yaw": 0.451,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objqgmye",
+   "type": "built:broad010",
+   "at": [
+    7142.5,
+    28014.6
+   ],
+   "yaw": 3.4981,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj7nf41",
+   "type": "built:broad010",
+   "at": [
+    7134.3,
+    28000.3
+   ],
+   "yaw": 0.6505,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj0bjcr",
+   "type": "built:broad010",
+   "at": [
+    7127.9,
+    28023.7
+   ],
+   "yaw": 3.7349,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj70q07",
+   "type": "built:broad010",
+   "at": [
+    7118.8,
+    28010.1
+   ],
+   "yaw": 0.5745,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objt5ak6",
+   "type": "built:broad010",
+   "at": [
+    7111.5,
+    28034.4
+   ],
+   "yaw": 3.6752,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objmxben",
+   "type": "built:broad010",
+   "at": [
+    7103,
+    28020.3
+   ],
+   "yaw": 0.4882,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objiikzj",
+   "type": "built:broad010",
+   "at": [
+    7095.3,
+    28044.3
+   ],
+   "yaw": 3.5678,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objl8la6",
+   "type": "built:broad010",
+   "at": [
+    7086,
+    28030.8
+   ],
+   "yaw": 0.6208,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj7xc9x",
+   "type": "built:broad010",
+   "at": [
+    7081.1,
+    28055.7
+   ],
+   "yaw": 3.8515,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objom7js",
+   "type": "built:broad010",
+   "at": [
+    7069.9,
+    28043.7
+   ],
+   "yaw": 0.6843,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obje8rd3",
+   "type": "built:broad010",
+   "at": [
+    7063.6,
+    28070.9
+   ],
+   "yaw": 3.6777,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj8tr5g",
+   "type": "built:broad010",
+   "at": [
+    7053.9,
+    28057.7
+   ],
+   "yaw": 0.8194,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj4j0qs",
+   "type": "built:broad010",
+   "at": [
+    7047.7,
+    28080
+   ],
+   "yaw": 3.4106,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objb9i5s",
+   "type": "built:broad010",
+   "at": [
+    7040.8,
+    28065.1
+   ],
+   "yaw": 0.5618,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objzbidp",
+   "type": "built:broad010",
+   "at": [
+    7028.7,
+    28088.5
+   ],
+   "yaw": 3.6451,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj69e6d",
+   "type": "built:broad010",
+   "at": [
+    7021.4,
+    28073.9
+   ],
+   "yaw": 0.4197,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objj1use",
+   "type": "built:broad010",
+   "at": [
+    7011.2,
+    28100.4
+   ],
+   "yaw": 3.9449,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objif9mq",
+   "type": "built:broad010",
+   "at": [
+    7001,
+    28087.6
+   ],
+   "yaw": 0.8759,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objvykhe",
+   "type": "built:broad010",
+   "at": [
+    6999.6,
+    28110.6
+   ],
+   "yaw": 3.6924,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objf3d9g",
+   "type": "built:broad010",
+   "at": [
+    6988.5,
+    28098.5
+   ],
+   "yaw": 0.7421,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objfaeip",
+   "type": "built:broad010",
+   "at": [
+    6984.7,
+    28123.6
+   ],
+   "yaw": 3.7674,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objcocr5",
+   "type": "built:broad010",
+   "at": [
+    6974.1,
+    28111.1
+   ],
+   "yaw": 0.7026,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj4jil1",
+   "type": "built:broad010",
+   "at": [
+    6967.3,
+    28139.8
+   ],
+   "yaw": 3.8502,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objevgu4",
+   "type": "built:broad010",
+   "at": [
+    6955.8,
+    28128
+   ],
+   "yaw": 0.8954,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objsjnpg",
+   "type": "built:broad010",
+   "at": [
+    6953.6,
+    28152.1
+   ],
+   "yaw": 3.6639,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obji2zl7",
+   "type": "built:broad010",
+   "at": [
+    6943.5,
+    28139.1
+   ],
+   "yaw": 0.5098,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj9ivw0",
+   "type": "built:broad010",
+   "at": [
+    6934.7,
+    28164.1
+   ],
+   "yaw": 3.7497,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objf0488",
+   "type": "built:broad010",
+   "at": [
+    6926.7,
+    28149.8
+   ],
+   "yaw": 0.7019,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxjrrz",
+   "type": "built:broad010",
+   "at": [
+    6920.9,
+    28172.8
+   ],
+   "yaw": 3.7496,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objtc56v",
+   "type": "built:broad010",
+   "at": [
+    6910.6,
+    28160
+   ],
+   "yaw": 0.7413,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objr48r8",
+   "type": "built:broad010",
+   "at": [
+    6907.6,
+    28185.9
+   ],
+   "yaw": 4.0993,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objieb2l",
+   "type": "built:broad010",
+   "at": [
+    6895.1,
+    28175.3
+   ],
+   "yaw": 0.688,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objl1dw2",
+   "type": "built:broad010",
+   "at": [
+    6891.1,
+    28203.7
+   ],
+   "yaw": 3.7774,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objadd61",
+   "type": "built:broad010",
+   "at": [
+    6880,
+    28191.6
+   ],
+   "yaw": 0.5955,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxvrdz",
+   "type": "built:broad010",
+   "at": [
+    6876.9,
+    28214.9
+   ],
+   "yaw": 3.8199,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objwyjuv",
+   "type": "built:broad010",
+   "at": [
+    6867.2,
+    28201.7
+   ],
+   "yaw": 0.5451,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objfnm0j",
+   "type": "built:broad010",
+   "at": [
+    6859.8,
+    28228.2
+   ],
+   "yaw": 3.9971,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objsiuiu",
+   "type": "built:broad010",
+   "at": [
+    6849.4,
+    28215.6
+   ],
+   "yaw": 0.6159,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objswbko",
+   "type": "built:broad010",
+   "at": [
+    6845.2,
+    28240
+   ],
+   "yaw": 3.7913,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objf1tpy",
+   "type": "built:broad010",
+   "at": [
+    6835.5,
+    28226.8
+   ],
+   "yaw": 0.7517,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objk4ra8",
+   "type": "built:broad010",
+   "at": [
+    6825.6,
+    28253.4
+   ],
+   "yaw": 3.8813,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objmr6pv",
+   "type": "built:broad010",
+   "at": [
+    6816.2,
+    28239.9
+   ],
+   "yaw": 0.5071,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objav6z3",
+   "type": "built:broad010",
+   "at": [
+    6814.4,
+    28262.2
+   ],
+   "yaw": 3.6843,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objo0eq6",
+   "type": "built:broad010",
+   "at": [
+    6803.4,
+    28250
+   ],
+   "yaw": 0.6427,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objyv12q",
+   "type": "built:broad010",
+   "at": [
+    6798.7,
+    28280.2
+   ],
+   "yaw": 4.184,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj7h6d5",
+   "type": "built:broad010",
+   "at": [
+    6786.4,
+    28269.4
+   ],
+   "yaw": 0.9091,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objegiby",
+   "type": "built:broad010",
+   "at": [
+    6785.1,
+    28293.4
+   ],
+   "yaw": 3.738,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj0ablc",
+   "type": "built:broad010",
+   "at": [
+    6775,
+    28280.4
+   ],
+   "yaw": 0.7437,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj67gbh",
+   "type": "built:broad010",
+   "at": [
+    6765.4,
+    28306.2
+   ],
+   "yaw": 3.793,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objthigf",
+   "type": "built:broad010",
+   "at": [
+    6756.6,
+    28292.4
+   ],
+   "yaw": 0.6733,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj5a74z",
+   "type": "built:broad010",
+   "at": [
+    6750.6,
+    28316.9
+   ],
+   "yaw": 3.6601,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obja8vbc",
+   "type": "built:broad010",
+   "at": [
+    6740.2,
+    28304.2
+   ],
+   "yaw": 0.4865,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objwtlz3",
+   "type": "built:broad010",
+   "at": [
+    6739.4,
+    28326.6
+   ],
+   "yaw": 3.7812,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objzdsje",
+   "type": "built:broad010",
+   "at": [
+    6728.6,
+    28314.2
+   ],
+   "yaw": 0.8556,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objcog9v",
+   "type": "built:broad010",
+   "at": [
+    6720.3,
+    28342.3
+   ],
+   "yaw": 3.9895,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objzrvwt",
+   "type": "built:broad010",
+   "at": [
+    6710,
+    28329.5
+   ],
+   "yaw": 0.8312,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj808mn",
+   "type": "built:broad010",
+   "at": [
+    6705.5,
+    28355.9
+   ],
+   "yaw": 3.9289,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obje046e",
+   "type": "built:broad010",
+   "at": [
+    6693.4,
+    28344.9
+   ],
+   "yaw": 0.9923,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objaj0f8",
+   "type": "built:broad010",
+   "at": [
+    6695.3,
+    28367.2
+   ],
+   "yaw": 4.098,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objcdu2s",
+   "type": "built:broad010",
+   "at": [
+    6683.3,
+    28356
+   ],
+   "yaw": 0.836,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxgojp",
+   "type": "built:broad010",
+   "at": [
+    6678.8,
+    28381.3
+   ],
+   "yaw": 3.6975,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objs1vwo",
+   "type": "built:broad010",
+   "at": [
+    6669.6,
+    28367.8
+   ],
+   "yaw": 0.4632,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objdk5z8",
+   "type": "built:broad010",
+   "at": [
+    6659.1,
+    28392.8
+   ],
+   "yaw": 3.6102,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obja148m",
+   "type": "built:broad010",
+   "at": [
+    6650.6,
+    28378.7
+   ],
+   "yaw": 0.6009,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objdanqr",
+   "type": "built:broad010",
+   "at": [
+    6645.3,
+    28403
+   ],
+   "yaw": 3.9185,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj3yzbs",
+   "type": "built:broad010",
+   "at": [
+    6634.4,
+    28390.8
+   ],
+   "yaw": 0.7766,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objz8xmz",
+   "type": "built:broad010",
+   "at": [
+    6629.4,
+    28419.3
+   ],
+   "yaw": 4.0772,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objr4yvo",
+   "type": "built:broad010",
+   "at": [
+    6617.8,
+    28407.8
+   ],
+   "yaw": 0.7197,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objhgg2o",
+   "type": "built:broad010",
+   "at": [
+    6615.6,
+    28431.8
+   ],
+   "yaw": 3.8828,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objhi5b1",
+   "type": "built:broad010",
+   "at": [
+    6605.1,
+    28419.3
+   ],
+   "yaw": 0.7299,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj46tma",
+   "type": "built:broad010",
+   "at": [
+    6600.9,
+    28444.4
+   ],
+   "yaw": 3.8819,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objyhijo",
+   "type": "built:broad010",
+   "at": [
+    6589.9,
+    28432.2
+   ],
+   "yaw": 0.9293,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objhg7pl",
+   "type": "built:broad010",
+   "at": [
+    6583.9,
+    28459.7
+   ],
+   "yaw": 3.7444,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj0h8ji",
+   "type": "built:broad010",
+   "at": [
+    6573.4,
+    28447
+   ],
+   "yaw": 0.5828,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objig1u2",
+   "type": "built:broad010",
+   "at": [
+    6569,
+    28470.1
+   ],
+   "yaw": 3.5469,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objrg2m5",
+   "type": "built:broad010",
+   "at": [
+    6560.4,
+    28456.2
+   ],
+   "yaw": 0.4206,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obje9d4f",
+   "type": "built:broad010",
+   "at": [
+    6550.2,
+    28481.8
+   ],
+   "yaw": 3.7652,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objowfaj",
+   "type": "built:broad010",
+   "at": [
+    6540.5,
+    28468.6
+   ],
+   "yaw": 0.5565,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objz5nb2",
+   "type": "built:broad010",
+   "at": [
+    6537.8,
+    28493.7
+   ],
+   "yaw": 4.1204,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objupz3y",
+   "type": "built:broad010",
+   "at": [
+    6525.3,
+    28483.1
+   ],
+   "yaw": 0.9998,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj0wegs",
+   "type": "built:broad010",
+   "at": [
+    6524.1,
+    28509.5
+   ],
+   "yaw": 3.8677,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objis7dw",
+   "type": "built:broad010",
+   "at": [
+    6512.4,
+    28498
+   ],
+   "yaw": 0.8956,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obji2jxj",
+   "type": "built:broad010",
+   "at": [
+    6508.9,
+    28522.4
+   ],
+   "yaw": 3.6203,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objvg0uv",
+   "type": "built:broad010",
+   "at": [
+    6499.4,
+    28509
+   ],
+   "yaw": 0.8078,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objca29d",
+   "type": "built:broad010",
+   "at": [
+    6493.1,
+    28533.5
+   ],
+   "yaw": 3.6554,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objc91bn",
+   "type": "built:broad010",
+   "at": [
+    6483.4,
+    28520.3
+   ],
+   "yaw": 0.7597,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objpd3mn",
+   "type": "built:broad010",
+   "at": [
+    6477.1,
+    28546.3
+   ],
+   "yaw": 3.8217,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj49n96",
+   "type": "built:broad010",
+   "at": [
+    6466.9,
+    28533.5
+   ],
+   "yaw": 0.7202,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objdkfgb",
+   "type": "built:broad010",
+   "at": [
+    6461.9,
+    28557.8
+   ],
+   "yaw": 3.9175,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj1bl41",
+   "type": "built:broad010",
+   "at": [
+    6452.5,
+    28544.3
+   ],
+   "yaw": 0.646,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj3d91c",
+   "type": "built:broad010",
+   "at": [
+    6446.5,
+    28569.1
+   ],
+   "yaw": 3.964,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objyyt6t",
+   "type": "built:broad010",
+   "at": [
+    6436,
+    28556.5
+   ],
+   "yaw": 0.6149,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objh3x91",
+   "type": "built:broad010",
+   "at": [
+    6431.7,
+    28584.7
+   ],
+   "yaw": 3.8339,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objxokcp",
+   "type": "built:broad010",
+   "at": [
+    6419,
+    28574.2
+   ],
+   "yaw": 1.014,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objoqv89",
+   "type": "built:broad010",
+   "at": [
+    6416.9,
+    28600.5
+   ],
+   "yaw": 3.7563,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj8p926",
+   "type": "built:broad010",
+   "at": [
+    6406.3,
+    28587.9
+   ],
+   "yaw": 0.8334,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objpaexl",
+   "type": "built:broad010",
+   "at": [
+    6404.4,
+    28611.3
+   ],
+   "yaw": 4.0738,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj5ur67",
+   "type": "built:broad010",
+   "at": [
+    6392.9,
+    28599.7
+   ],
+   "yaw": 0.6821,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj6jr0q",
+   "type": "built:broad010",
+   "at": [
+    6393.2,
+    28625.4
+   ],
+   "yaw": 4.2741,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj5vjs9",
+   "type": "built:broad010",
+   "at": [
+    6379.7,
+    28616.1
+   ],
+   "yaw": 1.1269,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objp8i0p",
+   "type": "built:broad010",
+   "at": [
+    6383.2,
+    28643.3
+   ],
+   "yaw": 4.0593,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj869rv",
+   "type": "built:broad010",
+   "at": [
+    6368.5,
+    28636
+   ],
+   "yaw": 1.0528,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj3gp8s",
+   "type": "built:broad010",
+   "at": [
+    6373.2,
+    28662
+   ],
+   "yaw": 4.0919,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objhpsu5",
+   "type": "built:broad010",
+   "at": [
+    6359,
+    28653.9
+   ],
+   "yaw": 1.0895,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj09tn6",
+   "type": "built:broad010",
+   "at": [
+    6350.7,
+    28668.7
+   ],
+   "yaw": 1.1588,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objelw5b",
+   "type": "built:broad001",
+   "at": [
+    7883,
+    27457.1
+   ],
+   "yaw": 3.6008,
+   "scale": 1,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objx5cg0",
+   "type": "built:broad001",
+   "at": [
+    7075.8,
+    28036.2
+   ],
+   "yaw": 0.6851,
+   "scale": 1,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "objgumy2",
+   "type": "built:broad010",
+   "at": [
+    8107.7,
+    27236.8
+   ],
+   "yaw": 0.6069,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "objud6m5",
+   "type": "built:broad010",
+   "at": [
+    8124.5,
+    27229.7
+   ],
+   "yaw": 0.5043,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "objyv0vt",
+   "type": "built:broad010",
+   "at": [
+    8129.6,
+    27245.3
+   ],
+   "yaw": 3.3201,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "obj6xu0e",
+   "type": "built:broad010",
+   "at": [
+    8144,
+    27221.8
+   ],
+   "yaw": 0.5845,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "obju9enf",
+   "type": "built:broad010",
+   "at": [
+    8152.5,
+    27235.8
+   ],
+   "yaw": 3.7465,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "objna7oo",
+   "type": "built:broad010",
+   "at": [
+    8157.5,
+    27212.3
+   ],
+   "yaw": 0.7723,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "objtjy7j",
+   "type": "built:broad010",
+   "at": [
+    8167.6,
+    27225.3
+   ],
+   "yaw": 3.9585,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "objnjmq6",
+   "type": "built:broad010",
+   "at": [
+    8175.7,
+    27200.1
+   ],
+   "yaw": 0.3989,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "objevxl7",
+   "type": "built:broad010",
+   "at": [
+    8183.5,
+    27214.5
+   ],
+   "yaw": 3.6031,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "obj0yj6o",
+   "type": "built:broad010",
+   "at": [
+    8115.1,
+    27251.4
+   ],
+   "yaw": 3.6843,
+   "scale": 1.4,
+   "road": "roadcdg7"
+  },
+  {
+   "id": "obj5iiw7",
+   "type": "built:broad010",
+   "at": [
+    8099.7,
+    27261.7
+   ],
+   "yaw": 4.0173,
+   "scale": 1.4,
+   "road": "roadk3e6"
+  },
+  {
+   "id": "obj3lfjn",
+   "type": "built:broad011",
+   "at": [
+    8126.9,
+    27296.3
+   ],
+   "yaw": 5.2144,
+   "scale": 1,
+   "road": "roada7sd"
+  },
+  {
+   "id": "objzp4ov",
+   "type": "built:broad011",
+   "at": [
+    8188.1,
+    27435.4
+   ],
+   "yaw": 1.9383,
+   "scale": 1,
+   "road": "roada7sd"
+  }
+ ],
+ "slabs": [
+  {
+   "id": "slabuzz0",
+   "at": [
+    8092.21,
+    30.6,
+    26778.05
+   ],
+   "turn": [
+    -8.2,
+    4.39,
+    0
+   ],
+   "outline": [
+    [
+     -7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     43.73
+    ],
+    [
+     -7,
+     43.73
+    ]
+   ],
+   "thickness": 0.6,
+   "surface": "floorboards",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slab8jue",
+   "at": [
+    8092.21,
+    31.1,
+    26778.05
+   ],
+   "turn": [
+    -8.2,
+    4.39,
+    0
+   ],
+   "outline": [
+    [
+     -7,
+     0
+    ],
+    [
+     -6.4,
+     0
+    ],
+    [
+     -6.4,
+     43.73
+    ],
+    [
+     -7,
+     43.73
+    ]
+   ],
+   "thickness": 1.3,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabnsbc",
+   "at": [
+    8092.21,
+    31.1,
+    26778.05
+   ],
+   "turn": [
+    -8.2,
+    4.39,
+    0
+   ],
+   "outline": [
+    [
+     6.4,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     43.73
+    ],
+    [
+     6.4,
+     43.73
+    ]
+   ],
+   "thickness": 1.3,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabyyi0",
+   "at": [
+    8086,
+    27.25,
+    26821.21
+   ],
+   "turn": [
+    -8.2,
+    4.39,
+    0
+   ],
+   "outline": [
+    [
+     -7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     43.73
+    ],
+    [
+     -7,
+     43.73
+    ]
+   ],
+   "thickness": 0.6,
+   "surface": "floorboards",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabiqww",
+   "at": [
+    8086,
+    27.75,
+    26821.21
+   ],
+   "turn": [
+    -8.2,
+    4.39,
+    0
+   ],
+   "outline": [
+    [
+     -7,
+     0
+    ],
+    [
+     -6.4,
+     0
+    ],
+    [
+     -6.4,
+     43.73
+    ],
+    [
+     -7,
+     43.73
+    ]
+   ],
+   "thickness": 1.3,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabd2yb",
+   "at": [
+    8086,
+    27.75,
+    26821.21
+   ],
+   "turn": [
+    -8.2,
+    4.39,
+    0
+   ],
+   "outline": [
+    [
+     6.4,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     43.73
+    ],
+    [
+     6.4,
+     43.73
+    ]
+   ],
+   "thickness": 1.3,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabgl30",
+   "at": [
+    8087.94,
+    27.67,
+    26807.73
+   ],
+   "turn": [
+    -8.2,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -6.9,
+     0
+    ],
+    [
+     6.9,
+     0
+    ],
+    [
+     6.9,
+     0.8
+    ],
+    [
+     -6.9,
+     0.8
+    ]
+   ],
+   "thickness": 0.8,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabxbbd",
+   "at": [
+    8084.17,
+    25.63,
+    26833.89
+   ],
+   "turn": [
+    -8.2,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -6.9,
+     0
+    ],
+    [
+     6.9,
+     0
+    ],
+    [
+     6.9,
+     0.8
+    ],
+    [
+     -6.9,
+     0.8
+    ]
+   ],
+   "thickness": 0.8,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabp5zv",
+   "at": [
+    8063.13,
+    17.95,
+    26839.26
+   ],
+   "turn": [
+    -120.55,
+    -6.31,
+    0
+   ],
+   "outline": [
+    [
+     -7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     44.14
+    ],
+    [
+     -7,
+     44.14
+    ]
+   ],
+   "thickness": 0.6,
+   "surface": "floorboards",
+   "road": "roadw197"
+  },
+  {
+   "id": "slabxdjq",
+   "at": [
+    8063.13,
+    18.45,
+    26839.26
+   ],
+   "turn": [
+    -120.55,
+    -6.31,
+    0
+   ],
+   "outline": [
+    [
+     -7,
+     0
+    ],
+    [
+     -6.4,
+     0
+    ],
+    [
+     -6.4,
+     44.14
+    ],
+    [
+     -7,
+     44.14
+    ]
+   ],
+   "thickness": 1.3,
+   "surface": "logs",
+   "road": "roadw197"
+  },
+  {
+   "id": "slablto3",
+   "at": [
+    8063.13,
+    18.45,
+    26839.26
+   ],
+   "turn": [
+    -120.55,
+    -6.31,
+    0
+   ],
+   "outline": [
+    [
+     6.4,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     44.14
+    ],
+    [
+     6.4,
+     44.14
+    ]
+   ],
+   "thickness": 1.3,
+   "surface": "logs",
+   "road": "roadw197"
+  },
+  {
+   "id": "slab4ltq",
+   "at": [
+    8025.35,
+    22.8,
+    26816.96
+   ],
+   "turn": [
+    -120.55,
+    -6.31,
+    0
+   ],
+   "outline": [
+    [
+     -7,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     44.14
+    ],
+    [
+     -7,
+     44.14
+    ]
+   ],
+   "thickness": 0.6,
+   "surface": "floorboards",
+   "road": "roadw197"
+  },
+  {
+   "id": "slabm7j6",
+   "at": [
+    8025.35,
+    23.3,
+    26816.96
+   ],
+   "turn": [
+    -120.55,
+    -6.31,
+    0
+   ],
+   "outline": [
+    [
+     -7,
+     0
+    ],
+    [
+     -6.4,
+     0
+    ],
+    [
+     -6.4,
+     44.14
+    ],
+    [
+     -7,
+     44.14
+    ]
+   ],
+   "thickness": 1.3,
+   "surface": "logs",
+   "road": "roadw197"
+  },
+  {
+   "id": "slab94lp",
+   "at": [
+    8025.35,
+    23.3,
+    26816.96
+   ],
+   "turn": [
+    -120.55,
+    -6.31,
+    0
+   ],
+   "outline": [
+    [
+     6.4,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     44.14
+    ],
+    [
+     6.4,
+     44.14
+    ]
+   ],
+   "thickness": 1.3,
+   "surface": "logs",
+   "road": "roadw197"
+  },
+  {
+   "id": "slab0wum",
+   "at": [
+    8037.14,
+    20.73,
+    26823.92
+   ],
+   "turn": [
+    -120.55,
+    0,
+    0
+   ],
+   "outline": [
+    [
+     -6.9,
+     0
+    ],
+    [
+     6.9,
+     0
+    ],
+    [
+     6.9,
+     0.8
+    ],
+    [
+     -6.9,
+     0.8
+    ]
+   ],
+   "thickness": 0.8,
+   "surface": "logs",
+   "road": "roadw197"
+  },
+  {
+   "id": "slabd6n3",
+   "at": [
+    8033.3,
+    15.45,
+    26828.3
+   ],
+   "turn": [
+    0,
+    -90,
+    0
+   ],
+   "outline": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     4.48
+    ],
+    [
+     0,
+     4.48
+    ]
+   ],
+   "thickness": 1,
+   "surface": "logs",
+   "road": "roadw197"
+  },
+  {
+   "id": "slabpedl",
+   "at": [
+    8081.54,
+    18.45,
+    26806.79
+   ],
+   "turn": [
+    0,
+    -90,
+    0
+   ],
+   "outline": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     8.41
+    ],
+    [
+     0,
+     8.41
+    ]
+   ],
+   "thickness": 1,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabx1rh",
+   "at": [
+    8093.22,
+    17.81,
+    26808.47
+   ],
+   "turn": [
+    0,
+    -90,
+    0
+   ],
+   "outline": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     9.06
+    ],
+    [
+     0,
+     9.06
+    ]
+   ],
+   "thickness": 1,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabz5na",
+   "at": [
+    8039.3,
+    15.68,
+    26818.14
+   ],
+   "turn": [
+    0,
+    -90,
+    0
+   ],
+   "outline": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     4.25
+    ],
+    [
+     0,
+     4.25
+    ]
+   ],
+   "thickness": 1,
+   "surface": "logs",
+   "road": "roadw197"
+  },
+  {
+   "id": "slabtltk",
+   "at": [
+    8077.77,
+    16.11,
+    26832.94
+   ],
+   "turn": [
+    0,
+    -90,
+    0
+   ],
+   "outline": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     8.72
+    ],
+    [
+     0,
+     8.72
+    ]
+   ],
+   "thickness": 1,
+   "surface": "logs",
+   "road": "roadf2ki"
+  },
+  {
+   "id": "slabw8w5",
+   "at": [
+    8089.45,
+    15.73,
+    26834.63
+   ],
+   "turn": [
+    0,
+    -90,
+    0
+   ],
+   "outline": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     9.1
+    ],
+    [
+     0,
+     9.1
+    ]
+   ],
+   "thickness": 1,
+   "surface": "logs",
+   "road": "roadf2ki"
+  }
+ ]
+}
