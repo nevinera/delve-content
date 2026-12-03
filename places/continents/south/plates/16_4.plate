@@ -1,5 +1,5 @@
-plate 10 16 4
-k bush boulder driftLog oakTree stump thicket
+plate 11 16 4
+k built:b0red4dd built:b1350fzl built:b12v0uam built:b0rocq2c built:b0sibj59 built:b0qudwzf built:b1n4zasq built:b1j94v34 built:b1bnkoxa built:b09i95cn built:b1nfv1ti built:b0sseac7 built:b1eq3z0p built:b1neywhp built:b09s8r1m built:b16i1zut built:b121217p built:b1mvvufk
 tile 0
 h z KLUv/WBIEJUAAEBIODQKIEFBZgIA/nCEHlACXA
 b BAA//A
@@ -247,7 +247,7 @@ w A4 1 AIAA
 w A5 1 AIAA
 w A6 2 AIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAA~~~~~~IAAIAAIAAIAAIAA~~~~~~~~~IAAIAAIAAIAA~~~~~~~~~~~~IAAIAA~~~~~~~~~~~~~~~~~~
 w A7 2 AIAAIAAIAAIAA~~~~~~~~~~~~IAAIAA~~~~~~~~~~~~~~~~~~IAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-o O6N+AA5kAg
+o O6N+AA5eAg
 tile 48
 h z KLUv/WBIEMUCADIEBwvQZw1EwHpGhBLDCG3btpVs27bbtm3bdiYAMUogqCBEtxnwdeYRPEPwDOH/G0JZsOsPsQJd0AkmWAXsSE4qWMAKjHDrWDVrggKNCwhmBOr3ALBi6RQ
 b BAA//A
@@ -321,7 +321,7 @@ w Ax 2 AIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAA
 w Ay 2 AIAAIAAIAAIAAIAAIAAIAA~~~IAAIAAIAAIAAIAA~~~~~~~~~IAAIAAIAAIAA~~~~~~~~~~~~IAAIAAIAA~~~~~~~~~~~~~~~IAAIAA~~~~~~~~~~~~~~~~~~IAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 w A4 2 AIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAA~~~IAAIAAIAAIAAIAAIAA~~~~~~
 w A5 2 AIAAIAAIAAIAAIAAIAA~~~~~~IAAIAAIAAIAA~~~~~~~~~~~~IAAIAAIAA~~~~~~~~~~~~~~~IAAIAA~~~~~~~~~~~~~~~~~~IAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-o OmFiABCoAgMOMSABolAgNuPWAAPlAg
+o OmFiABChAgMOMSACoZAgNuPWADPhAg
 tile 55
 h z KLUv/WBIEDUZAOYoORggOw0HA5m6yZuJsWJbURqiQSUEBBBdYQIvADEAMAC3c4+dnzt6NvbN2A/G93nFu3ni2vyIO+efng/nmT4Nd6ct9D3/0+azMyEhAKAARCVviboQxVC7CgolL9De9g96F1SfBD2wfalPLUselupK/yrti9Jt0l9nfyLpIrvvIAGPYO8b6G7JXeqWull6ybZya8pL7mR3yZJeb15ypJJXyLX7flzXcaxXY4XR9ha7FAMA3ekSkQuyWjKPtaRL9nKU3NbqGi1560te1F7RltxLnqiuRbRuc+iSW12onbCwZB9C1WDJAYEhqCGURVFJC+0GURyCCDGx5QOSCCAIQpIcAiNogVMKSYKSpJBpM6WYRO/KCdM45o9yxT7SLWZn4x2AYxgkoPQlVAX2B5YyMIw8fsENV67GRb7WX1L3BC7V7RwhJBtILNS7xyapA4tZeLv6OAi+ujtGQ9e+2lA5Oo/Jx4RNmM55ygKwckhRsUac5cJN2Xv0UKOFIlOiBIKHKeNojGyTlt+xiLRJX8lpNI6mkpS4Eh8yLCdclWk/K3aP37C9KQwCzWyWCb/yAUlO9NUrTid0xMkeBwOCqMaezGnt5uiLFog1Wsu63JEjDoOfL628X3tFI2KQweV64T6QIBza1GqteTTjHzVJsgr2qyT0Qw5Bee+rjzj2bYdyZB4EsWWCyVE6SOZfKJnroQI1ciSegD06+wHpR+CxkKdDnvFMaI+EswxdRM7eOkfs8uADhRO8R+1u1gR7kfnNU8xBBBneRmvCp6wrW08J0IRQqCMGD37lEYoGvRzcOOdXK2hR3PK8pFJTFX/wqNck5sINkK3vamoeuEQ3EUQPYrvqccGhs1wjfv3cmTNNcZG0cUTL4SUQCQnpebkJBwRASqb+vSyQIIvDzG94z0dyD8t99FWCJJlYEI6lt+lRpY60xPfdVPDCZJRrD0c+ANDk5OJnbXzMmsQgJRwwEAEazQSgYNjMG+f5GkKUxPEqEOW3IMM+uKWjHFxKxKOCHYrABYL9/OEmoQAHRaAdcyNQfhS2vwRsHAhpk66yh5D87lGKtrTUf00y6P4B
 b BAA//A
@@ -329,7 +329,7 @@ w AA 1 AIAA
 w AB 2 AIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAA~~~IAAIAAIAAIAAIAA~~~~~~~~~IAAIAAIAAIAA~~~~~~~~~~~~IAAIAAIAA~~~~~~~~~~~~~~~IAAIAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 w AC 2 AIAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 w AI 2 AIAAIAAIAAIAAIAAIAAIAA~~~IAAIAAIAAIAAIAAIAA~~~~~~IAAIAAIAAIAA~~~~~~~~~~~~IAAIAAIAA~~~~~~~~~~~~~~~IAAIAA~~~~~~~~~~~~~~~~~~IAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-o ECEKAAVjAgE6HyAAwlAgJ+JiAATkAgOaJ+AA8lAgJuLaAABkAg
+o ECEKAEVcAgE6HyAEwhAgJ+JiAFTeAgOaJ+AG8hAgJuLaAHBeAg
 tile 56
 h z KLUv/WBIEPUCAGKFBwrgaQ0smnivRKlP0ra7bdu2bdu2bdu2bbvbGSBBjCeoIALczeB3AxHcEPz/f8Q2AkMfAZ6Clp3cTLAR8AKCq5CRAOtGMIEoMCbQvQssoMLGBBh6aZ/0YOsoaCk
 b BAA//A
@@ -396,13 +396,13 @@ w Ax 2 AIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAA~~~
 w Ay 2 AIAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 w A4 2 AIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAAIAA~~~IAAIAAIAAIAAIAAIAA~~~~~~IAAIAAIAAIAAIAA~~~~~~~~~IAAIAAIAAIAA~~~~~~~~~~~~IAAIAAIAA~~~~~~~~~~~~~~~IAAIAA~~~~~~~~~~~~~~~~~~IAA~~~~~~~~~~~~~~~~~~~~~
 w A5 2 AIAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-o JmGyACa2Ag
+o JmGyAIajAg
 tile 62
 h z KLUv/WBIEP0aACaWLBwwc7Ic/J8j3TLQLa8avmHq/7fKwBrLIAsDOBUMIwAgACQAEKvD9XI2lqp0bhjlnBZDk3DaO+jcgl7v9P2bnYAAACKJKAQ9AqetTU4ln9eP7R5djqZR18kYRnuxdp5nFp2jOEm0A41xUe00VawnIk7r0OUstfL0bqAw3cLpPBGYjwHzDLMLeLYPBJAzYmf9sLPL6VjOqlSHch6GqoTTU58PGlMQORsQmDzPko+eHaeNZlSBYqjxyWRgWPYOURyiiOGS4wNCIBwEpbIYV+AKSFQ2kipICgrpWKsz5q7cKiQnIxxOE8d94BCF7Q8PkR8cZIjd8Qy6JzLW7zQm6m+G44kt0xWEI21o4wMebkKNB9oQ6bNQTOD7vcHL8cyCHoLwSX1uXiZAN1bPhuJAQnCnuiHq4gfIdznEDXTUTnv58XAKee1dJ/Nw2WB4YQo+IQcSlNIVv9ZtOZD4I5EXeUZtHq5mVAlemPA5PUOVlnnhwwXB+zPIrQI/gypShRlqKb+b8w0MCjFJZjte8UDOBsfGEJZMrtTDcj1rhiIv+f3Vl7bW9BNf8uygNKg0C8xSohIPdUW8hE5FLVmjHXGJVRpK/LI/b1lwWzjS5sXZ8MlO2j58hEgc1FqPBFkUtWDGVYaECS54COtUdBSw/Q0E5tXjraoS75vL1d18ZpPSQMcCzH2refyK/DmcCgODhp3cPW5SG+O/SyBMnM+u5yKgzRRF7OXdn0mtt4HS+CrEm2OzROwwWqBp5cPh2Ejb35LRVeMIX0pn+IwwFOr/+WZBH+U6AVPsS4+BMTHPsYEG+LHWe4IR9dH5oO1Zi8YCSBIIInIBGtNv26UQEjCKOIVH0Phz0FOxu6H6f0GEJCg9BHbbE3QICa3okzTY+6PFIDFbOEaoNvW6WxoV7rPXPqBcbF+p7ydnUcIdW8t1d/fh6cUoBOw0rhfftGQhIAbSnRT5rre5yR9qVQgbL4dwPcYep1sxAnbzO/WH3QJLhFlPC0ao8ln+xRmAPUMHf1GJwH/QlAZP9qKyFJSlHOnNrAX7sPhQ9fr8SXnQVAma9KOsjygkifxdcqfE3+IB8wkYHmRFkgnGib/qcVCShZQGCGBQfvsI7/tF4Z39K1KPnB1ukPveKmn14G3/SA1xvzrseqIK
 b BAA//A
 w AA 2 AIAAIAAIAAIAAIAA~~~~~~~~~IAAIAAIAAIAA~~~~~~~~~~~~IAAIAAIAA~~~~~~~~~~~~~~~IAA~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-o EiFKAD8cAgA6IuABNkAgEyCmAAUlAgISFmAEfnAgBaGeAAikAg
+o EiFKAJ8oAgA6IuAKNXAgEyCmALUhAgISFmAMfjAgBaGeANieAg
 tile 63
 h z KLUv/WBIEF0cAIIPJBswVxoD6RRnlI3HKIA6DdatFqH6kzoOEVEQYAnVXZBwF8r0o9CfU44GU/G/ye1D/HZ4e3b3r/BuCKsKeAbsF6T+b+/TWzq/v9Eh7/vW67j5fy9zuT0pLXKP/a5xDMWtWdXtAz41HOaD/0KdySXtix70ee6c5vyMu+WV8r1K3h/nDjf7F2fi/W731Q8Hq2qILIG6qLE2mhRaAzEUoiDDkc0DMQiCQcgXzViYpIxkmgNDUVzpNbKBAD5liNLoBlccLj7f3H6+oVhCS+fkt4asnHwGC2IuwoZYkAhtjPgBqSvx7K6xIC0wmgS8Dkwgru43gYN2ko7tIaYATTx5wF4jsuBF6uwlK1SejvBd3QezJuRkLt4njthQSoCQDaolIdMB5Ix+tedquQOjJTkwdgz4EgBA6GYJsEAoxSs98bphQ+6eRNFRqDEHdOmbAgXZ8I6vkskwsdlrlYUO6fBOksYuvUOb/QoaAk+IN5pFNH9yWJSPXvANLuRKuthyuJmZtCjmTVW9fbhKLRkO4AYKBq+UxkQkKSGlhNYkHmTPQcczuTgWWZQAvwPGqVJpK3DozRFs+Jacp30adojluZLZojy0nt2gBoBa3lCGZROHng5dBGGqhO8G5al6YZyhMQ0EGwDKzGGatDMpXLJ8ypkN1IlNmSB4w9/0f492Z8jxJpxAMtD40X5wWeb9cBc7hu3AlXxCvwJy1eISMI8K2RQTSfgXPveOc/KKvQmZCZT/KSnFQ/xgY3IONZJ54v+62LRCZgKyUxAjsEfsEZoZmzDNyFYUcoPvsaDDg/bO6U3Sh8thRj8MjyJXVI3/qxGhbNAWOy9p2JD+MBvuHwWmHdt/UHEgZNiwKxTxFg4ezElphvoujdphUUroAWmoMgh5CNifEYmbcPQ3MKQ8H0vIj+YUsXgH7acdOLD/xmzTjhu0bWDg4HzxQoiTdG1+zw9FHbwsk4icKNjzy+remyvU0VIQ65vFFNMG/4TVeNkgAX4UsOhUQxAIx1BErssRKKDNkLaBbELFh/Ww6aKGm3D2GMZmQWEzcopJdBwzXWEnDmXgVzTLGXWJZDE6bBVHfuwmMdgFiJZi+wAdCxbrgi1UwuRK87DpeyNwyKEF0uBB+BjGCOkPAAtS8MJeijW93vFmsVd+gNTqMxyxWids3WgMDqj5rPsAZl+YCyUQbBEzyOSI7qJHw+7Q8aRBHXhyBVU
 b BAA//A
-o MCKCADnYAgCWOmADUXAgLGBeAFWkAgD+AaAAXlAgIyCGABXnAgMuH2AA1lAgOCJaABnnAgMSOGAAilAg
+o MCKCAOneAgCWOmAJUcAgLGBeAPWZAgD+AaAEXhAgIyCGAQXeAgMuH2AN1hAgOCJaARneAgMSOGADihAg
