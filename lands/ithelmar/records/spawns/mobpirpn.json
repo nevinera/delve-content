@@ -1,0 +1,9 @@
+{
+  "id": "mobpirpn",
+  "creature": "stock/bandit-raider",
+  "at": [11524.4, null, 18493.4],
+  "yaw": 273,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwn4hac"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Edda's cargo",
+  "summary": "Crates on the riverbed.",
+  "objectives": "Bring up 4 of Edda's crates sunk by the bridge piers.",
+  "why": "Her barge rolled when the pike struck, and she lost half a load.",
+  "level": "16",
+  "areas": ["Tollbridge"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": [],
+  "zone": "s6b02igy"
+}

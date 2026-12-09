@@ -1,0 +1,36 @@
+{
+  "id": "bfvarn01",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "Moved, Not Punished",
+  "level": 7,
+  "giver": "nhodile1",
+  "turnIn": "nhvarn01",
+  "after": ["bfledger"],
+  "given": [
+    {
+      "item": "heartland/bforder1"
+    }
+  ],
+  "text": {
+    "offer": "I could put Varn in the lock-up. And whoever set his scales would sleep easier for it, because a clerk in a cell is a clerk who's been made to say what he's told. No. He's to keep the Abbey's books, with Assessor Duvane, well away from here. Take him my order. He's at Moll's.",
+    "summary": "Take the reeve's order to Varn Ostrey at Moll's inn: he's to keep the Abbey's books with Assessor Duvane.",
+    "waiting": "He'll be at Moll's, at the corner table. Be kind to him. He'll be frightened.",
+    "done": "The Abbey? I'm... not to be... Oh. Oh, thank you. I didn't, I never, I only set them as I was told. The order came with the scales. I never asked. One doesn't ask. I'll go tonight."
+  },
+  "objectives": [
+    {
+      "id": "order",
+      "bring": "heartland/bforder1",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/bfgfi001"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

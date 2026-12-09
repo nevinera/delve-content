@@ -1,0 +1,13 @@
+{
+  "id": "spwnk1av",
+  "area": "nhca0004",
+  "notes": "Sneaks' burrows (camp 4duygnom)",
+  "spawns": [
+    {
+      "density": 32.7,
+      "respawn": 300,
+      "creature": "stock/kobold-skulker",
+      "levels": [3, 4]
+    }
+  ]
+}

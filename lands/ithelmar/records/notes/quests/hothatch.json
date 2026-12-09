@@ -1,0 +1,12 @@
+{
+  "name": "Thatch",
+  "summary": "Reed for the barns' roofs.",
+  "objectives": "Cut 8 bundles of reed at the river mouth.",
+  "why": "The straw men tore the barn roofs open, and the rain's coming.",
+  "level": "12",
+  "areas": ["The river mouth"],
+  "giver": "Steward Harl Bede",
+  "handIn": "Steward Harl Bede",
+  "after": [],
+  "zone": "s6b02igy"
+}

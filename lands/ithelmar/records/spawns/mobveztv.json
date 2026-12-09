@@ -1,0 +1,9 @@
+{
+  "id": "mobveztv",
+  "creature": "stock/wolf",
+  "at": [6504.7, null, 19639.5],
+  "yaw": 22,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnbxc6"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hcgwp002",
+  "name": "Boar-spear",
+  "icon": "thrown-spear",
+  "quality": "uncommon",
+  "itemLevel": 25,
+  "requiredLevel": 4,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "polearm"
+}

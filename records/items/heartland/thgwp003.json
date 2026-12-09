@@ -1,0 +1,15 @@
+{
+  "id": "thgwp003",
+  "name": "Liesel's Rowan Staff",
+  "icon": "wizard-staff",
+  "quality": "uncommon",
+  "itemLevel": 50,
+  "requiredLevel": 9,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "staff",
+  "caster": true
+}

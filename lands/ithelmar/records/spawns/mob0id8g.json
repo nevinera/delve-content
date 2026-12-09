@@ -1,0 +1,9 @@
+{
+  "id": "mob0id8g",
+  "creature": "stock/kobold-slinger",
+  "at": [11755.7, null, 19810.7],
+  "yaw": 86,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnquc3"
+}

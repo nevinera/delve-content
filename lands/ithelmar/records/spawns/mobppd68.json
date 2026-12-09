@@ -1,0 +1,9 @@
+{
+  "id": "mobppd68",
+  "creature": "stock/boar",
+  "at": [7638.6, null, 20863.8],
+  "yaw": 322,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwna4km"
+}

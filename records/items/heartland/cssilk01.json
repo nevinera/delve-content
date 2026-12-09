@@ -1,0 +1,10 @@
+{
+  "id": "cssilk01",
+  "name": "Coil of Spider Silk",
+  "icon": "spider-web",
+  "quality": "common",
+  "itemLevel": 35,
+  "kind": "quest",
+  "description": "A coil of grey silk line, stronger than any rope in the camp.",
+  "stack": 20
+}

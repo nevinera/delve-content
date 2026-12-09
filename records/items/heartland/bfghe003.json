@@ -1,0 +1,14 @@
+{
+  "id": "bfghe003",
+  "name": "Scrap-iron Helm",
+  "icon": "visored-helm",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "head",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "plate"
+}

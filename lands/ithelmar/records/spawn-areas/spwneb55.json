@@ -1,0 +1,13 @@
+{
+  "id": "spwneb55",
+  "area": "nhca002y",
+  "notes": "Wolves by eastern hills east (camp 67ifre5m)",
+  "spawns": [
+    {
+      "density": 31.9,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [9, 10]
+    }
+  ]
+}

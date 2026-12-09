@@ -1,0 +1,13 @@
+{
+  "name": "Come to",
+  "summary": "You come to in the dormitory, and the Abbess puts you to work.",
+  "objectives": "Talk to Keeper Brannick in the yard.",
+  "why": "The levy took the lay brothers for the gap, and the Abbey needs hands. Brannick wants to see whether you can hold a stick.",
+  "level": "1",
+  "areas": ["Wakewell Abbey"],
+  "giver": "Abbess Corra Lind",
+  "handIn": "Keeper Brannick",
+  "chain": "newwoken",
+  "after": [],
+  "zone": "3e5710y9"
+}

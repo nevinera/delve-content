@@ -1,0 +1,11 @@
+{
+  "id": "hxwenna1",
+  "npc": "nhfarmer",
+  "name": "Wenna Hallam",
+  "title": "Head of the Hallams",
+  "at": [10771.4, null, 21299.9],
+  "yaw": 225,
+  "levels": [7, 7],
+  "respawn": 300,
+  "dialogue": "hxwenna1"
+}

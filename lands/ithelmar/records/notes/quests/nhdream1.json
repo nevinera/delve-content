@@ -1,0 +1,13 @@
+{
+  "name": "The first dream",
+  "summary": "Aubin sets you to sleep by the falls pool for your first dream.",
+  "objectives": "Drink Nell's draught and sleep on the stone at the falls pool's edge. Tell Aubin what you dreamed.",
+  "why": "Every Waker has a first dream, and Aubin keeps a book of them. Yours is of water and falling, as they all are lately, and he writes it down without a word.",
+  "level": "3",
+  "areas": ["the falls pool"],
+  "giver": "Keeper Aubin",
+  "handIn": "Keeper Aubin",
+  "chain": "newwoken",
+  "after": ["nhdroot1", "nhansel1"],
+  "zone": "3e5710y9"
+}

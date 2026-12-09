@@ -1,0 +1,43 @@
+{
+  "id": "bfwolves",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "South Bank Wolves",
+  "level": 6,
+  "giver": "nhpike01",
+  "text": {
+    "offer": "Wolves in the woods south of town. They go for travellers coming over the crags. I've no lads for it. I pay by the pelt. Six.",
+    "summary": "Bring Sergeant Pike 6 wolf pelts from the woods south of town.",
+    "waiting": "Six pelts. South woods.",
+    "done": "Six. Paid. Road's safer. Next."
+  },
+  "objectives": [
+    {
+      "id": "pelts",
+      "bring": "heartland/bfpelt01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "stock/wolf",
+          "area": "nhca0009",
+          "chance": 0.7
+        }
+      ],
+      "mapAreas": ["nhca0009"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/bfgft001"
+      },
+      {
+        "item": "heartland/bfgft002"
+      },
+      {
+        "item": "heartland/bfgft003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

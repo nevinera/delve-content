@@ -1,0 +1,12 @@
+{
+  "name": "The salvage contract",
+  "summary": "A breadcrumb to Moor's camp.",
+  "objectives": "Read the salvage contract posted at the land office, and ask why Brask's carters stopped coming for their pay.",
+  "why": "The contract pays very well, and nobody has collected for weeks.",
+  "level": "15",
+  "areas": ["Sowerby"],
+  "giver": "Warden Sabine Orr",
+  "handIn": "Captain Aldric Moor",
+  "after": ["swashdn2"],
+  "zone": "s6b02igy"
+}

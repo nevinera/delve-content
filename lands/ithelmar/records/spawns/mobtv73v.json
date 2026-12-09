@@ -1,0 +1,9 @@
+{
+  "id": "mobtv73v",
+  "creature": "stock/sand-crab",
+  "at": [6043.5, null, 24166.3],
+  "yaw": 49,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwn1pt4"
+}

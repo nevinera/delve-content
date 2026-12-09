@@ -1,0 +1,13 @@
+{
+  "name": "Gone",
+  "summary": "The cottage is empty, with one straw charm left on the table.",
+  "objectives": "Go back to Mother Grisel's cottage.",
+  "why": "You owe her the news.",
+  "level": "14",
+  "areas": ["Grisel's cottage"],
+  "giver": "Steward Harl Bede",
+  "handIn": "Steward Harl Bede",
+  "after": ["hotall01"],
+  "zone": "s6b02igy",
+  "chain": "hostraw"
+}

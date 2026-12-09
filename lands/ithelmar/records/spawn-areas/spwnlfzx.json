@@ -1,0 +1,19 @@
+{
+  "id": "spwnlfzx",
+  "area": "areaym5k",
+  "notes": "Wildlife over the North Shore",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "nhfox001",
+      "levels": [1, 3]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/rabbit",
+      "levels": [1, 3]
+    }
+  ]
+}

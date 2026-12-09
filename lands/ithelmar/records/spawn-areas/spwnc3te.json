@@ -1,0 +1,13 @@
+{
+  "id": "spwnc3te",
+  "area": "nhca000c",
+  "notes": "Cliff-foot spiders (camp ehl0lfik)",
+  "spawns": [
+    {
+      "density": 37.4,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [7, 7]
+    }
+  ]
+}

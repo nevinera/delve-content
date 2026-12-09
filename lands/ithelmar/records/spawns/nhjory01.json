@@ -1,0 +1,11 @@
+{
+  "id": "nhjory01",
+  "npc": "nhtownfk",
+  "name": "Jory Venn",
+  "title": "Greycoat",
+  "at": [8020, 7.7, 23685],
+  "yaw": 270,
+  "levels": [10, 10],
+  "respawn": 300,
+  "dialogue": "nhjory01"
+}

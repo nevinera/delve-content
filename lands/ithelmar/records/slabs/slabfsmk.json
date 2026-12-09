@@ -1,0 +1,22 @@
+{
+  "id": "slabfsmk",
+  "at": [14450, 45.459999999999994, 22284],
+  "turn": [90, 0, 0],
+  "outline": [
+    [0, 0],
+    [8, 0],
+    [8, 28],
+    [0, 28]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#8a6a44",
+    "tile": {
+      "image": "biplank0",
+      "every": 3,
+      "jitter": 0.1
+    },
+    "palette": ["#8a6a44", "#7a5a3a"]
+  },
+  "template": "bstru017"
+}

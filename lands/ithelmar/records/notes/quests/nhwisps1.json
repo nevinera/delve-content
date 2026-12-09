@@ -1,0 +1,13 @@
+{
+  "name": "Thin wisps",
+  "summary": "Dream-wisps drift from the falls pool, more each year.",
+  "objectives": "Bring 6 wisp-glimmers from dream-wisps at the falls pool.",
+  "why": "Aubin wants to know what the wisps are made of, and why there are more of them. He won't say what he fears.",
+  "level": "2",
+  "areas": ["the falls pool"],
+  "giver": "Keeper Aubin",
+  "handIn": "Keeper Aubin",
+  "chain": "newwoken",
+  "after": ["nhfoxes1"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwn108m",
+  "area": "nhca0034",
+  "notes": "Spiders, cliff foot east (camp w559u7sy)",
+  "spawns": [
+    {
+      "density": 31.1,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [7, 8]
+    }
+  ]
+}

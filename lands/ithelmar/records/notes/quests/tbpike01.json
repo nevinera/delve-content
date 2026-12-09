@@ -1,0 +1,12 @@
+{
+  "name": "The bridge pike",
+  "summary": "The zone's wildlife boss.",
+  "objectives": "Kill the huge pike under the bridge.",
+  "why": "It took Edda's dog off the barge in broad daylight.",
+  "level": "16",
+  "areas": ["Tollbridge"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": [],
+  "zone": "s6b02igy"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwnxubk",
+  "area": "nhca000p",
+  "notes": "Crabs, north coast southeast 3 (camp tkupiwkx)",
+  "spawns": [
+    {
+      "density": 35.5,
+      "respawn": 300,
+      "creature": "stock/sand-crab",
+      "levels": [8, 9]
+    }
+  ]
+}

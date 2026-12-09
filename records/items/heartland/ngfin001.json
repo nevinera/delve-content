@@ -1,0 +1,13 @@
+{
+  "id": "ngfin001",
+  "name": "Ottar's Silver Ring",
+  "icon": "fire-ring",
+  "quality": "uncommon",
+  "itemLevel": 50,
+  "requiredLevel": 9,
+  "slot": "finger",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  }
+}

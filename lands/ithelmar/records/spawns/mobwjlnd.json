@@ -1,0 +1,9 @@
+{
+  "id": "mobwjlnd",
+  "creature": "stock/wolf",
+  "at": [10456.9, null, 19361.3],
+  "yaw": 156,
+  "levels": [7, 8],
+  "respawn": 300,
+  "spawnArea": "spwnmlku"
+}

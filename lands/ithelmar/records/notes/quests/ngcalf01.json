@@ -1,0 +1,13 @@
+{
+  "name": "Taken calves",
+  "summary": "Hill wolves take calves from both herds, Nordish and Angean, and drag them up into the hills.",
+  "objectives": "Kill north road wolves and bring back 5 calf bells.",
+  "why": "Every bell is a calf lost. Sigrun means to give the Angean ones back to their farmers, to show the wolves don't care whose herd it is.",
+  "level": "8",
+  "areas": ["the north road", "the western hills"],
+  "giver": "Sigrun Asa's-daughter",
+  "handIn": "Sigrun Asa's-daughter",
+  "chain": "northroad",
+  "after": ["ngstone1"],
+  "zone": "3e5710y9"
+}

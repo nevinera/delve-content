@@ -1,0 +1,9 @@
+{
+  "id": "mobdmyle",
+  "creature": "stock/boar",
+  "at": [11645.7, null, 22460],
+  "yaw": 235,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwnc7ow"
+}

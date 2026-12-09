@@ -1,0 +1,18 @@
+{
+  "id": "thlies01",
+  "npc": "nhtownfk",
+  "name": "Liesel Fairlie",
+  "title": "Enchanter",
+  "dialogue": "thlies01",
+  "vendor": {
+    "sells": ["stock/enchanting-vellum", "stock/copper-rod", "stock/silver-rod", "stock/gold-rod", "stock/cobalt-rod", "stock/platinum-rod"]
+  },
+  "trains": {
+    "profession": "enchanting",
+    "upTo": "Journeyman"
+  },
+  "at": [10186, 67.3, 18208],
+  "yaw": 0,
+  "levels": [12, 12],
+  "respawn": 300
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ngwri001",
+  "name": "Trader's Cuffs",
+  "icon": "bracer",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "wrists",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

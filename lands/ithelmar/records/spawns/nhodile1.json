@@ -1,0 +1,11 @@
+{
+  "id": "nhodile1",
+  "npc": "cnclerk1",
+  "name": "Reeve Odile Marchbank",
+  "title": "Reeve",
+  "at": [8400, 11.9, 23700],
+  "yaw": 90,
+  "levels": [12, 12],
+  "respawn": 300,
+  "dialogue": "nhodile1"
+}

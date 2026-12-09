@@ -1,0 +1,14 @@
+{
+  "id": "bfgft002",
+  "name": "Wolf-lined Boots",
+  "icon": "boots",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "feet",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hcgsh001",
+  "name": "Reeve's Messenger Mantle",
+  "icon": "shoulder-armor",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "shoulders",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

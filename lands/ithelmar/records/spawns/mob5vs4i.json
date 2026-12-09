@@ -1,0 +1,9 @@
+{
+  "id": "mob5vs4i",
+  "creature": "stock/stag",
+  "at": [6967, null, 22540.3],
+  "yaw": 215,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwng149"
+}

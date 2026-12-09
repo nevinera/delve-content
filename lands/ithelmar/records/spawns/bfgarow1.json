@@ -1,0 +1,19 @@
+{
+  "id": "bfgarow1",
+  "npc": "nhtownfk",
+  "name": "Garrow Fenwick",
+  "title": "Blacksmith",
+  "dialogue": "bfgarow1",
+  "vendor": {
+    "sells": ["stock/worn-hatchet", "stock/iron-hatchet", "stock/worn-dagger", "stock/iron-dagger", "stock/worn-knuckles", "stock/iron-knuckles", "stock/worn-cudgel", "stock/iron-mace", "stock/worn-shortsword", "stock/iron-shortsword", "stock/felling-axe", "stock/woodsmans-axe", "stock/worn-greatsword", "stock/iron-greatsword", "stock/worn-sledge", "stock/iron-maul", "stock/pitchfork", "stock/ash-spear", "stock/walking-staff", "stock/ash-staff", "stock/bearded-axe", "stock/stiletto", "stock/brass-knuckles", "stock/flanged-mace", "stock/broadsword", "stock/battle-axe", "stock/claymore", "stock/war-maul", "stock/boar-spear", "stock/quarterstaff", "stock/plank-buckler", "stock/ringmail-coif", "stock/ringmail-spaulders", "stock/ringmail-vest", "stock/ringmail-bracers", "stock/ringmail-gloves", "stock/ringmail-belt", "stock/ringmail-leggings", "stock/ringmail-boots", "stock/militia-shield", "stock/chainmail-coif", "stock/chainmail-spaulders", "stock/chainmail-hauberk", "stock/chainmail-bracers", "stock/chainmail-gloves", "stock/chainmail-belt", "stock/chainmail-leggings", "stock/chainmail-boots", "stock/battered-helm", "stock/battered-pauldrons", "stock/battered-breastplate", "stock/battered-vambraces", "stock/battered-gauntlets", "stock/battered-girdle", "stock/battered-legplates", "stock/battered-sabatons", "stock/militia-helm", "stock/militia-pauldrons", "stock/militia-breastplate", "stock/militia-vambraces", "stock/militia-gauntlets", "stock/militia-girdle", "stock/militia-legplates", "stock/militia-sabatons", "stock/smithing-hammer", "stock/mining-pick", "stock/coal"],
+    "repairs": true
+  },
+  "trains": {
+    "profession": "blacksmithing",
+    "upTo": "Journeyman"
+  },
+  "at": [8057.9, 7.7, 23817],
+  "yaw": 240,
+  "levels": [11, 11],
+  "respawn": 300
+}

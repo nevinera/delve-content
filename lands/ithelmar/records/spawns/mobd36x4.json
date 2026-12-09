@@ -1,0 +1,9 @@
+{
+  "id": "mobd36x4",
+  "creature": "stock/black-bear",
+  "at": [8426.5, null, 18188.6],
+  "yaw": 260,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnv5js"
+}

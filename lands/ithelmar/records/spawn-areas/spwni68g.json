@@ -1,0 +1,13 @@
+{
+  "id": "spwni68g",
+  "area": "nhca0039",
+  "notes": "Toads, lake's south shore north (camp d20h0hws)",
+  "spawns": [
+    {
+      "density": 43.6,
+      "respawn": 300,
+      "creature": "stock/giant-toad",
+      "levels": [6, 7]
+    }
+  ]
+}

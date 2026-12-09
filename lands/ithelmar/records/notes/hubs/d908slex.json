@@ -1,0 +1,14 @@
+{
+  "name": "Tennely Hall",
+  "what": "The Tennelys' old summer house, now a Council granary with a garrison.",
+  "where": "Up the north valley under the northern crags, out of sight of the farms, at the end of the grain road and the foot of the north pass.",
+  "mood": "Rigid and uneasy. Its captain served the Tennelys and serves the Council now.",
+  "people": ["Captain Wystan Hale, the granary's captain", "Bram Oakes, the innkeeper", "Rafe Saddler, the quartermaster", "Liesel Fairlie, the enchanter"],
+  "lines": ["The Greycoats (6-10) ends here: Slade's tally, his camp and Slade himself; the Greycoats' captain thanks you at the burned lodge"],
+  "nearby": ["Hill wolves that spook the wagon horses", "Slade's hill camp", "The burned hunting lodge, the Greycoats' locus, friendly"],
+  "breadcrumbs": ["South to Crownhill in the Southern heartland, from the letter that names the heir"],
+  "quests": "About 6.",
+  "site": "The valley floor beside the north stream, under the crags.",
+  "situation": "A hidden valley: the Tennelys' summer house, kept out of view of the farms, holding the way up to the north pass.",
+  "scene": "The grain road comes up from the farms and the west road from the river both end in the courtyard before the hall, where the Tennelys' sword statue still stands by the well and Council banners hang at the door. The hall, the Tennelys' old summer house, closes the courtyard on the north, its tables now the garrison's and its library Liesel Fairlie's. The granary and the big barn stand on the east side, sacks and supply crates at their doors, where Rafe Saddler counts the grain. The barracks stand west of the hall, with a weapon rack and archery targets by the summer garden, where a gazebo and old statues are left over from the Tennelys. Bram Oakes's inn faces the courtyard from the south-west, where the roads meet, and the stable lies south-east with a trough for the wagon horses. A guard tower watches the way north to the pass, and the graveyard lies east in the meadow, off the road."
+}

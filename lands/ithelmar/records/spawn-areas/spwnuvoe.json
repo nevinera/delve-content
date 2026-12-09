@@ -1,0 +1,13 @@
+{
+  "id": "spwnuvoe",
+  "area": "nhca002e",
+  "notes": "Boars by north meadow north (camp tyesqpi2)",
+  "spawns": [
+    {
+      "density": 25.3,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [8, 8]
+    }
+  ]
+}

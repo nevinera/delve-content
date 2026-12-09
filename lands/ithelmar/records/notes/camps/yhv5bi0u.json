@@ -1,0 +1,7 @@
+{
+  "name": "Toads, river meadows northeast",
+  "zone": "3e5710y9",
+  "levels": "5-6",
+  "why": "Filler in the river meadows, so the land between quest places isn't empty. Its kills can feed a side quest at the nearest hub.",
+  "quests": ["bftoads1"]
+}

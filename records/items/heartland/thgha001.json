@@ -1,0 +1,14 @@
+{
+  "id": "thgha001",
+  "name": "Tally-clerk's Gloves",
+  "icon": "gloves",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "spwnj5p0",
+  "area": "nhca002b",
+  "notes": "Bandits, eastern hills southeast (camp emyxt8cf)",
+  "spawns": [
+    {
+      "density": 26.6,
+      "respawn": 300,
+      "creature": "stock/bandit-raider",
+      "levels": [9, 10]
+    },
+    {
+      "density": 17.7,
+      "respawn": 300,
+      "creature": "stock/bandit-archer",
+      "levels": [9, 10]
+    }
+  ]
+}

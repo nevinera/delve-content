@@ -1,0 +1,9 @@
+{
+  "id": "mob5s806",
+  "creature": "stock/kobold-geomancer",
+  "at": [12341.4, null, 19819.1],
+  "yaw": 113,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnt7jg"
+}

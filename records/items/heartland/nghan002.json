@@ -1,0 +1,14 @@
+{
+  "id": "nghan002",
+  "name": "Crab-shell Grips",
+  "icon": "gloves",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

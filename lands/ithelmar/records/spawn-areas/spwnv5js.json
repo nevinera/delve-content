@@ -1,0 +1,19 @@
+{
+  "id": "spwnv5js",
+  "area": "areax6g7",
+  "notes": "Wildlife over the Bear's Den",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock/black-bear",
+      "levels": [9, 10]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [9, 10]
+    }
+  ]
+}

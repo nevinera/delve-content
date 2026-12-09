@@ -1,0 +1,16 @@
+{
+  "id": "thbram01",
+  "npc": "nhtownfk",
+  "name": "Bram Oakes",
+  "title": "Innkeeper",
+  "dialogue": "thbram01",
+  "innkeeper": true,
+  "restArea": "threst01",
+  "vendor": {
+    "sells": ["stock/oat-cake", "stock/smoked-sausage", "stock/roast-fowl", "stock/spiced-venison", "stock/cured-ham", "stock/pepper-steak", "stock/hearty-meat-pie", "stock/well-water", "stock/mint-tea", "stock/honeyed-milk", "stock/mountain-cider", "stock/berry-cordial", "stock/pear-nectar", "stock/glacier-water"]
+  },
+  "at": [10079.6, 61.1, 18460.4],
+  "yaw": 225,
+  "levels": [10, 10],
+  "respawn": 300
+}

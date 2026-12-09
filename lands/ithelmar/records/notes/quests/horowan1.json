@@ -1,0 +1,13 @@
+{
+  "name": "Rowan and salt",
+  "summary": "Rowan for the unbinding.",
+  "objectives": "Gather 8 rowan sprigs from the hedges along the hills' foot.",
+  "why": "Grisel can unbind what she made, with rowan.",
+  "level": "12",
+  "areas": ["The hills' foot"],
+  "giver": "Mother Grisel",
+  "handIn": "Mother Grisel",
+  "after": [],
+  "zone": "s6b02igy",
+  "chain": "hostraw"
+}

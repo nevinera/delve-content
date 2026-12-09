@@ -1,0 +1,16 @@
+{
+  "id": "slabu05v",
+  "kind": "stairs",
+  "at": [7403, 4.95, 18509],
+  "turn": [-180, -42.51, 0],
+  "outline": [
+    [0, 0],
+    [4, 0],
+    [4, 16.28],
+    [0, 16.28]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "steps": 18,
+  "template": "bstru080"
+}

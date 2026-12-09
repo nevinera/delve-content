@@ -1,0 +1,13 @@
+{
+  "name": "The Tall Man",
+  "summary": "The Tall Man, the first scarecrow.",
+  "objectives": "Burn the Tall Man in the big barn.",
+  "why": "The first one she made feeds on the others, and while it stands she can't get her strength back.",
+  "level": "14",
+  "areas": ["Hollins barns"],
+  "giver": "Mother Grisel",
+  "handIn": "Mother Grisel",
+  "after": ["hounbind"],
+  "zone": "s6b02igy",
+  "chain": "hostraw"
+}

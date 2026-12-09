@@ -1,0 +1,14 @@
+{
+  "id": "ngsho003",
+  "name": "Palisade Spaulders",
+  "icon": "shoulder-armor",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "shoulders",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "chain"
+}

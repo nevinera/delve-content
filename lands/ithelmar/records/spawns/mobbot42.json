@@ -1,0 +1,9 @@
+{
+  "id": "mobbot42",
+  "creature": "stock/boar",
+  "at": [10146, null, 21633.4],
+  "yaw": 219,
+  "levels": [5, 5],
+  "respawn": 300,
+  "spawnArea": "spwnfwol"
+}

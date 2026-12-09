@@ -1,0 +1,107 @@
+{
+  "id": "ngdrift1",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhottar1",
+  "name": "Driftwood",
+  "level": 9,
+  "objectPools": [
+    {
+      "id": "drift",
+      "type": "built:b1bnkoxa",
+      "show": 6,
+      "spots": [
+        {
+          "at": [6242, 18640],
+          "yaw": 2.75,
+          "scale": 0.288
+        },
+        {
+          "at": [6189, 18693],
+          "yaw": 6.14,
+          "scale": 0.264
+        },
+        {
+          "at": [6153, 18747],
+          "yaw": 3.15,
+          "scale": 0.208
+        },
+        {
+          "at": [6148, 18800],
+          "yaw": 1.69,
+          "scale": 0.26
+        },
+        {
+          "at": [6119, 18853],
+          "yaw": 4.27,
+          "scale": 0.296
+        },
+        {
+          "at": [6083, 18907],
+          "yaw": 2.39,
+          "scale": 0.208
+        },
+        {
+          "at": [6086, 18960],
+          "yaw": 1.81,
+          "scale": 0.308
+        },
+        {
+          "at": [6053, 19047],
+          "yaw": 1.34,
+          "scale": 0.256
+        },
+        {
+          "at": [6053, 19133],
+          "yaw": 5.85,
+          "scale": 0.204
+        },
+        {
+          "at": [6020, 19220],
+          "yaw": 3.77,
+          "scale": 0.316
+        },
+        {
+          "at": [5987, 19307],
+          "yaw": 1.45,
+          "scale": 0.264
+        },
+        {
+          "at": [5963, 19393],
+          "yaw": 5.71,
+          "scale": 0.216
+        }
+      ]
+    }
+  ],
+  "text": {
+    "offer": "Friend! You look like someone who walks on beaches. I smoke fish for the road north, and fish want dry wood, and the coast south-west of here is thick with it. Only there are crabs on the tideline the size of shields, and I bruise. Eight bundles. I'll make it worth your while. Probably.",
+    "summary": "Gather 8 bundles of driftwood along the north coast's tideline, south-west of Northgate.",
+    "waiting": "Along the tideline. Watch the crabs. They watch you.",
+    "done": "Dry as a sermon. Lovely. The fish will thank you. I'll thank you too, look, here, with something that isn't fish."
+  },
+  "objectives": [
+    {
+      "id": "drift",
+      "use": "pool:drift",
+      "count": 8,
+      "time": 1.5,
+      "text": "Driftwood gathered",
+      "mapAreas": ["pool:drift"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/nghan001"
+      },
+      {
+        "item": "heartland/nghan002"
+      },
+      {
+        "item": "heartland/nghan003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobuv4sb",
+  "creature": "stock/bandit-raider",
+  "at": [12800.5, null, 18088.6],
+  "yaw": 3,
+  "levels": [10, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrol8"
+}

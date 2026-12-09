@@ -1,0 +1,9 @@
+{
+  "id": "mob48lnb",
+  "creature": "stock/wolf",
+  "at": [10644.2, null, 18525.9],
+  "yaw": 261,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwndvfs"
+}

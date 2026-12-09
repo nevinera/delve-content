@@ -1,0 +1,9 @@
+{
+  "id": "mobgdch7",
+  "creature": "stock/stag",
+  "at": [7422, null, 22735.3],
+  "yaw": 121,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwng149"
+}

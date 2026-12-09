@@ -1,0 +1,9 @@
+{
+  "id": "mob1opv5",
+  "creature": "stock/cave-spider",
+  "at": [9412, null, 20953.3],
+  "yaw": 257,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnkecw"
+}

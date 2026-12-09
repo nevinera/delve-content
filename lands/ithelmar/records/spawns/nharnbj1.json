@@ -1,0 +1,11 @@
+{
+  "id": "nharnbj1",
+  "npc": "nhnordic",
+  "name": "Arnbjorn",
+  "title": "Skald",
+  "at": [7270, 3.5, 18512],
+  "yaw": 90,
+  "levels": [10, 10],
+  "respawn": 300,
+  "dialogue": "nharnbj1"
+}

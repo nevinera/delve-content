@@ -1,0 +1,9 @@
+{
+  "id": "mobt6x60",
+  "creature": "stock/stag",
+  "at": [7137.4, null, 24820.8],
+  "yaw": 338,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnplc7"
+}

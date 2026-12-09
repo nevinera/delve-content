@@ -1,0 +1,13 @@
+{
+  "id": "spwnw6aq",
+  "area": "nhca003n",
+  "notes": "Crows by barley northwest (camp c3453rpg)",
+  "spawns": [
+    {
+      "density": 42.7,
+      "respawn": 300,
+      "creature": "stock/crow",
+      "levels": [4, 5]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "nhrush01",
+  "name": "Lamp Rush",
+  "icon": "herbs-bundle",
+  "quality": "common",
+  "itemLevel": 5,
+  "kind": "quest",
+  "description": "A green rush from the lakeshore, peeled for its pith.",
+  "stack": 20
+}

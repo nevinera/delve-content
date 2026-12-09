@@ -1,0 +1,12 @@
+{
+  "name": "Eels at the ford",
+  "summary": "Moll's eel pie is the inn's best, and she's out of eels.",
+  "objectives": "Bring 6 eels from the ford's eels.",
+  "why": "Her eel man went with the levy. Moll will feed you for a week on it.",
+  "level": "5",
+  "areas": ["the ford"],
+  "giver": "Moll Abernathy",
+  "handIn": "Moll Abernathy",
+  "after": [],
+  "zone": "3e5710y9"
+}

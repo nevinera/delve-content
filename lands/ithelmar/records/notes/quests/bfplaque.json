@@ -1,0 +1,12 @@
+{
+  "name": "The old lord's plaque",
+  "summary": "The Tennelys' statue lies toppled in the square, and its plaque is about to be sold for scrap.",
+  "objectives": "Prise the plaque off the toppled statue's plinth before Ludo Crake does.",
+  "why": "Hettie doesn't love the Tennelys, but the plaque is the town's history, and the town was Tennelford for a hundred years.",
+  "level": "6",
+  "areas": ["Brightford's square"],
+  "giver": "Hettie Croft",
+  "handIn": "Hettie Croft",
+  "after": [],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "hcoldbr1",
+  "creature": "hcbrist1",
+  "at": [10150, null, 21560],
+  "yaw": 0,
+  "levels": [5, 5],
+  "respawn": 120
+}

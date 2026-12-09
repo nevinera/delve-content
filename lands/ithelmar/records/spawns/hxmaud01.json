@@ -1,0 +1,15 @@
+{
+  "id": "hxmaud01",
+  "npc": "nhfarmer",
+  "name": "Gran Maud Rusk",
+  "title": "Herbalist",
+  "trains": {
+    "profession": "herbalism",
+    "upTo": "Journeyman"
+  },
+  "at": [10585, null, 21548],
+  "yaw": 200,
+  "levels": [9, 9],
+  "respawn": 300,
+  "dialogue": "hxmaud01"
+}

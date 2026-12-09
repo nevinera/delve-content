@@ -1,0 +1,68 @@
+{
+  "id": "wrwreck1",
+  "zone": "3e5710y9",
+  "hub": "ytkenc47",
+  "giver": "wrmarra1",
+  "name": "Where They Come From",
+  "level": 7,
+  "after": ["wrbeach1"],
+  "text": {
+    "offer": "Tam Fenn says he saw them walk up out of the sea by the Old Wreck, on the south shore of Gull Head. Tam says a lot of things. But he said this one white as a sheet. Go and look. If they're coming out of that wreck, I want to know what's bringing them.",
+    "summary": "Go to the Old Wreck on Gull Head's south shore and see what comes out of it.",
+    "waiting": "Over Gull Head, on the south side. You'll see her ribs at low tide.",
+    "done": "Into Gull Head. There's a sea-cave under it. My husband used to say it went right through the headland, and I told him that was the ale talking. So something in there is calling them."
+  },
+  "objectives": [
+    {
+      "id": "wreck",
+      "use": "objh0e9h",
+      "time": 2,
+      "text": "The Old Wreck",
+      "doneText": "The wreck's ribs stand out of the water, black with weed. The sand round them is churned, and wet footprints come up out of the sea, a dozen of them, all walking the same way.",
+      "mapAreas": [
+        [
+          [6644, 22662],
+          [6635, 22683],
+          [6614, 22692],
+          [6593, 22683],
+          [6584, 22662],
+          [6593, 22641],
+          [6614, 22632],
+          [6635, 22641]
+        ]
+      ]
+    },
+    {
+      "id": "mast",
+      "use": "objhd6yd",
+      "time": 2,
+      "text": "Where the footprints go",
+      "doneText": "The footprints pass the broken mast and go on north, up the slope of Gull Head to a hole in the turf, as straight as if someone were calling them.",
+      "mapAreas": [
+        [
+          [6672, 22628],
+          [6663, 22649],
+          [6642, 22658],
+          [6621, 22649],
+          [6612, 22628],
+          [6621, 22607],
+          [6642, 22598],
+          [6663, 22607]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/wrgwa001"
+      },
+      {
+        "item": "heartland/wrgwa002"
+      },
+      {
+        "item": "heartland/wrgwa003"
+      }
+    ]
+  }
+}

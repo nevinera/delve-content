@@ -1,0 +1,13 @@
+{
+  "name": "The false wall",
+  "summary": "The false wall, broken, with the Tennelys' seal on it.",
+  "objectives": "Find the broken wall in the cellars of the burned house.",
+  "why": "Whatever the crew found, it was behind a wall.",
+  "level": "19",
+  "areas": ["Crownhill ruins"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Captain Aldric Moor",
+  "after": ["mcwatch1", "mccoins1"],
+  "zone": "s6b02igy",
+  "chain": "mccrown"
+}

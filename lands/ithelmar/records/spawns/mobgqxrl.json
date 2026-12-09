@@ -1,0 +1,9 @@
+{
+  "id": "mobgqxrl",
+  "creature": "stock/rabbit",
+  "at": [8463.9, null, 22329.2],
+  "yaw": 100,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnpaq6"
+}

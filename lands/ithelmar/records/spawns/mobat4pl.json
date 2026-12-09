@@ -1,0 +1,9 @@
+{
+  "id": "mobat4pl",
+  "creature": "stock/kobold-slinger",
+  "at": [12782, null, 19532.1],
+  "yaw": 252,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwn89sa"
+}

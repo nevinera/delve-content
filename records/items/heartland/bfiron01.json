@@ -1,0 +1,10 @@
+{
+  "id": "bfiron01",
+  "name": "Old Iron",
+  "icon": "anvil-impact",
+  "quality": "common",
+  "itemLevel": 30,
+  "kind": "quest",
+  "description": "Tyres, nails and hinges off a wrecked cart.",
+  "stack": 20
+}

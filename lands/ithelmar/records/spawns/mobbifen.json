@@ -1,0 +1,9 @@
+{
+  "id": "mobbifen",
+  "creature": "stock/wolf",
+  "at": [8170.2, null, 20273.6],
+  "yaw": 158,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwnur5r"
+}

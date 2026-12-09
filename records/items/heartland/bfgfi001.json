@@ -1,0 +1,13 @@
+{
+  "id": "bfgfi001",
+  "name": "Reeve's Seal Ring",
+  "icon": "fire-ring",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "finger",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  }
+}

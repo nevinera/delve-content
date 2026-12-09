@@ -1,0 +1,13 @@
+{
+  "id": "spwnx7v6",
+  "area": "nhca0002",
+  "notes": "Falls pool wisps (camp g1sfr4l3)",
+  "spawns": [
+    {
+      "density": 27.9,
+      "respawn": 300,
+      "creature": "stock/wisp",
+      "levels": [2, 3]
+    }
+  ]
+}

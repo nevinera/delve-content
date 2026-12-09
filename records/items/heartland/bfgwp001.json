@@ -1,0 +1,14 @@
+{
+  "id": "bfgwp001",
+  "name": "Militia Dirk",
+  "icon": "plain-dagger",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "dagger"
+}

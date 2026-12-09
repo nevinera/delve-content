@@ -1,0 +1,13 @@
+{
+  "id": "spwnmjjg",
+  "area": "nhca001y",
+  "notes": "Bears, western hills northwest (camp 9zeyopc8)",
+  "spawns": [
+    {
+      "density": 28.7,
+      "respawn": 300,
+      "creature": "stock/black-bear",
+      "levels": [9, 10]
+    }
+  ]
+}

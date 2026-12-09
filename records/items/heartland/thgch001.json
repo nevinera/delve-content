@@ -1,0 +1,14 @@
+{
+  "id": "thgch001",
+  "name": "Summer-house Robe",
+  "icon": "robe",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "chest",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

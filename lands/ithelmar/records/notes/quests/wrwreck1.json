@@ -1,0 +1,13 @@
+{
+  "name": "Where they come from",
+  "summary": "Jory saw them walk out of the sea by the old wreck.",
+  "objectives": "Go to the shore by the Old Wreck and see what comes out of it.",
+  "why": "Marra wants to know where they come from. You find the dead walking up out of the water, and fresh footprints going up the beach to Gull Head.",
+  "level": "7",
+  "areas": ["the Old Wreck", "Gull Head"],
+  "giver": "Marra Tidwell",
+  "handIn": "Marra Tidwell",
+  "chain": "drowned",
+  "after": ["wrbeach1"],
+  "zone": "3e5710y9"
+}

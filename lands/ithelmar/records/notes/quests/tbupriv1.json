@@ -1,0 +1,12 @@
+{
+  "name": "Up the cliff",
+  "summary": "A breadcrumb to the Cascade wood.",
+  "objectives": "Report to the Cascade wood's sawyer-master, up the cliff.",
+  "why": "The loggers up top want hands, and pay better than the fields.",
+  "level": "15",
+  "areas": ["Tollbridge"],
+  "giver": "Edda Rook",
+  "handIn": "Jonas Thale",
+  "after": [],
+  "zone": "s6b02igy"
+}

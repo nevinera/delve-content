@@ -1,0 +1,13 @@
+{
+  "id": "spwnur5r",
+  "area": "nhca001q",
+  "notes": "Wolves, north meadow southeast (camp zhu50540)",
+  "spawns": [
+    {
+      "density": 32.5,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 8]
+    }
+  ]
+}

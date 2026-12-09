@@ -1,0 +1,13 @@
+{
+  "name": "Dead on the beach",
+  "summary": "The dead came up the beach again last night.",
+  "objectives": "Kill 6 drowned dead on the cove's beach.",
+  "why": "Marra wants the beach clear so the boats can go out.",
+  "level": "6",
+  "areas": ["Wrackholm", "Gull Head"],
+  "giver": "Marra Tidwell",
+  "handIn": "Marra Tidwell",
+  "chain": "drowned",
+  "after": [],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwnnkdi",
+  "area": "nhca0008",
+  "notes": "Ford eels (camp ox31m55f)",
+  "spawns": [
+    {
+      "density": 44.3,
+      "respawn": 300,
+      "creature": "stock/eel",
+      "levels": [5, 5]
+    }
+  ]
+}

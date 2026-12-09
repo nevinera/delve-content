@@ -1,0 +1,9 @@
+{
+  "id": "mob35xr1",
+  "creature": "stock/black-bear",
+  "at": [8333.9, null, 17818],
+  "yaw": 330,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnmjjg"
+}

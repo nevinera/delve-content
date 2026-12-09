@@ -1,0 +1,12 @@
+{
+  "name": "Mill-pond snakes",
+  "summary": "Snakes in the pond.",
+  "objectives": "Kill 8 water snakes in the mill pond.",
+  "why": "They've bitten two of the crowd's children.",
+  "level": "15",
+  "areas": ["Brennock mill"],
+  "giver": "Miller Tamsin Brennock",
+  "handIn": "Miller Tamsin Brennock",
+  "after": [],
+  "zone": "s6b02igy"
+}

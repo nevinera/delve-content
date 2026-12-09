@@ -1,0 +1,13 @@
+{
+  "id": "spwnak5e",
+  "area": "nhca002k",
+  "notes": "Crows, Abbey's pocket west (camp muanf6d3)",
+  "spawns": [
+    {
+      "density": 26.9,
+      "respawn": 300,
+      "creature": "stock/crow",
+      "levels": [1, 2]
+    }
+  ]
+}

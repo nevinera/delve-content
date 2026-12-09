@@ -1,0 +1,86 @@
+{
+  "id": "thcount1",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "The Granary's Count",
+  "level": 8,
+  "giver": "nhhale01",
+  "after": ["bfvarn01"],
+  "given": [
+    {
+      "item": "heartland/thwagon1"
+    }
+  ],
+  "text": {
+    "offer": "Varn's ledger says a tenth extra came up the grain road to me. It didn't. I keep my count to the sack, and I'll not be called a thief by a clerk's column. Here's my wagon book. The granary is across the courtyard, three bays. Count them against the book yourself, and then tell me I'm lying.",
+    "summary": "Count the sacks in the granary's 3 bays, across the courtyard, against Captain Hale's wagon book.",
+    "waiting": "Up the steps, three bays. Take your time. I have.",
+    "done": "To the sack. What the Council asked, and not one more. So the tenth left Brightford, and it never got here. Somewhere on that road, it went somewhere else."
+  },
+  "objectives": [
+    {
+      "id": "north",
+      "use": "obj01c4g",
+      "time": 3,
+      "text": "The north bay counted",
+      "doneText": "You count the north bay twice. It matches the wagon book to the sack.",
+      "mapAreas": [
+        [
+          [10363, 18321],
+          [10354, 18342],
+          [10333, 18351],
+          [10312, 18342],
+          [10303, 18321],
+          [10312, 18300],
+          [10333, 18291],
+          [10354, 18300]
+        ]
+      ]
+    },
+    {
+      "id": "middle",
+      "use": "obj62lrc",
+      "time": 3,
+      "text": "The middle bay counted",
+      "doneText": "The middle bay matches the book too, down to a half-sack Hale has noted as \"split, rat\".",
+      "mapAreas": [
+        [
+          [10364, 18330],
+          [10355, 18351],
+          [10334, 18360],
+          [10313, 18351],
+          [10304, 18330],
+          [10313, 18308],
+          [10334, 18300],
+          [10355, 18308]
+        ]
+      ]
+    },
+    {
+      "id": "south",
+      "use": "objteoal",
+      "time": 3,
+      "text": "The south bay counted",
+      "doneText": "The south bay matches. Every sack the Council asked for is here, and not one more.",
+      "mapAreas": [
+        [
+          [10364, 18338],
+          [10355, 18359],
+          [10334, 18368],
+          [10313, 18359],
+          [10304, 18338],
+          [10313, 18317],
+          [10334, 18308],
+          [10355, 18317]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/thgfi001"
+      }
+    ]
+  }
+}

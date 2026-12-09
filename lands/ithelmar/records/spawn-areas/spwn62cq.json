@@ -1,0 +1,13 @@
+{
+  "id": "spwn62cq",
+  "area": "arealvgj",
+  "notes": "Wildlife over Bristle's Wallow",
+  "spawns": [
+    {
+      "density": 2.5,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [5, 6]
+    }
+  ]
+}

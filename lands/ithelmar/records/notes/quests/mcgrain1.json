@@ -1,0 +1,12 @@
+{
+  "name": "Charity",
+  "summary": "Grain for a frightened farm.",
+  "objectives": "Take the camp's spare grain to the farm nearest the grinding.",
+  "why": "The family there is too frightened to work its fields.",
+  "level": "18",
+  "areas": ["Crownhill's farms"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Captain Aldric Moor",
+  "after": ["mcwells1"],
+  "zone": "s6b02igy"
+}

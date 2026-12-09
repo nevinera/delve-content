@@ -1,0 +1,42 @@
+{
+  "id": "bfledger",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "Varn's Ledger",
+  "level": 7,
+  "giver": "nhodile1",
+  "after": ["bfsouth1"],
+  "text": {
+    "offer": "A tenth from every farm in the heartland is a great deal of grain. It went somewhere. Varn writes down everything, and he keeps his ledger in his desk in the tithe barn. If I ask him for it, I give him a night to make it say whatever he likes, and whoever set his scales a night to warn him. Copy it out for me, every page, while he's at Moll's. Leave it as you found it.",
+    "summary": "Copy Varn's ledger at his desk in the tithe barn, while he's at the inn, and bring the reeve the copy.",
+    "waiting": "His desk, at the back of the tithe barn. Every page, and put it back as it lay.",
+    "done": "Every sack, and the extra tenth in its own column. All of it loaded onto the grain wagons to Tennely Hall, \"by order.\" By whose order, he doesn't say. Varn never asks whose."
+  },
+  "objectives": [
+    {
+      "id": "ledger",
+      "bring": "heartland/bfledgr1",
+      "count": 1,
+      "text": "Varn's ledger copied",
+      "drops": [
+        {
+          "object": "objjp33w",
+          "chance": 1,
+          "time": 8
+        }
+      ],
+      "mapAreas": [
+        [
+          [8398, 23822],
+          [8389, 23843],
+          [8368, 23852],
+          [8347, 23843],
+          [8338, 23822],
+          [8347, 23801],
+          [8368, 23792],
+          [8389, 23801]
+        ]
+      ]
+    }
+  ]
+}

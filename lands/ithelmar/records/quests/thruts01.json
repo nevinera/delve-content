@@ -1,0 +1,87 @@
+{
+  "id": "thruts01",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "Ruts over the Saddle",
+  "level": 9,
+  "giver": "nhhale01",
+  "after": ["thcount1"],
+  "text": {
+    "offer": "Some wagons come in light, and late. Light I can explain: robbers. Late, I can't, not with the robbers working the north road. There are fresh ruts that turn off the grain road a mile south of here, west into the trees, where no road goes. Follow them for me. I want to know where my sacks go before I write to the Council.",
+    "summary": "Follow the wagon ruts that turn west off the grain road, south of Tennely Hall, over the saddle in the rise, to where they meet the north road.",
+    "waiting": "South down the grain road, then west where the ruts go. Over the rise and down.",
+    "done": "The north road. And from there it's a short haul to Northgate, where the Nordish traders pay in silver and ask no questions. So it isn't only Slade. Someone in a Council carter's coat drives my sacks over that saddle at night. I'll write this down. Carefully."
+  },
+  "objectives": [
+    {
+      "id": "sack",
+      "use": "objefiij",
+      "time": 2,
+      "text": "Where the ruts leave the grain road",
+      "doneText": "Fresh wheel ruts turn off the road here, deep under a full load. A sack has split on a stone, and grain is spilled along the ruts into the trees.",
+      "mapAreas": [
+        [
+          [10425, 20462],
+          [10416, 20483],
+          [10395, 20492],
+          [10374, 20483],
+          [10365, 20462],
+          [10374, 20441],
+          [10395, 20432],
+          [10416, 20441]
+        ]
+      ]
+    },
+    {
+      "id": "wheel",
+      "use": "objm7u5b",
+      "time": 2,
+      "text": "The saddle",
+      "doneText": "At the top of the saddle a wagon has cast a wheel and left it. The ruts go on west, down the far side, with one rut shallower than the other.",
+      "mapAreas": [
+        [
+          [9080, 20428],
+          [9071, 20449],
+          [9050, 20458],
+          [9029, 20449],
+          [9020, 20428],
+          [9029, 20407],
+          [9050, 20398],
+          [9071, 20407]
+        ]
+      ]
+    },
+    {
+      "id": "road",
+      "use": "objz8o0g",
+      "time": 2,
+      "text": "Where the ruts meet the north road",
+      "doneText": "The ruts end at the north road, at a heap of sacks under a tarp. The sacks are stamped with the Council's mark, and the road beyond runs north to Northgate.",
+      "mapAreas": [
+        [
+          [7478, 20425],
+          [7469, 20446],
+          [7448, 20455],
+          [7427, 20446],
+          [7418, 20425],
+          [7427, 20404],
+          [7448, 20395],
+          [7469, 20404]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/thghe001"
+      },
+      {
+        "item": "heartland/thghe002"
+      },
+      {
+        "item": "heartland/thghe003"
+      }
+    ]
+  }
+}

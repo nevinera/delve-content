@@ -1,0 +1,9 @@
+{
+  "id": "cllogr03",
+  "npc": "nhlogger",
+  "name": "Cliffside Logger",
+  "at": [13965, null, 19070],
+  "yaw": 30,
+  "levels": [8, 8],
+  "respawn": 300
+}

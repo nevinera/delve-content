@@ -1,0 +1,10 @@
+{
+  "id": "cschlk01",
+  "name": "Chalk Tally",
+  "icon": "wood-pile",
+  "quality": "common",
+  "itemLevel": 35,
+  "kind": "quest",
+  "description": "A flat stick scored with chalk marks, one row for each kind of tree, and a row for the loggers.",
+  "stack": 20
+}

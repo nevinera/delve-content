@@ -1,0 +1,21 @@
+{
+  "id": "forckm3m",
+  "name": "The river smugglers",
+  "color": "#3c8cc8",
+  "notes": "Bargemen dodging Dunstan Pratt's doubled toll by running goods past the bridge at night, from a camp in the reeds below the falls, down the river to Sowerby and the sea. Their leavings draw snappers and worse.",
+  "loci": [
+    [13200, 26350]
+  ],
+  "strokes": [
+    [
+      [13200, 26350],
+      [14200, 25900]
+    ],
+    [
+      [13200, 26350],
+      [11500, 26550],
+      [9500, 26700],
+      [8100, 26850]
+    ]
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwnzcl8",
+  "area": "nhca002i",
+  "notes": "Toads, river meadows south 3 (camp hw1oggsd)",
+  "spawns": [
+    {
+      "density": 23.5,
+      "respawn": 300,
+      "creature": "stock/giant-toad",
+      "levels": [5, 6]
+    }
+  ]
+}

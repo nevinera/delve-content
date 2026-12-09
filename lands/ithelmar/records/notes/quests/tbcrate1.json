@@ -1,0 +1,13 @@
+{
+  "name": "Contraband",
+  "summary": "Goods the smugglers took.",
+  "objectives": "Bring back 5 crates from the reed camp.",
+  "why": "Half of it was stolen off honest barges, and their owners want it back.",
+  "level": "15",
+  "areas": ["The reed camp"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": [],
+  "zone": "s6b02igy",
+  "chain": "tbtoll"
+}

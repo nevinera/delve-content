@@ -1,0 +1,14 @@
+{
+  "id": "slabalph",
+  "at": [7406.8, 3.95, 18482.8],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [2.4, 0],
+    [2.4, 16],
+    [0, 16]
+  ],
+  "thickness": 2.4,
+  "surface": "logs",
+  "template": "bstru080"
+}

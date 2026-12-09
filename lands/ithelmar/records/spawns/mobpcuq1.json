@@ -1,0 +1,9 @@
+{
+  "id": "mobpcuq1",
+  "creature": "stock/boar",
+  "at": [11334, null, 21935.8],
+  "yaw": 0,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwn70r6"
+}

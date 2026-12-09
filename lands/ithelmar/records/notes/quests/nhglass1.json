@@ -1,0 +1,13 @@
+{
+  "name": "Not kobold glass",
+  "summary": "The sneaks drop shards of glass that glow on their own.",
+  "objectives": "Take a glowing shard from the sneaks to Keeper Aubin.",
+  "why": "Brannick has never seen kobolds make anything that fine. Aubin knows old glass when he sees it: elves' work from the Age of Light, carried out from somewhere deep in the cliff.",
+  "level": "4",
+  "areas": ["Wakewell Abbey"],
+  "giver": "Keeper Brannick",
+  "handIn": "Keeper Aubin",
+  "chain": "glowdiggers",
+  "after": ["nhcandle"],
+  "zone": "3e5710y9"
+}

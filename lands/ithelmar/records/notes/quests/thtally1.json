@@ -1,0 +1,13 @@
+{
+  "name": "Slade's tally",
+  "summary": "Robbers in grey coats are taking the grain wagons. Hale has lost two this month.",
+  "objectives": "Kill Slade's tallyman in the hills above the grain road and bring back his tally board.",
+  "why": "Hale won't say what he thinks of the grey coats, but he wants proof of who wears them. The board counts every wagon taken, and marks the way back to a camp in the hills east.",
+  "level": "8",
+  "areas": ["the grain road", "the hills"],
+  "giver": "Captain Wystan Hale",
+  "handIn": "Captain Wystan Hale",
+  "chain": "greycoats",
+  "after": ["bfjory01"],
+  "zone": "3e5710y9"
+}

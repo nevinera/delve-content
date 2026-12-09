@@ -1,0 +1,94 @@
+{
+  "id": "nhithri1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You are not one of the cutters. Your boots are wrong for it. Why have you climbed to the ledge?",
+      "choices": [
+        {
+          "text": "Who are you?",
+          "next": "who"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "who": {
+      "text": "A warden. That is all you need of me, until you have done something worth more.",
+      "choices": [
+        {
+          "text": "Fair.",
+          "next": "hello"
+        }
+      ]
+    },
+    "heard": {
+      "text": "You came with the foreman's letter. I remember you. Say what you came to say.",
+      "choices": [
+        {
+          "text": "What do you keep?",
+          "next": "keep"
+        },
+        {
+          "text": "What do you know of the Abbey?",
+          "next": "abbey"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "keep": {
+      "text": "The high forest, from the cliff's lip to the snow. My people have kept it since before your people had a word for keeping.",
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
+    },
+    "abbey": {
+      "text": "The house by the falls? It is built on the doorstep of a wound. Do not ask me which wound. I have said more than I should.",
+      "choices": [
+        {
+          "text": "A wound?",
+          "next": "hello"
+        }
+      ]
+    },
+    "kept": {
+      "text": "The line holds. The marks on the trunks are mine, and the foreman's people step round them. Few of your kind would have carried that cord. Fewer would have looked. Thank you, Waker.",
+      "choices": [
+        {
+          "text": "What do you keep?",
+          "next": "keep"
+        },
+        {
+          "text": "What do you know of the Abbey?",
+          "next": "abbey"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "kept",
+      "when": {
+        "finished": ["csline01"]
+      }
+    },
+    {
+      "line": "heard",
+      "when": {
+        "finished": ["csanswe1"]
+      }
+    }
+  ]
+}

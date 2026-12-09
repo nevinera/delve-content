@@ -1,0 +1,9 @@
+{
+  "id": "mob1war5",
+  "creature": "stock/crow",
+  "at": [11813.9, null, 22314.3],
+  "yaw": 266,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwn6ruo"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ngottar1",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhsigru1",
+  "name": "A Slippery Trader",
+  "level": 10,
+  "after": ["ngwagon1"],
+  "turnIn": "nhottar1",
+  "text": {
+    "offer": "Ask him where the sacks came from. Not what he's selling. Where they came from.",
+    "summary": "Ask Ottar Haldsson where the tithe sacks in his yard came from.",
+    "waiting": "He's in his hall. He'll try to sell you something. Don't buy it.",
+    "done": "Where from? Ha! From a fellow in a Council coat, friend, who drives them over the saddle by night and wants silver for them, and I pay him, honestly, every time. Here. The bill of sale, his mark and mine. Honest trade. And I'd much rather you had it than the Council found it on me."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/ngfin001"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

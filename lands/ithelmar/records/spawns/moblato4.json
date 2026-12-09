@@ -1,0 +1,9 @@
+{
+  "id": "moblato4",
+  "creature": "stock/wolf-pup",
+  "at": [14150.1, null, 21612.3],
+  "yaw": 138,
+  "levels": [2, 4],
+  "respawn": 300,
+  "spawnArea": "spwnrng3"
+}

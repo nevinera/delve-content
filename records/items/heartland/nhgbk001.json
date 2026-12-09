@@ -1,0 +1,13 @@
+{
+  "id": "nhgbk001",
+  "name": "Wakewell Cloak",
+  "icon": "cloak-dagger",
+  "quality": "uncommon",
+  "itemLevel": 20,
+  "requiredLevel": 3,
+  "slot": "back",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  }
+}

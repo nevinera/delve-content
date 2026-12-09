@@ -1,0 +1,43 @@
+{
+  "id": "nhwisps1",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Thin Wisps",
+  "level": 2,
+  "giver": "nhaubin1",
+  "after": ["nhfoxes1"],
+  "text": {
+    "offer": "Aubin. I keep the Wakers' dreams, and write them down. You've seen the wisps? Over the falls pool, drifting... More every year, I think. Or am I counting wrong? Bring me some of their light. Six glimmers. They give them up when they come apart. I'd like to know what they're made of before...",
+    "summary": "Bring 6 wisp-glimmers from the dream-wisps over the falls pool.",
+    "waiting": "Any glimmers yet? They'll be cold. They always are.",
+    "done": "Cold. No weight at all. Like something remembered rather than... Never mind. Thank you."
+  },
+  "objectives": [
+    {
+      "id": "glimmers",
+      "bring": "heartland/nhglim01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "stock/wisp",
+          "area": "nhca0002",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["nhca0002"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/nhgwr001"
+      },
+      {
+        "item": "heartland/nhgwr002"
+      },
+      {
+        "item": "heartland/nhgwr003"
+      }
+    ]
+  }
+}

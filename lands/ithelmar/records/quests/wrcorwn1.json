@@ -1,0 +1,53 @@
+{
+  "id": "wrcorwn1",
+  "zone": "3e5710y9",
+  "hub": "ytkenc47",
+  "giver": "wrmarra1",
+  "name": "Marra's Grandson",
+  "level": 8,
+  "after": ["wrcave01"],
+  "text": {
+    "offer": "He's a boy who read the wrong book and thinks it makes him clever. I don't want him dead. I want him home. But he won't listen to me, he never has, so beat him till he does. Then bring me the book. I'll burn it in my own hearth and he can watch.",
+    "summary": "Defeat Corwin in the far chamber of the sea-cave under Gull Head, and bring Marra his book.",
+    "waiting": "Don't hurt him more than he needs. And don't let him talk you round. He's good at that.",
+    "done": "He'll come home. He'll sulk, and he'll eat, and in a month he'll be mending nets and telling everyone he chose to. Good. Give me that book. There. Let it burn. Thank you. You'll eat here free as long as I keep this inn."
+  },
+  "objectives": [
+    {
+      "id": "book",
+      "bring": "heartland/wrbook01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "wrcorwn1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [6738, 22128],
+          [6729, 22149],
+          [6708, 22158],
+          [6687, 22149],
+          [6678, 22128],
+          [6687, 22107],
+          [6708, 22098],
+          [6729, 22107]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/wrgwp001"
+      },
+      {
+        "item": "heartland/wrgwp002"
+      },
+      {
+        "item": "heartland/wrgwp003"
+      }
+    ]
+  }
+}

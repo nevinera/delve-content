@@ -1,0 +1,16 @@
+{
+  "id": "wrmarra1",
+  "npc": "nhfisher",
+  "name": "Marra Tidwell",
+  "title": "Net-mender",
+  "dialogue": "wrmarra1",
+  "innkeeper": true,
+  "restArea": "wrrest01",
+  "vendor": {
+    "sells": ["stock/oat-cake", "stock/smoked-sausage", "stock/roast-fowl", "stock/spiced-venison", "stock/cured-ham", "stock/pepper-steak", "stock/hearty-meat-pie", "stock/well-water", "stock/mint-tea", "stock/honeyed-milk", "stock/mountain-cider", "stock/berry-cordial", "stock/pear-nectar", "stock/glacier-water"]
+  },
+  "at": [6714, 2.3, 21569.6],
+  "yaw": 330,
+  "levels": [9, 9],
+  "respawn": 300
+}

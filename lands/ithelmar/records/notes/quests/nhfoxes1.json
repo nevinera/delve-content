@@ -1,0 +1,13 @@
+{
+  "name": "Foxes at the hens",
+  "summary": "Foxes come up from the lakeshore for the Abbey's hens.",
+  "objectives": "Kill 6 lakeshore foxes.",
+  "why": "Brannick has nobody to sit up with the hens now the lay brothers are gone, and the Abbey can't spare a bird.",
+  "level": "1",
+  "areas": ["the hen yard", "the lakeshore"],
+  "giver": "Keeper Brannick",
+  "handIn": "Keeper Brannick",
+  "chain": "newwoken",
+  "after": ["nhcometo"],
+  "zone": "3e5710y9"
+}

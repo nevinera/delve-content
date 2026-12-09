@@ -1,0 +1,14 @@
+{
+  "id": "thgft001",
+  "name": "Wagon-road Slippers",
+  "icon": "boots",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "feet",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

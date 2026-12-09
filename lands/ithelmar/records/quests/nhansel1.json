@@ -1,0 +1,16 @@
+{
+  "id": "nhansel1",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Who Walked into the Water",
+  "level": 2,
+  "giver": "nhaubin1",
+  "turnIn": "nhcorra1",
+  "after": ["nhwisps1"],
+  "text": {
+    "offer": "Soon I'll ask you to sleep by the water, for your first dream. Before I do... Have you heard of Brother Ansel? No. Well. The Abbess tells it better than I would. Ask her, at the nave door. His stone's in the graveyard behind the nave, the one with the cross.",
+    "summary": "Ask Abbess Corra about Brother Ansel.",
+    "done": "Ansel. He kept the dreams before Aubin, thirty years back. One night he walked into the falls pool in his sleep and didn't come out. We never found him, love. So when Aubin puts you down by that water, you wake up when he says. Promise me."
+  },
+  "objectives": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hxbryn01",
+  "npc": "nhfarmer",
+  "name": "Bryn Cobb",
+  "title": "Miner",
+  "trains": {
+    "profession": "mining",
+    "upTo": "Journeyman"
+  },
+  "at": [10505, null, 21248],
+  "yaw": 300,
+  "levels": [8, 8],
+  "respawn": 300,
+  "dialogue": "hxbryn01"
+}

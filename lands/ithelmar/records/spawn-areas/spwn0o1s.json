@@ -1,0 +1,13 @@
+{
+  "id": "spwn0o1s",
+  "area": "nhca002s",
+  "notes": "Crabs, coast meadows east (camp exhphnrr)",
+  "spawns": [
+    {
+      "density": 33.5,
+      "respawn": 300,
+      "creature": "stock/sand-crab",
+      "levels": [5, 6]
+    }
+  ]
+}

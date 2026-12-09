@@ -1,0 +1,26 @@
+{
+  "id": "forc6618",
+  "name": "The Council's land office",
+  "color": "#d4a838",
+  "notes": "Warden Sabine Orr's land office in Sowerby, selling the Tennely land and leasing out what the Council kept. Deeds go out to every farm, a clerk sells fields twice, auditors claim the Abbey's fields at Brennock, and a salvage contract sends Brask's crew to Crownhill. Not an enemy: players set its books right and never fight it.",
+  "loci": [
+    [8150, 27300]
+  ],
+  "strokes": [
+    [
+      [8150, 27300],
+      [7000, 26600],
+      [6100, 26350]
+    ],
+    [
+      [8250, 27400],
+      [9200, 28100],
+      [10050, 28750]
+    ],
+    [
+      [8300, 27200],
+      [9800, 27300],
+      [11150, 27900]
+    ]
+  ]
+}

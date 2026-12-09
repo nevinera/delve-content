@@ -1,0 +1,14 @@
+{
+  "id": "nhgha001",
+  "name": "Herb-gatherer's Gloves",
+  "icon": "gloves",
+  "quality": "uncommon",
+  "itemLevel": 15,
+  "requiredLevel": 2,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

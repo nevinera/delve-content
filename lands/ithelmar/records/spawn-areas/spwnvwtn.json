@@ -1,0 +1,13 @@
+{
+  "id": "spwnvwtn",
+  "area": "nhca000g",
+  "notes": "Valley-edge wolves (camp 2s50mx6v)",
+  "spawns": [
+    {
+      "density": 29.1,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 8]
+    }
+  ]
+}

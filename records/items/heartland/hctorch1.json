@@ -1,0 +1,9 @@
+{
+  "id": "hctorch1",
+  "name": "Tobin's Torch",
+  "icon": "torch",
+  "quality": "common",
+  "itemLevel": 25,
+  "kind": "quest",
+  "description": "A pitch-soaked torch from the Hallams' barn."
+}

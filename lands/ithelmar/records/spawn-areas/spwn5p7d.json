@@ -1,0 +1,13 @@
+{
+  "id": "spwn5p7d",
+  "area": "nhca0001",
+  "notes": "Lakeshore foxes (camp d71g810p)",
+  "spawns": [
+    {
+      "density": 63,
+      "respawn": 120,
+      "creature": "nhfox001",
+      "levels": [1, 2]
+    }
+  ]
+}

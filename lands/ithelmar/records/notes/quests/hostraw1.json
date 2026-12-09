@@ -1,0 +1,13 @@
+{
+  "name": "Wandering straw",
+  "summary": "The estate's scarecrows have wandered off the work.",
+  "objectives": "Put down 8 scarecrows loose in the Hollins fields.",
+  "why": "They don't work any more, and they frighten the stock and stand in doorways at night.",
+  "level": "11",
+  "areas": ["Hollins fields"],
+  "giver": "Steward Harl Bede",
+  "handIn": "Steward Harl Bede",
+  "after": [],
+  "zone": "s6b02igy",
+  "chain": "hostraw"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "slabla8d",
+  "at": [9251.08, 27.55, 18788.7],
+  "turn": [-179, 2.16, 0],
+  "outline": [
+    [-7, 0],
+    [7, 0],
+    [7, 27.82],
+    [-7, 27.82]
+  ],
+  "thickness": 0.6,
+  "surface": "floorboards",
+  "road": "roadg7vm"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "spwnwdm6",
+  "area": "areah4br",
+  "notes": "Wildlife over the Rise",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [5, 6]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/stag",
+      "levels": [5, 6]
+    }
+  ]
+}

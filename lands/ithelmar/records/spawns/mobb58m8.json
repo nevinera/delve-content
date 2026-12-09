@@ -1,0 +1,9 @@
+{
+  "id": "mobb58m8",
+  "creature": "stock/stag",
+  "at": [8859.2, null, 19269.9],
+  "yaw": 286,
+  "levels": [8, 10],
+  "respawn": 300,
+  "spawnArea": "spwnp10k"
+}

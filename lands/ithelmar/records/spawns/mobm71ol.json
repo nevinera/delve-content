@@ -1,0 +1,9 @@
+{
+  "id": "mobm71ol",
+  "creature": "stock/kobold-skulker",
+  "at": [14654.6, null, 21544.6],
+  "yaw": 64,
+  "levels": [3, 4],
+  "respawn": 300,
+  "spawnArea": "spwnk1av"
+}

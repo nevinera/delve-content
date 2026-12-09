@@ -1,0 +1,12 @@
+{
+  "name": "Pies for Hollins",
+  "summary": "A breadcrumb to the Hollins estate.",
+  "objectives": "Take the inn's pies out to the hands at the Hollins estate.",
+  "why": "The estate's hands haven't had a hot meal since the scarecrows started wandering.",
+  "level": "12",
+  "areas": ["Hollins estate"],
+  "giver": "Nan Thorley",
+  "handIn": "Steward Harl Bede",
+  "after": [],
+  "zone": "s6b02igy"
+}

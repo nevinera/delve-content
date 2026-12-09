@@ -1,0 +1,13 @@
+{
+  "id": "spwnqk7g",
+  "area": "nhca0006",
+  "notes": "Boars in the barley (camp z7px29sm)",
+  "spawns": [
+    {
+      "density": 32,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [4, 5]
+    }
+  ]
+}

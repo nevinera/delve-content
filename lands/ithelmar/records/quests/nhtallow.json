@@ -1,0 +1,60 @@
+{
+  "id": "nhtallow",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Tallowtooth",
+  "level": 4,
+  "giver": "nhbranni",
+  "after": ["nhcandle"],
+  "text": {
+    "offer": "The sneaks answer to a fat one. Tallowtooth, they call him. Sits on the candles in the deepest burrow with a glass lantern. While he's got a hoard to grow, they'll keep stealing for it. Go in. Kill him. Bring me the lantern.",
+    "summary": "Kill Tallowtooth in the deepest of the sneaks' burrows and bring back his glass lantern.",
+    "waiting": "Deepest burrow. Follow the smell of tallow.",
+    "done": "That's the lantern? Huh. Better glass than ours. Keep the sneaks hungry for a while, that will."
+  },
+  "objectives": [
+    {
+      "id": "chief",
+      "kill": "nhtallo1",
+      "count": 1,
+      "area": "nhburrow",
+      "mapAreas": ["nhburrow"]
+    },
+    {
+      "id": "lantern",
+      "bring": "heartland/nhlant01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "nhtallo1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [15140, 21430],
+          [15131, 21451],
+          [15110, 21460],
+          [15089, 21451],
+          [15080, 21430],
+          [15089, 21409],
+          [15110, 21400],
+          [15131, 21409]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/nhgwp001"
+      },
+      {
+        "item": "heartland/nhgwp002"
+      },
+      {
+        "item": "heartland/nhgwp003"
+      }
+    ]
+  }
+}

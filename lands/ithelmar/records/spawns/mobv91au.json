@@ -1,0 +1,9 @@
+{
+  "id": "mobv91au",
+  "creature": "stock/bandit-archer",
+  "at": [12537.9, null, 18164.2],
+  "yaw": 328,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwn4okl"
+}

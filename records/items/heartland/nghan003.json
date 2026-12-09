@@ -1,0 +1,14 @@
+{
+  "id": "nghan003",
+  "name": "Barnacled Gauntlets",
+  "icon": "gauntlet",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "plate"
+}

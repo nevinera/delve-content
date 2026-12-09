@@ -1,0 +1,10 @@
+{
+  "id": "nhdrt001",
+  "name": "Dreamroot",
+  "icon": "plant-roots",
+  "quality": "common",
+  "itemLevel": 5,
+  "kind": "quest",
+  "description": "A pale root from the falls pool. It smells of rain on stone.",
+  "stack": 20
+}

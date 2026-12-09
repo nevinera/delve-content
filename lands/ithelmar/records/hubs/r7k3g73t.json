@@ -1,0 +1,9 @@
+{
+  "id": "r7k3g73t",
+  "name": "Tollbridge",
+  "type": "outpost",
+  "at": [14250, 25720],
+  "goal": 1.6,
+  "levels": [13, 17],
+  "shown": true
+}

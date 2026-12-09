@@ -1,0 +1,53 @@
+{
+  "id": "thslade1",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "Slade",
+  "level": 10,
+  "giver": "nhhale01",
+  "after": ["thcamp01"],
+  "text": {
+    "offer": "Slade keeps his own tally, in a book, and the book on him. Every wagon, every sack, and who bought them. Beat him. His sort give up once the fight's out of them, and my men will take him off your hands. Bring me that book, and I'll have proof of who's been wearing grey.",
+    "summary": "Defeat Slade at his command tent, at the east end of his camp in the hills, and bring Captain Hale his tally book.",
+    "waiting": "His tent's at the east end of the shelf. He'll have guards. Bring him down alive if you can.",
+    "done": "My men brought him in on a rope, still swearing. And this. Every wagon. Every sack. Sold on to Northgate, and to a carter with a Council seal. And not one Greycoat named in it. Not one. They've been blamed for all of it."
+  },
+  "objectives": [
+    {
+      "id": "book",
+      "bring": "heartland/thbook01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "thslade1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [12728, 18150],
+          [12719, 18171],
+          [12698, 18180],
+          [12677, 18171],
+          [12668, 18150],
+          [12677, 18129],
+          [12698, 18120],
+          [12719, 18129]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/thgwp001"
+      },
+      {
+        "item": "heartland/thgwp002"
+      },
+      {
+        "item": "heartland/thgwp003"
+      }
+    ]
+  }
+}

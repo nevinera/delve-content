@@ -1,0 +1,13 @@
+{
+  "name": "To Haven",
+  "summary": "The charter goes to Haven, unsettled.",
+  "objectives": "Give the charter to Sister Ysolde.",
+  "why": "The auditors have taken their claim to Haven, and the Abbey's sending a sister after it.",
+  "level": "15",
+  "areas": ["Brennock green"],
+  "giver": "Miller Tamsin Brennock",
+  "handIn": "Sister Ysolde",
+  "after": ["bmchart1"],
+  "zone": "s6b02igy",
+  "chain": "bmfields"
+}

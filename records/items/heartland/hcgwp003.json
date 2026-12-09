@@ -1,0 +1,15 @@
+{
+  "id": "hcgwp003",
+  "name": "Hawthorn Wand",
+  "icon": "crystal-wand",
+  "quality": "uncommon",
+  "itemLevel": 25,
+  "requiredLevel": 4,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "wand",
+  "caster": true
+}

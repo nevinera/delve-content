@@ -1,0 +1,13 @@
+{
+  "id": "thgfi001",
+  "name": "Granary Seal Ring",
+  "icon": "fire-ring",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "finger",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  }
+}

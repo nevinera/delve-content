@@ -1,0 +1,9 @@
+{
+  "id": "mobfy9b4",
+  "creature": "stock/bandit-archer",
+  "at": [11387.8, null, 18493.4],
+  "yaw": 231,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwn4hac"
+}

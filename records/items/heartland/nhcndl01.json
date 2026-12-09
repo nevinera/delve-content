@@ -1,0 +1,10 @@
+{
+  "id": "nhcndl01",
+  "name": "Stolen Candle",
+  "icon": "candle-holder",
+  "quality": "common",
+  "itemLevel": 5,
+  "kind": "quest",
+  "description": "A chapel candle of good beeswax, chewed at one end.",
+  "stack": 20
+}

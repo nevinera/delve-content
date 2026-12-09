@@ -1,0 +1,14 @@
+{
+  "id": "bfgwp002",
+  "name": "Lock-up Cudgel",
+  "icon": "flanged-mace",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "mace"
+}

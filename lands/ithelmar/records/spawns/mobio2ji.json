@@ -1,0 +1,9 @@
+{
+  "id": "mobio2ji",
+  "creature": "stock/boar",
+  "at": [7798.2, null, 20376.8],
+  "yaw": 248,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwnhlqi"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bfgha003",
+  "name": "Ford Gauntlets",
+  "icon": "gauntlet",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "chain"
+}

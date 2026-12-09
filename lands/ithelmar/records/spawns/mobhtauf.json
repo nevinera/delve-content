@@ -1,0 +1,9 @@
+{
+  "id": "mobhtauf",
+  "creature": "stock/sand-crab",
+  "at": [6654.4, null, 23564.6],
+  "yaw": 356,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwn2ltc"
+}

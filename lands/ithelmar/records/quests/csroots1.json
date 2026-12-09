@@ -1,0 +1,65 @@
+{
+  "id": "csroots1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "What Holds the Cliff",
+  "level": 9,
+  "giver": "nhithri1",
+  "after": ["csanswe1"],
+  "text": {
+    "offer": "The trees on this slope are not standing on the cliff. They are holding it. Their roots go down into every crack, and the rock hangs on them. Where your loggers have cut, the roots die, and the rock lets go. You will not take my word for it. Go and look, along the slope's top, at the ground that has slumped since the cutting began.",
+    "summary": "Look at 3 places along the top of the slope by the chute's head where the ground has slumped.",
+    "waiting": "Along the slope, under the cliff. Look where the stumps are.",
+    "done": "Now you have seen it. Next spring it will be larger, and the spring after, a piece of that cliff will come down on your foreman's camp. I would rather not watch that."
+  },
+  "objectives": [
+    {
+      "id": "slumps",
+      "use": "pool:slumps",
+      "count": 3,
+      "time": 2,
+      "text": "Slumped ground looked at",
+      "doneText": "A lip of earth has broken away and slid, taking stones with it. Dead roots hang out of the scar like cut string, and above them a crack runs up into the cliff.",
+      "mapAreas": ["pool:slumps"]
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "slumps",
+      "type": "built:bcave013",
+      "show": 4,
+      "spots": [
+        {
+          "at": [13960, 18575],
+          "yaw": 0,
+          "scale": 1.6
+        },
+        {
+          "at": [14000, 18560],
+          "yaw": 1.7,
+          "scale": 1.6
+        },
+        {
+          "at": [14215, 18585],
+          "yaw": 3.4,
+          "scale": 1.6
+        },
+        {
+          "at": [14250, 18600],
+          "yaw": 5.1,
+          "scale": 1.6
+        },
+        {
+          "at": [14170, 18565],
+          "yaw": 0.5199999999999996,
+          "scale": 1.6
+        },
+        {
+          "at": [13930, 18600],
+          "yaw": 2.22,
+          "scale": 1.6
+        }
+      ]
+    }
+  ]
+}

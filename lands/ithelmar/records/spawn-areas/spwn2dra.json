@@ -1,0 +1,13 @@
+{
+  "id": "spwn2dra",
+  "area": "nhca002w",
+  "notes": "Toads, river meadows northwest 3 (camp d1l7ud5r)",
+  "spawns": [
+    {
+      "density": 31.6,
+      "respawn": 300,
+      "creature": "stock/giant-toad",
+      "levels": [5, 6]
+    }
+  ]
+}

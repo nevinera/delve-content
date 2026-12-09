@@ -1,0 +1,13 @@
+{
+  "name": "Under the fields",
+  "summary": "The grinding under the fields.",
+  "objectives": "Listen at 4 wells round the hill.",
+  "why": "The farms say the ground grinds at night. Moor wants to know how far it reaches.",
+  "level": "18",
+  "areas": ["Crownhill's farms"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Captain Aldric Moor",
+  "after": ["mcmoor02"],
+  "zone": "s6b02igy",
+  "chain": "mccrown"
+}

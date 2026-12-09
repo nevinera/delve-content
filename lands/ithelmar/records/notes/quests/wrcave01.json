@@ -1,0 +1,13 @@
+{
+  "name": "The sea-cave",
+  "summary": "The footprints go into the sea-cave at the foot of Gull Head.",
+  "objectives": "Go into the sea-cave and find who's raising the dead.",
+  "why": "You find Corwin, Marra's grandson, with a book of the dead. He won't stop.",
+  "level": "7",
+  "areas": ["Gull Head"],
+  "giver": "Marra Tidwell",
+  "handIn": "Marra Tidwell",
+  "chain": "drowned",
+  "after": ["wrwreck1"],
+  "zone": "3e5710y9"
+}

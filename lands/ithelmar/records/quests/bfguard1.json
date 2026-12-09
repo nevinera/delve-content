@@ -1,0 +1,26 @@
+{
+  "id": "bfguard1",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "A Guard for the Granary",
+  "level": 8,
+  "giver": "nhpike01",
+  "after": ["bfrobber"],
+  "turnIn": "nhhale01",
+  "text": {
+    "offer": "The granary at Tennely Hall's short of guards, with robbers about. Can't spare mine. You'll do. Up the road to Hallam's cross, then north on the grain road. Report to Captain Hale. Old Greycoat himself, mind. But he keeps the grain safe.",
+    "summary": "Go to Tennely Hall, north of Hallam's cross up the grain road, and report to Captain Wystan Hale.",
+    "waiting": "Hallam's cross, then the grain road north. Captain Hale.",
+    "done": "Pike sent you? Then she's worried, and she's not a worrier. Good. Stay. There's work."
+  },
+  "objectives": [
+    {
+      "id": "hale",
+      "talk": "nhhale01",
+      "text": "Report to Captain Hale"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

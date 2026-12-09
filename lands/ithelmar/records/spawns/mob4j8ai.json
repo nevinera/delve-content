@@ -1,0 +1,9 @@
+{
+  "id": "mob4j8ai",
+  "creature": "stock/wisp",
+  "at": [14883.6, null, 22721],
+  "yaw": 70,
+  "levels": [2, 3],
+  "respawn": 300,
+  "spawnArea": "spwnx7v6"
+}

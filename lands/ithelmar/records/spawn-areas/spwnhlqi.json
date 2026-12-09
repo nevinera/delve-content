@@ -1,0 +1,13 @@
+{
+  "id": "spwnhlqi",
+  "area": "nhca003i",
+  "notes": "Boars by north meadow south (camp eqz255kg)",
+  "spawns": [
+    {
+      "density": 31.4,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [8, 8]
+    }
+  ]
+}

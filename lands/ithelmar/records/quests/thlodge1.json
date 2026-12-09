@@ -1,0 +1,35 @@
+{
+  "id": "thlodge1",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "The Burned Lodge",
+  "level": 10,
+  "giver": "nhhale01",
+  "turnIn": "throok01",
+  "after": ["thslade1"],
+  "given": [
+    {
+      "item": "heartland/thbook01"
+    }
+  ],
+  "text": {
+    "offer": "If I send this to the Council, it goes in a drawer. If I take it where it belongs myself, I'm hanged. So you'll take it. There's a hunting lodge in the woods south-east of here, off the road. The Tennelys' once. Burned in the revolution. Someone camps there who'll know what to do with this. Tell her Wystan sent it. And don't tell anyone where you went.",
+    "summary": "Take Slade's tally book to Captain Elsbet Rook at the burned hunting lodge, in the woods south-east of Tennely Hall.",
+    "waiting": "South-east, in the trees, off the road. Go quietly.",
+    "done": "Wystan sent this? Then he hasn't forgotten. Every Greycoat cleared, in a robber's own hand. Thank you. I've carried something for a long time that I can't keep any longer. This letter names the Tennelys' heir. The Council would burn it, and whoever holds it. Keep it safe for me. Keep it hidden."
+  },
+  "objectives": [
+    {
+      "id": "book",
+      "bring": "heartland/thbook01",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/thlettr1"
+      }
+    ]
+  }
+}

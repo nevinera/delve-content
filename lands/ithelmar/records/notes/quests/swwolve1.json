@@ -1,0 +1,12 @@
+{
+  "name": "Wolves in the wheat",
+  "summary": "Wolves in the fields round Sowerby.",
+  "objectives": "Kill 8 wolves in the wheat south of Sowerby.",
+  "why": "Wolves come down off the hills into the standing wheat, and the reapers won't go in.",
+  "level": "10",
+  "areas": ["Sowerby's fields"],
+  "giver": "Abel Crane",
+  "handIn": "Abel Crane",
+  "after": [],
+  "zone": "s6b02igy"
+}

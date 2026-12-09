@@ -1,0 +1,9 @@
+{
+  "id": "mobwmded",
+  "creature": "stock/sewer-rat",
+  "at": [12089.8, null, 22110.2],
+  "yaw": 305,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwn70r6"
+}

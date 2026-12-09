@@ -1,0 +1,10 @@
+{
+  "id": "nhshrd01",
+  "name": "Glowing Shard",
+  "icon": "crystal-growth",
+  "quality": "common",
+  "itemLevel": 5,
+  "kind": "quest",
+  "description": "A curved shard of glass, finer than any kobold could make, that glows faintly in the dark.",
+  "stack": 20
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobotanf",
+  "creature": "stock/crow",
+  "at": [7375.4, null, 22386.7],
+  "yaw": 132,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwnt8eh"
+}

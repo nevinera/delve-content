@@ -1,0 +1,13 @@
+{
+  "name": "What they carry",
+  "summary": "Coins far older than the colony.",
+  "objectives": "Bring 6 old coins from Brask's guards.",
+  "why": "Moor wants to know what they're being paid in.",
+  "level": "17",
+  "areas": ["Crownhill ruins"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Captain Aldric Moor",
+  "after": ["mcmoor02"],
+  "zone": "s6b02igy",
+  "chain": "mccrown"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "thwolve1",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "Spooked Horses",
+  "level": 8,
+  "giver": "nhhale01",
+  "text": {
+    "offer": "Hill wolves come down off the valley's edge at dusk and the wagon horses smell them a mile off. Last month a team bolted into the brook, wagon and all. Forty sacks, gone downstream. The Council asked me whether the wolves had grey coats on too. Thin them, would you? Along the valley's edge, south of the hall.",
+    "summary": "Kill 8 wolves along the valley's edge, south of Tennely Hall.",
+    "waiting": "South of the hall, along the edge of the trees. They're bold at dusk.",
+    "done": "Eight. The carters will thank you, even if they won't say it. Carters never say it."
+  },
+  "objectives": [
+    {
+      "id": "wolves",
+      "kill": "stock/wolf",
+      "count": 8,
+      "area": "nhca000g",
+      "mapAreas": ["nhca000g"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/thgft001"
+      },
+      {
+        "item": "heartland/thgft002"
+      },
+      {
+        "item": "heartland/thgft003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

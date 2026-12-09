@@ -1,0 +1,13 @@
+{
+  "id": "spwnp6a9",
+  "area": "nhca000y",
+  "notes": "Spiders, rise west (camp se9su0j2)",
+  "spawns": [
+    {
+      "density": 37,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [5, 6]
+    }
+  ]
+}

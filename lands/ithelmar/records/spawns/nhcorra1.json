@@ -1,0 +1,11 @@
+{
+  "id": "nhcorra1",
+  "npc": "wkkeeper",
+  "name": "Abbess Corra Lind",
+  "title": "Abbess",
+  "at": [14784, 64.8, 22008],
+  "yaw": 0,
+  "levels": [12, 12],
+  "respawn": 300,
+  "dialogue": "nhcorra1"
+}

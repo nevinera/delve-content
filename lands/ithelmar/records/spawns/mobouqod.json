@@ -1,0 +1,9 @@
+{
+  "id": "mobouqod",
+  "creature": "stock/giant-toad",
+  "at": [10229.6, null, 23083.4],
+  "yaw": 255,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnnqx1"
+}

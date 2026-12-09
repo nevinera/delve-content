@@ -1,0 +1,9 @@
+{
+  "id": "thgard04",
+  "npc": "nhgarisn",
+  "name": "Tennely Hall Guard",
+  "at": [10335, null, 18240],
+  "yaw": 0,
+  "levels": [12, 12],
+  "respawn": 300
+}

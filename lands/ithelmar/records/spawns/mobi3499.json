@@ -1,0 +1,9 @@
+{
+  "id": "mobi3499",
+  "creature": "stock/wolf",
+  "at": [7247.7, null, 19704.7],
+  "yaw": 354,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwnfpfq"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Wakewell Abbey",
+  "what": "The spawn. Keepers, a dormitory where Wakers come to, a small chapel, a herb garden, a hen yard and two rowboats on the lake.",
+  "where": "On a bench above the lake's north-east shore, under the plateau cliff, looking across the water to the falls.",
+  "mood": "Gentle, odd and a little sad. Short of hands: the Council's levy took the lay brothers for the gap, so the Wakers do the chores.",
+  "people": ["Abbess Corra Lind, the abbess", "Keeper Brannick, the warden", "Keeper Nell Sallow, the herbalist", "Keeper Aubin, the dream-keeper", "Assessor Pell Duvane, the Council's assessor counting the stores"],
+  "lines": ["The new-woken (1-4): fight, gather and talk; ends with the first dream and a send-off to Hallam's cross", "The glowdiggers (4-8) starts here: kobold sneaks steal candles and drop glowing glass"],
+  "nearby": ["The falls pool: dream-wisps and dreamroot (the Dream's locus)", "The lakeshore: lamp rushes, foxes at the hen yard", "Kobold sneaks' burrows in the cliff's north end"],
+  "quests": "About 13.",
+  "site": "Dry ground on a bench some 45 ft over the lake, sloping gently to the shore, with the lake for water.",
+  "situation": "The falls: where the cascade comes off the plateau into the lake, the Dream's touch on the world.",
+  "scene": "The Abbey stands on a bench about 60 ft over the lake, its front door facing south down the road from Hallam's cross. The forecourt has the well house, and Brannick waits on the road. The herb garden lies south-west of the door, with its cabbage and pumpkin rows, drying herbs and a bench, where Nell works. The hen yard is west of the wing, fenced, with the hen house and two coops, facing the fox country on the west shore. The woodshed stands north-west of the wing. The graveyard lies behind the nave, with its crypt and lychgate. Its spirit healer stands between the two. A trail runs down from the forecourt to the dock, which has two rowboats, where Aubin sets Wakers to sleep by the water. Inside, the Abbess greets the new-woken at the nave door. Hilde Ashby keeps the refectory, and the cells above are the rest area. Pell counts stores in the refectory."
+}

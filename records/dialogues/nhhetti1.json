@@ -1,0 +1,49 @@
+{
+  "id": "nhhetti1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "\"Raised by the people of Tennelford, to the Tennelys, who kept this ford.\" Do you know, nobody in this square can say it but me? Good day.",
+      "choices": [
+        {
+          "text": "Why does it matter to you?",
+          "next": "why"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "why": {
+      "text": "Because a town that forgets what it was called will forget anything. I never cared for the Tennelys. I care for the ford, and the names, and the whitewash. Somebody must.",
+      "choices": [
+        {
+          "text": "Somebody must.",
+          "next": "hello"
+        }
+      ]
+    },
+    "hung": {
+      "text": "It's up in the reeve's hall, by the door. Straight. I made them hang it straight. \"Who kept this ford.\" Go and read it. Go on.",
+      "choices": [
+        {
+          "text": "Why does it matter to you?",
+          "next": "why"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "hung",
+      "when": {
+        "finished": ["bfplaque"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobmyzgx",
+  "creature": "stock/snake",
+  "at": [9383.5, null, 22460.5],
+  "yaw": 323,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnpaq6"
+}

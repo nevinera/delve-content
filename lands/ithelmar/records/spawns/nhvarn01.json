@@ -1,0 +1,11 @@
+{
+  "id": "nhvarn01",
+  "npc": "cnclerk1",
+  "name": "Varn Ostrey",
+  "title": "Tithe Collector",
+  "at": [8289, 9, 23849],
+  "yaw": 180,
+  "levels": [9, 9],
+  "respawn": 300,
+  "dialogue": "nhvarn01"
+}

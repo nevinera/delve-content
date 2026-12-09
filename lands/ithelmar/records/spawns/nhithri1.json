@@ -1,0 +1,11 @@
+{
+  "id": "nhithri1",
+  "npc": "clwarden",
+  "name": "Ithriel",
+  "title": "Warden of the High Forest",
+  "at": [14110, null, 18575],
+  "yaw": 0,
+  "levels": [12, 12],
+  "respawn": 300,
+  "dialogue": "nhithri1"
+}

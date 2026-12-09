@@ -1,0 +1,6 @@
+{
+  "name": "The north road (8-10)",
+  "zone": "3e5710y9",
+  "summary": "At Northgate the Nordish herds push south into Angean pasture and the hill wolves and the bear take calves from both, until the pasture's shared and the grain in Ottar's wagon turns out to be the tithe's skim, sold north; against the Council's tithe, the skim's cause found.",
+  "quests": ["ngstone1", "ngcalf01", "ngbear01", "ngsaga01", "ngwagon1", "ngottar1", "ngbill01"]
+}

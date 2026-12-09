@@ -1,0 +1,16 @@
+{
+  "id": "clnan001",
+  "npc": "nhlogger",
+  "name": "Nan Brewis",
+  "title": "Camp Cook",
+  "dialogue": "clnan001",
+  "innkeeper": true,
+  "restArea": "clrest01",
+  "vendor": {
+    "sells": ["stock/oat-cake", "stock/smoked-sausage", "stock/roast-fowl", "stock/spiced-venison", "stock/cured-ham", "stock/pepper-steak", "stock/hearty-meat-pie", "stock/well-water", "stock/mint-tea", "stock/honeyed-milk", "stock/mountain-cider", "stock/berry-cordial", "stock/pear-nectar", "stock/glacier-water"]
+  },
+  "at": [14058, null, 19016],
+  "yaw": 210,
+  "levels": [9, 9],
+  "respawn": 300
+}

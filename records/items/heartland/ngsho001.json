@@ -1,0 +1,14 @@
+{
+  "id": "ngsho001",
+  "name": "Drover's Mantle",
+  "icon": "shoulder-armor",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "shoulders",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

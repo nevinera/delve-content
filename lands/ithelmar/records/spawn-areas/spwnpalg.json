@@ -1,0 +1,13 @@
+{
+  "id": "spwnpalg",
+  "area": "nhca0019",
+  "notes": "Foxes, lake's north shore southwest (camp posv0ngi)",
+  "spawns": [
+    {
+      "density": 29.4,
+      "respawn": 300,
+      "creature": "nhfox001",
+      "levels": [1, 3]
+    }
+  ]
+}

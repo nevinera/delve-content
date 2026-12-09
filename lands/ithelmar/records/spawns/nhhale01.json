@@ -1,0 +1,11 @@
+{
+  "id": "nhhale01",
+  "npc": "nhgarisn",
+  "name": "Captain Wystan Hale",
+  "title": "Captain of the Granary",
+  "at": [10222, null, 18300],
+  "yaw": 0,
+  "levels": [14, 14],
+  "respawn": 300,
+  "dialogue": "nhhale01"
+}

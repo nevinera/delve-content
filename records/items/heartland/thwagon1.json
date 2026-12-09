@@ -1,0 +1,9 @@
+{
+  "id": "thwagon1",
+  "name": "Hale's Wagon Book",
+  "icon": "open-book",
+  "quality": "common",
+  "itemLevel": 45,
+  "kind": "quest",
+  "description": "The granary's wagon book: every wagon in from Brightford, its sacks, and the carter's mark, in Captain Hale's square hand."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "spwnnz43",
+  "area": "areaf0u6",
+  "notes": "Wildlife over Tennely Valley",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 9]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [8, 9]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/stag",
+      "levels": [8, 9]
+    }
+  ]
+}

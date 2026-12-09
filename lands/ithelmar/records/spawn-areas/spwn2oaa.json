@@ -1,0 +1,25 @@
+{
+  "id": "spwn2oaa",
+  "area": "areahu9k",
+  "notes": "Wildlife over the Loggers' Valley",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [6, 8]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [6, 8]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/stag",
+      "levels": [6, 8]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobpvioa",
+  "creature": "stock/boar",
+  "at": [11972.9, null, 20272.1],
+  "yaw": 159,
+  "levels": [4, 6],
+  "respawn": 300,
+  "spawnArea": "spwnesyj"
+}

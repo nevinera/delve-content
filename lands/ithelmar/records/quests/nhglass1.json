@@ -1,0 +1,28 @@
+{
+  "id": "nhglass1",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Not Kobold Glass",
+  "level": 4,
+  "giver": "nhbranni",
+  "turnIn": "nhaubin1",
+  "after": ["nhcandle"],
+  "given": [
+    {
+      "item": "heartland/nhshrd01"
+    }
+  ],
+  "text": {
+    "offer": "This was in with the candles you brought back. Glows on its own. Kobolds don't make glass like that. Kobolds don't make glass. Take it to Aubin. He knows old things.",
+    "summary": "Take the glowing shard to Keeper Aubin.",
+    "waiting": "Aubin's down by the dock. Usually.",
+    "done": "Oh. Oh, this is old. Elves' glass, from the Age of Light... Kobolds didn't make it. They found it. Somewhere deep in the cliff, carried out... Where are they digging?"
+  },
+  "objectives": [
+    {
+      "id": "shard",
+      "bring": "heartland/nhshrd01",
+      "count": 1
+    }
+  ]
+}

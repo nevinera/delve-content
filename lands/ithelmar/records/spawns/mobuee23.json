@@ -1,0 +1,9 @@
+{
+  "id": "mobuee23",
+  "creature": "stock/stag",
+  "at": [9827.6, null, 21252],
+  "yaw": 69,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnwdm6"
+}

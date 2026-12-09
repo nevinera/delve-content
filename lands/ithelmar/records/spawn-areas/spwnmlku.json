@@ -1,0 +1,13 @@
+{
+  "id": "spwnmlku",
+  "area": "nhca000r",
+  "notes": "Hill wolves, knoll northwest (camp qnwp62vw)",
+  "spawns": [
+    {
+      "density": 28.1,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [7, 8]
+    }
+  ]
+}

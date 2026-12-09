@@ -1,0 +1,9 @@
+{
+  "id": "thboard1",
+  "name": "Slade's Tally Board",
+  "icon": "wood-pile",
+  "quality": "common",
+  "itemLevel": 45,
+  "kind": "quest",
+  "description": "A board scored with notches, a row for each wagon taken, and a rough map burned into the back: a shelf in the hills east, marked with a tent."
+}

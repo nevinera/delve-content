@@ -1,0 +1,13 @@
+{
+  "name": "Mother Grisel",
+  "summary": "The hedge-mage, half-drained by her own straw men.",
+  "objectives": "Find Mother Grisel in her cottage.",
+  "why": "The charms are hers, and Bede admits he paid her.",
+  "level": "12",
+  "areas": ["Grisel's cottage"],
+  "giver": "Steward Harl Bede",
+  "handIn": "Mother Grisel",
+  "after": ["hoheart1"],
+  "zone": "s6b02igy",
+  "chain": "hostraw"
+}

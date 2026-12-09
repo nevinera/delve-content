@@ -1,0 +1,63 @@
+{
+  "id": "ngcalf01",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhsigru1",
+  "name": "Taken Calves",
+  "level": 8,
+  "after": ["ngstone1"],
+  "text": {
+    "offer": "The hill wolves take calves. Ours and the farmers'. They don't care whose. They drag them up into the hills and leave the bells behind. Kill the wolves along the north road and the meadow, and bring me five bells. The Angean ones I'll take back to their farms myself.",
+    "summary": "Kill wolves along the north road, in the north meadow and the western hills, and bring Sigrun 5 calf bells.",
+    "waiting": "Wolves on the road east, and in the meadow. Bells on the wolves, mostly. Don't ask how.",
+    "done": "Five. Two of ours, three of theirs. I'll walk the three down to the farms tomorrow. Let them say the wolves only take Nordish calves now."
+  },
+  "objectives": [
+    {
+      "id": "bells",
+      "bring": "heartland/ngbell01",
+      "count": 5,
+      "drops": [
+        {
+          "creature": "stock/wolf",
+          "area": "nhca000h",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock/wolf",
+          "area": "nhca001z",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock/wolf",
+          "area": "nhca002d",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock/wolf",
+          "area": "nhca001o",
+          "chance": 0.5
+        },
+        {
+          "creature": "stock/wolf",
+          "area": "nhca000o",
+          "chance": 0.5
+        }
+      ],
+      "mapAreas": ["nhca000h", "nhca001z", "nhca002d", "nhca001o", "nhca000o"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngsho001"
+      },
+      {
+        "item": "heartland/ngsho002"
+      },
+      {
+        "item": "heartland/ngsho003"
+      }
+    ]
+  }
+}

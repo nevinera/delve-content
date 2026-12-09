@@ -1,0 +1,9 @@
+{
+  "id": "mobo9h41",
+  "creature": "stock/wolf",
+  "at": [10989.9, null, 18216.4],
+  "yaw": 29,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnhc8t"
+}

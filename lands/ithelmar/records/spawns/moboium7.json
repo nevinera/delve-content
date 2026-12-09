@@ -1,0 +1,9 @@
+{
+  "id": "moboium7",
+  "creature": "stock/wolf",
+  "at": [6432.4, null, 24417.9],
+  "yaw": 115,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnplc7"
+}

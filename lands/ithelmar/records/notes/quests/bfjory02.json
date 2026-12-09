@@ -1,0 +1,13 @@
+{
+  "name": "Jory's message",
+  "summary": "Jory has a message for the granary's captain, who wore the grey once.",
+  "objectives": "Take Jory's message to Captain Wystan Hale at Tennely Hall.",
+  "why": "Jory says somebody wants the Greycoats blamed, and the grain wagons to Tennely Hall are what the robbers are after. Hale served the Tennelys, and Jory thinks he'll listen.",
+  "level": "8",
+  "areas": ["Brightford", "Tennely Hall"],
+  "giver": "Jory Venn",
+  "handIn": "Captain Wystan Hale",
+  "chain": "greycoats",
+  "after": ["bfjory01"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwnea90",
+  "area": "nhca0035",
+  "notes": "Bears, western hills west (camp qgdr9q7j)",
+  "spawns": [
+    {
+      "density": 36.9,
+      "respawn": 300,
+      "creature": "stock/black-bear",
+      "levels": [9, 10]
+    }
+  ]
+}

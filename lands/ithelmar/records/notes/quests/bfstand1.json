@@ -1,0 +1,13 @@
+{
+  "name": "The true measure",
+  "summary": "Farmers up the road say Varn's scales weigh their sacks light, and the reeve means to test it.",
+  "objectives": "Weigh the reeve's standard weight on Varn's scales in the tithe barn.",
+  "why": "Odile holds the Council's true weight and won't accuse anyone on a farmer's word. The scales read a tenth light.",
+  "level": "5",
+  "areas": ["the tithe barn"],
+  "giver": "Reeve Odile Marchbank",
+  "handIn": "Reeve Odile Marchbank",
+  "chain": "tithe",
+  "after": [],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "wrgwa003",
+  "name": "Anchor-chain Girdle",
+  "icon": "belt-buckles",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "waist",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "chain"
+}

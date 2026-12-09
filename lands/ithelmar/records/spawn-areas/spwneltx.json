@@ -1,0 +1,13 @@
+{
+  "id": "spwneltx",
+  "area": "nhca000o",
+  "notes": "Wolves, north meadow northeast (camp 15785duh)",
+  "spawns": [
+    {
+      "density": 38,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 8]
+    }
+  ]
+}

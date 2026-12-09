@@ -1,0 +1,18 @@
+{
+  "id": "wrpetra1",
+  "npc": "nhfisher",
+  "name": "Petra Skerry",
+  "title": "Tanner",
+  "dialogue": "wrpetra1",
+  "vendor": {
+    "sells": ["stock/skinning-knife", "stock/salt", "stock/coarse-thread", "stock/fine-thread", "stock/silken-thread", "stock/heavy-silken-thread", "stock/golden-thread"]
+  },
+  "trains": {
+    "profession": "leatherworking",
+    "upTo": "Journeyman"
+  },
+  "at": [6786, null, 21566.9],
+  "yaw": 30,
+  "levels": [8, 8],
+  "respawn": 300
+}

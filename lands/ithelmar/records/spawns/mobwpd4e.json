@@ -1,0 +1,9 @@
+{
+  "id": "mobwpd4e",
+  "creature": "stock/bandit-raider",
+  "at": [13365.9, null, 18682.3],
+  "yaw": 199,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnj5p0"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Stray stock",
+  "summary": "The estate's scattered sheep.",
+  "objectives": "Bring back 5 sheep the straw men scattered along the river.",
+  "why": "The flock bolted the night the scarecrows walked.",
+  "level": "13",
+  "areas": ["The river meadows"],
+  "giver": "Steward Harl Bede",
+  "handIn": "Steward Harl Bede",
+  "after": [],
+  "zone": "s6b02igy"
+}

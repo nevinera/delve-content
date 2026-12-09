@@ -1,0 +1,13 @@
+{
+  "id": "spwnb8v0",
+  "area": "nhca002p",
+  "notes": "Wolves, south bank woods southeast (camp 6wt1qzwa)",
+  "spawns": [
+    {
+      "density": 32.4,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [6, 7]
+    }
+  ]
+}

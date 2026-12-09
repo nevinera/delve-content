@@ -1,0 +1,12 @@
+{
+  "name": "Shells for the kiln",
+  "summary": "Hettie burns shells for lime to whitewash the plaques.",
+  "objectives": "Bring 8 crab shells from the crabs on the coast meadows.",
+  "why": "The levy took the lad who gathered them. Crabs have come up the meadows since.",
+  "level": "6",
+  "areas": ["the coast meadows"],
+  "giver": "Hettie Croft",
+  "handIn": "Hettie Croft",
+  "after": [],
+  "zone": "3e5710y9"
+}

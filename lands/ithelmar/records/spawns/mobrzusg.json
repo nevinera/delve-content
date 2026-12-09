@@ -1,0 +1,9 @@
+{
+  "id": "mobrzusg",
+  "creature": "stock/stag",
+  "at": [9457.3, null, 20943.3],
+  "yaw": 139,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnwdm6"
+}

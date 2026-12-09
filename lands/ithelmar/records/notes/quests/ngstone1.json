@@ -1,0 +1,13 @@
+{
+  "name": "The boundary stones",
+  "summary": "The Angean farmers say the meadow south of the gap is theirs, and Sigrun's herd has no right to it.",
+  "objectives": "Read the 3 old boundary stones in the north meadow.",
+  "why": "The stones are older than the farms. Their marks name the meadow common grazing, for any herd that keeps the road open.",
+  "level": "8",
+  "areas": ["the north meadow"],
+  "giver": "Sigrun Asa's-daughter",
+  "handIn": "Sigrun Asa's-daughter",
+  "chain": "northroad",
+  "after": [],
+  "zone": "3e5710y9"
+}

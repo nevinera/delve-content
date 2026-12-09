@@ -1,0 +1,19 @@
+{
+  "id": "spwnrol8",
+  "area": "nhca000f",
+  "notes": "Slade's tent (camp 1znsr3iz)",
+  "spawns": [
+    {
+      "density": 19,
+      "respawn": 300,
+      "creature": "stock/bandit-raider",
+      "levels": [10, 10]
+    },
+    {
+      "density": 12.7,
+      "respawn": 300,
+      "creature": "stock/bandit-archer",
+      "levels": [10, 10]
+    }
+  ]
+}

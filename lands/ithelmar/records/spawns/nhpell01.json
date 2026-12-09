@@ -1,0 +1,11 @@
+{
+  "id": "nhpell01",
+  "npc": "cnclerk1",
+  "name": "Assessor Pell Duvane",
+  "title": "Assessor",
+  "at": [14722, 64.8, 21962],
+  "yaw": 270,
+  "levels": [10, 10],
+  "respawn": 300,
+  "dialogue": "nhpell01"
+}

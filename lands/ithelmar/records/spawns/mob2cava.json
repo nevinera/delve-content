@@ -1,0 +1,9 @@
+{
+  "id": "mob2cava",
+  "creature": "stock/boar",
+  "at": [7840.8, null, 19254.1],
+  "yaw": 295,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwnuvoe"
+}

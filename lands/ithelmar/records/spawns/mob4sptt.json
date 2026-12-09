@@ -1,0 +1,9 @@
+{
+  "id": "mob4sptt",
+  "creature": "stock/crow",
+  "at": [7926.1, null, 22455.6],
+  "yaw": 58,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwnt8eh"
+}

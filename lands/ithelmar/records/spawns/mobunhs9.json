@@ -1,0 +1,9 @@
+{
+  "id": "mobunhs9",
+  "creature": "stock/wolf",
+  "at": [10574.8, null, 18560.6],
+  "yaw": 19,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwndvfs"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "slabief4",
+  "kind": "stairs",
+  "at": [7229, 4.52, 18611],
+  "turn": [0, -42.51, 0],
+  "outline": [
+    [0, 0],
+    [4, 0],
+    [4, 16.28],
+    [0, 16.28]
+  ],
+  "thickness": 1,
+  "surface": "woodgrain",
+  "steps": 18,
+  "template": "bstru080"
+}

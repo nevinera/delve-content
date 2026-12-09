@@ -1,0 +1,13 @@
+{
+  "id": "spwnrd0q",
+  "area": "nhca002a",
+  "notes": "Toads, river meadows north (camp 69urz3t7)",
+  "spawns": [
+    {
+      "density": 45.2,
+      "respawn": 300,
+      "creature": "stock/giant-toad",
+      "levels": [5, 6]
+    }
+  ]
+}

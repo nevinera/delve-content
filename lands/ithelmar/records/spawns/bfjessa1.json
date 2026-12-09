@@ -1,0 +1,14 @@
+{
+  "id": "bfjessa1",
+  "npc": "nhtownfk",
+  "name": "Jessa Thorne",
+  "title": "Leather and Bows",
+  "vendor": {
+    "sells": ["stock/hide-cap", "stock/hide-shoulderpads", "stock/wool-cloak", "stock/patched-cloak", "stock/hide-jerkin", "stock/hide-bracers", "stock/hide-gloves", "stock/hide-belt", "stock/hide-leggings", "stock/hide-boots", "stock/tanned-cap", "stock/tanned-shoulderpads", "stock/travelers-cloak", "stock/tanned-jerkin", "stock/tanned-bracers", "stock/tanned-gloves", "stock/tanned-belt", "stock/tanned-leggings", "stock/tanned-boots", "stock/short-bow", "stock/hunting-bow", "stock/small-crossbow", "stock/light-crossbow", "stock/pitted-musket", "stock/old-blunderbuss", "stock/longbow", "stock/heavy-crossbow", "stock/fowling-piece"]
+  },
+  "at": [8238, null, 23694],
+  "yaw": 60,
+  "levels": [9, 9],
+  "respawn": 300,
+  "dialogue": "bfjessa1"
+}

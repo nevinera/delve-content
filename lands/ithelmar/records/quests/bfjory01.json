@@ -1,0 +1,54 @@
+{
+  "id": "bfjory01",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "The Man in the Lock-up",
+  "level": 7,
+  "giver": "nhberti1",
+  "turnIn": "nhjory01",
+  "after": ["bfrobber"],
+  "text": {
+    "offer": "You fought the robbers on the north road. Then you have seen their coats. I wore the grey for thirty years, for the old lord. Those are not Greycoats. And there is a man in the lock-up, Jory Venn, taken for a robbery he did not do, who can prove it. Bring him one of their coats. He will show you.",
+    "summary": "Take a robber's grey coat from the camp on the north road to Jory Venn in the lock-up, by the militia post.",
+    "waiting": "A coat from one of them. Jory is in the lock-up, by the militia post, west of the road.",
+    "done": "Give it here. Ha. Feel that? Thin. And the grey's wrong, see, too blue. Tennely grey is dyed with alder, it goes brown in the rain. And the cut: ours button left over right. Somebody made this to look like us, from a description. Someone wants the Greycoats blamed."
+  },
+  "objectives": [
+    {
+      "id": "coat",
+      "bring": "heartland/bfcoat01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "stock/bandit-raider",
+          "area": "nhca000a",
+          "chance": 0.35
+        },
+        {
+          "creature": "stock/bandit-archer",
+          "area": "nhca000a",
+          "chance": 0.35
+        },
+        {
+          "creature": "stock/bandit-thief",
+          "area": "nhca000a",
+          "chance": 0.35
+        }
+      ],
+      "mapAreas": ["nhca000a"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/bfgch001"
+      },
+      {
+        "item": "heartland/bfgch002"
+      },
+      {
+        "item": "heartland/bfgch003"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobapbni",
+  "creature": "stock/stag",
+  "at": [7941.9, null, 22800.3],
+  "yaw": 282,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwng149"
+}

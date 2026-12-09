@@ -1,0 +1,13 @@
+{
+  "id": "spwnfvgs",
+  "area": "area629r",
+  "notes": "Wildlife over Tallyman's Lookout",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 9]
+    }
+  ]
+}

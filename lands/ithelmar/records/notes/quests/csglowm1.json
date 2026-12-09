@@ -1,0 +1,13 @@
+{
+  "name": "The Glowmother",
+  "summary": "The kobolds' Glowmother hoards the glass in a chamber they broke into at the back of the diggings, cut and lined by someone long before them.",
+  "objectives": "Kill the Glowmother in the glass chamber and bring back her glass crown.",
+  "why": "With the shrines down, she's what keeps them digging. Her kobolds speak of \"the Wickfather below\", and Tarrant doesn't like the sound of it.",
+  "level": "8",
+  "areas": ["the kobold diggings", "the glass chamber"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "glowdiggers",
+  "after": ["csshrin1"],
+  "zone": "3e5710y9"
+}

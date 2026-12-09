@@ -1,0 +1,13 @@
+{
+  "name": "The granary's count",
+  "summary": "Varn's ledger says a tenth extra went to Tennely Hall. Hale says it never came.",
+  "objectives": "Count the sacks in the granary's 3 bays against the wagon book.",
+  "why": "Hale keeps his count to the sack, and won't be called a thief. The granary holds what the Council asked, and not a sack more: the extra left Brightford and never got here.",
+  "level": "8",
+  "areas": ["Tennely Hall's granary"],
+  "giver": "Captain Wystan Hale",
+  "handIn": "Captain Wystan Hale",
+  "chain": "tithe",
+  "after": ["bfvarn01"],
+  "zone": "3e5710y9"
+}

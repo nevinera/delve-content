@@ -1,0 +1,13 @@
+{
+  "name": "Read out",
+  "summary": "The hamlet names a new keeper, and Pratt leaves.",
+  "objectives": "Read the two ledgers aloud on the bridge to the barge-folk.",
+  "why": "The Council never answered the hamlet's letters. Edda says Tollbridge can settle it itself.",
+  "level": "15",
+  "areas": ["Tollbridge"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": ["tbledgr1"],
+  "zone": "s6b02igy",
+  "chain": "tbtoll"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Hallam's cross",
+  "what": "Three farm families round a shrine at a crossroads, behind on their tithe. The militia took the shrine's bell as scrap for the gap.",
+  "where": "Crossroads farms between the middle valley's streams, in the middle of the zone, where the ways from the Abbey, Brightford, the cliff foot and the hills meet.",
+  "mood": "Proud and worn. They're right that the Council's measure is false.",
+  "people": ["Wenna Hallam, head of the Hallams", "Grandsire Tobin Hallam, the old man who remembers the old lord's day"],
+  "lines": ["The tithe (4-9) starts here: short sacks against a false measure", "The Greycoats (6-10) is seeded here: grain left on the step by someone in a grey coat"],
+  "nearby": ["Barns with rats, barley with boars", "Hedge apples for cider, the one thing the Council doesn't count"],
+  "quests": "About 7.",
+  "site": "Low farmland between the streams that come down from the north valley and the Prow's ponds, with a brook at the door.",
+  "situation": "A crossroads: the zone's ways all meet here, above where the streams gather and run down to the river.",
+  "scene": "Five ways meet at the shrine, a wayside shrine with a bench and bluebells, its bell gone to the militia. The Hallams farm the north-east wedge: their farmhouse faces the cross, with the hen house, a big barn, a haystack and the hedge-apple trees where Tobin keeps his cider barrels. The windmill stands in the north wedge. The Cobbs hold the north-west, toward the stream: a farmhouse, Dunstan's smithy, where he mends carts and gear, and a woodshed where Orla hangs her game. The Rusks hold the south-west: the farmhouse they let to travellers, the inn, with a pig shed, a granary and barley rows with a scarecrow. The crossroads graveyard lies in the south-east wedge, off the road."
+}

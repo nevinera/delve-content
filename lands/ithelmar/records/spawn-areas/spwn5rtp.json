@@ -1,0 +1,13 @@
+{
+  "id": "spwn5rtp",
+  "area": "nhca003m",
+  "notes": "Boars, barley northwest (camp b3klhqty)",
+  "spawns": [
+    {
+      "density": 36.1,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [4, 5]
+    }
+  ]
+}

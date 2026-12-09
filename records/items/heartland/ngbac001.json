@@ -1,0 +1,13 @@
+{
+  "id": "ngbac001",
+  "name": "Meadow-wool Cloak",
+  "icon": "cape",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "back",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "The toll",
+  "summary": "The toll is double what the board says, for some.",
+  "objectives": "Hear what travellers pay at the bridge, and read what the board says they should.",
+  "why": "Everybody grumbles about the toll. Edda Rook wants someone to check the sums.",
+  "level": "13",
+  "areas": ["Tollbridge"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": [],
+  "zone": "s6b02igy",
+  "chain": "tbtoll"
+}

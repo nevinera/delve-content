@@ -1,0 +1,25 @@
+{
+  "id": "bfcamp01",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "Hands for the Camp",
+  "level": 6,
+  "giver": "nhmoll01",
+  "turnIn": "nhtarra1",
+  "text": {
+    "offer": "Petal, the loggers drinking in my corner say Cliffside camp needs hands. The Council's timber quota's due, and somebody's shooting arrows at them off the cliff top. They're a good lot, loggers. Drink like fish. Go east past Hallam's cross to the camp under the cliffs, and ask for Gus Tarrant, the foreman.",
+    "summary": "Go east past Hallam's cross to Cliffside camp, under the cliffs, and talk to Foreman Gus Tarrant.",
+    "waiting": "East past the cross, under the cliffs. Gus Tarrant, big fellow, shouts a lot.",
+    "done": "Moll sent you? Bless her. Yes, we need hands. Badly."
+  },
+  "objectives": [
+    {
+      "id": "gus",
+      "talk": "nhtarra1",
+      "text": "Talk to Foreman Gus Tarrant"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

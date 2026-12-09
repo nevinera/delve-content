@@ -1,0 +1,9 @@
+{
+  "id": "bfmili01",
+  "npc": "nhmilita",
+  "name": "Brightford Militia",
+  "at": [8160, null, 23728],
+  "yaw": 30,
+  "levels": [12, 12],
+  "respawn": 300
+}

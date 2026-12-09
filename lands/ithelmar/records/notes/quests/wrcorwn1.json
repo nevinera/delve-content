@@ -1,0 +1,13 @@
+{
+  "name": "Marra's grandson",
+  "summary": "Marra knew it was Corwin.",
+  "objectives": "Defeat Corwin Tidwell in the sea-cave and bring Marra his book.",
+  "why": "Marra wants it stopped, and the book burned.",
+  "level": "8",
+  "areas": ["Gull Head"],
+  "giver": "Marra Tidwell",
+  "handIn": "Marra Tidwell",
+  "chain": "drowned",
+  "after": ["wrcave01"],
+  "zone": "3e5710y9"
+}

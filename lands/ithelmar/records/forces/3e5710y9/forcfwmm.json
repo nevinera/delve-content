@@ -1,0 +1,22 @@
+{
+  "id": "forcfwmm",
+  "name": "The kobolds",
+  "color": "#8c6a3f",
+  "notes": "Kobolds dug into an Age of Light chamber in the cliff foot above Cliffside camp and worship its glowing glass, under the Glowmother, who hoards it. Their sneaks have burrows in the cliff under the Prow by the Abbey and steal its candles. The honest monsters, with the wildlife.",
+  "loci": [
+    [14800, 19100],
+    [14700, 21600]
+  ],
+  "strokes": [
+    [
+      [14750, 19100],
+      [14400, 19050],
+      [14100, 19050]
+    ],
+    [
+      [14650, 21650],
+      [14660, 21900],
+      [14680, 22100]
+    ]
+  ]
+}

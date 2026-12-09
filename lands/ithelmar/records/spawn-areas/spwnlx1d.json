@@ -1,0 +1,13 @@
+{
+  "id": "spwnlx1d",
+  "area": "nhca001w",
+  "notes": "Crows, farms east southeast (camp 2txa7j0x)",
+  "spawns": [
+    {
+      "density": 37.6,
+      "respawn": 300,
+      "creature": "stock/crow",
+      "levels": [4, 5]
+    }
+  ]
+}

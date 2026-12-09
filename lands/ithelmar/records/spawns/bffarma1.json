@@ -1,0 +1,10 @@
+{
+  "id": "bffarma1",
+  "npc": "nhfarmer",
+  "name": "Agnes Pellow",
+  "title": "Farmer",
+  "at": [8785, null, 23382],
+  "yaw": 180,
+  "levels": [5, 5],
+  "respawn": 300
+}

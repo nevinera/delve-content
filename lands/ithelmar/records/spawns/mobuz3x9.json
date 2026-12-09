@@ -1,0 +1,9 @@
+{
+  "id": "mobuz3x9",
+  "creature": "stock/boar",
+  "at": [9871.2, null, 17521.9],
+  "yaw": 17,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnnz43"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "hcgrain1",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "Grain on the Step",
+  "level": 6,
+  "giver": "nhtobin1",
+  "after": ["hcapples"],
+  "text": {
+    "offer": "Now, here's a thing. Some mornings there's a sack of grain on our step. Good grain. Nobody sees who leaves it, and Wenna won't hear of asking. But the Council will ask, sooner or later, where a farm that's short finds spare grain. Whoever it is comes and goes by the hedge gap behind the shrine. Have a look there, would you? Bring me whatever you find.",
+    "summary": "Search the hedge gap behind the wayside shrine at the crossroads, and bring Tobin what you find.",
+    "waiting": "Behind the shrine. Where the bluebells are trodden down.",
+    "done": "Grey wool. Close-woven... That's Tennely grey, or I'm a turnip. A kindness from the old days, that's all it is. No, I'll not say more. And neither will you, if you're wise."
+  },
+  "objectives": [
+    {
+      "id": "wool",
+      "bring": "heartland/hcwool01",
+      "count": 1,
+      "drops": [
+        {
+          "pool": "gap",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:gap"]
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "gap",
+      "type": "built:b1f0d7lo",
+      "spots": [
+        {
+          "at": [10633, 21340],
+          "yaw": 0,
+          "scale": 1.4
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/hcgbk001"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "slabs3xv",
+  "at": [7393.5, 25.16, 18483.5],
+  "turn": [0, -30, 0],
+  "outline": [
+    [0, 0],
+    [15, 0],
+    [7.5, 8.66]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru080"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "thghe001",
+  "name": "Carter's Hood",
+  "icon": "hood",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "head",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "slaburni",
+  "at": [7408.5, 25.16, 18483.5],
+  "turn": [-90, -30, 0],
+  "outline": [
+    [7.5, 8.66],
+    [0, 0],
+    [15, 0]
+  ],
+  "thickness": 0.5,
+  "surface": "shingles",
+  "template": "bstru080"
+}

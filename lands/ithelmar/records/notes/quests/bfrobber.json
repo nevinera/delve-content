@@ -1,0 +1,13 @@
+{
+  "name": "Grey coats on the north road",
+  "summary": "Robbers in grey coats are stopping carts on the north road.",
+  "objectives": "Kill the grey-coated robbers on the north road and bring back 5 of the notched sticks they carry.",
+  "why": "Pike calls them Greycoats and wants them gone before the grain wagons stop. Every robber carries a stick notched with a tally, and she can't read them.",
+  "level": "6",
+  "areas": ["the north road"],
+  "giver": "Sergeant Ada Pike",
+  "handIn": "Sergeant Ada Pike",
+  "chain": "greycoats",
+  "after": ["hcgrain1"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Kobolds, loggers' valley north",
+  "zone": "3e5710y9",
+  "levels": "6-7",
+  "why": "Filler in the loggers' valley, so the land between quest places isn't empty. Its kills can feed a side quest at the nearest hub.",
+  "quests": ["cschalk1"]
+}

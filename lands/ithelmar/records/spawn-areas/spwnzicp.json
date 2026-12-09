@@ -1,0 +1,13 @@
+{
+  "id": "spwnzicp",
+  "area": "nhca002l",
+  "notes": "Foxes, lake's north shore north (camp pd91m1ph)",
+  "spawns": [
+    {
+      "density": 29.3,
+      "respawn": 300,
+      "creature": "nhfox001",
+      "levels": [1, 3]
+    }
+  ]
+}

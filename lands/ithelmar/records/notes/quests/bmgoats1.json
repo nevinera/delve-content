@@ -1,0 +1,12 @@
+{
+  "name": "Goats and wolves",
+  "summary": "Wolves on the heath.",
+  "objectives": "Kill 8 wolves on the south rise.",
+  "why": "They're hunting the Burrages' last goats.",
+  "level": "17",
+  "areas": ["The south rise"],
+  "giver": "Hob Burrage",
+  "handIn": "Hob Burrage",
+  "after": ["bmpres01"],
+  "zone": "s6b02igy"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwnjz9j",
+  "area": "nhca000h",
+  "notes": "North road wolves (camp 71rdpz7g)",
+  "spawns": [
+    {
+      "density": 27.7,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 8]
+    }
+  ]
+}

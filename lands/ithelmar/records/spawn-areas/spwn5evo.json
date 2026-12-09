@@ -1,0 +1,13 @@
+{
+  "id": "spwn5evo",
+  "area": "nhca0017",
+  "notes": "Spiders, rise south (camp ydp915zg)",
+  "spawns": [
+    {
+      "density": 31.1,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [5, 6]
+    }
+  ]
+}

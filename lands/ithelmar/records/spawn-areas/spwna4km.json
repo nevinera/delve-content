@@ -1,0 +1,13 @@
+{
+  "id": "spwna4km",
+  "area": "nhca001u",
+  "notes": "Boars by coast pasture east 3 (camp jozj7967)",
+  "spawns": [
+    {
+      "density": 29.9,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [6, 8]
+    }
+  ]
+}

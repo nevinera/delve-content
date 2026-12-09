@@ -1,0 +1,15 @@
+{
+  "name": "Cliffside camp",
+  "what": "A logging camp with a log chute down from a ledge.",
+  "where": "On the north-east basin's floor by the cliff brook, under the plateau cliff, between the farmland and the forest above.",
+  "mood": "Loud and honest, sick of the Council's quotas and of arrows from above.",
+  "people": ["Foreman Gus Tarrant, the logging foreman", "Ithriel, the elven warden, who comes down to the ledge once"],
+  "lines": ["The glowdiggers (4-8): kobolds dug into an Age of Light chamber in the cliff and worship its glowing glass; the Glowmother hoards it", "The cliff wardens (7-10): arrows at the chute; the cutting undermines the trees that hold the cliff; ends with a no-cut line"],
+  "nearby": ["The kobold diggings, outside and in, with the elven chamber deepest", "Cliff-foot spiders", "The ledge"],
+  "forces": "Kobolds' locus in the cliff foot nearby; the elven wardens' on the cliff top above.",
+  "breadcrumbs": ["South round the lake to the Southern heartland, and the trail up the cliff face to the falls ledge"],
+  "quests": "About 9.",
+  "site": "Flat basin floor by the brook that runs west from the cliff foot, with the cliff for the log chute.",
+  "situation": "The edge between the farmland and the forest above: the only place the loggers can bring timber down.",
+  "scene": "The road from the farmland ends at a fire ring on the flat by the cliff brook, with benches round it, where Nan Brewis feeds the camp and Wakers sleep by the fire. Foreman Tarrant's cabin stands to the north-west and the cookhouse to the north-east, with the loggers' big tents between them and west of the fire. North of the camp the log chute runs down the slope from the ledge to the log piles at its foot. The lumber mill stands east by the brook, with Ossie Wrenfield's timber crane, plank stacks, a saw bench and sawdust, and the woodshed sits south-west by the road. Stumps dot the cleared ground all round. The camp's few dead lie in a small fenced plot to the north-west, off the road."
+}

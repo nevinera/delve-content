@@ -1,0 +1,12 @@
+{
+  "name": "Bread for the crowd",
+  "summary": "Flour for the green.",
+  "objectives": "Take 6 sacks of flour from the mill to the bakers' carts on the green.",
+  "why": "The crowd's got to eat, and hungry crowds are worse.",
+  "level": "16",
+  "areas": ["Brennock green"],
+  "giver": "Miller Tamsin Brennock",
+  "handIn": "Hollis Fenwright",
+  "after": [],
+  "zone": "s6b02igy"
+}

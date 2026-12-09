@@ -1,0 +1,42 @@
+{
+  "id": "ngbill01",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhottar1",
+  "name": "The Bill of Sale",
+  "level": 10,
+  "turnIn": "nhhale01",
+  "after": ["ngottar1"],
+  "given": [
+    {
+      "item": "heartland/ngbill01"
+    }
+  ],
+  "text": {
+    "offer": "Take it to whoever's missing the grain. That captain at Tennely Hall, I'd think, the one who counts sacks for fun. Tell him Ottar trades fair. Tell him twice.",
+    "summary": "Take Ottar's bill of sale to Captain Hale at Tennely Hall.",
+    "waiting": "Off you go, friend. And if anyone asks, you bought that bill off me for a song.",
+    "done": "A carter's mark. A Council stamp. A price. So the tenth that never reached me was sold on at Northgate by one of our own. Not Greycoats. Not robbers. A carter with a seal. I'll write to the Council tonight, with this and Varn's ledger side by side. Carefully."
+  },
+  "objectives": [
+    {
+      "id": "bill",
+      "bring": "heartland/ngbill01",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngwea001"
+      },
+      {
+        "item": "heartland/ngwea002"
+      },
+      {
+        "item": "heartland/ngwea003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "nharnbj1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Hail, wanderer, fresh from the road. Every road ends at Hild's, as the old verse goes. I made that one up. Sit.",
+      "choices": [
+        {
+          "text": "Sing me something.",
+          "next": "song"
+        },
+        {
+          "text": "What's to the north-west?",
+          "next": "coast"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "song": {
+      "text": "\"The sea came up the meadow once, and left the stones to say it...\" No, that's a sad one. Bring me a deed and I'll sing you a better one.",
+      "choices": [
+        {
+          "text": "I'll find one.",
+          "next": "hello"
+        }
+      ]
+    },
+    "coast": {
+      "text": "Where the songs came from. The sea stands up in cliffs there, and the old halls sit on them. Nobody I know has been. Everybody I know sings about it.",
+      "choices": [
+        {
+          "text": "One day.",
+          "next": "hello"
+        }
+      ]
+    },
+    "sung": {
+      "text": "Here's the bear-slayer! \"Three stones and three bells and a bear grey at the muzzle...\" They've asked for it twice tonight. Sit, sit.",
+      "choices": [
+        {
+          "text": "What's to the north-west?",
+          "next": "coast"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "sung",
+      "when": {
+        "finished": ["ngsaga01"]
+      }
+    }
+  ]
+}

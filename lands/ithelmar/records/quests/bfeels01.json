@@ -1,0 +1,29 @@
+{
+  "id": "bfeels01",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "Eels at the Ford",
+  "level": 5,
+  "giver": "nhmoll01",
+  "text": {
+    "offer": "Sweetheart, you look hungry, and I've nothing to feed you! My eel pie's the best this side of the gap, and my eel man went with the levy. The ford's full of eels, just east of town where the road crosses. Six, love, and you'll eat like a lord. Well. Like a reeve.",
+    "summary": "Bring Moll 6 eels from the ford, just east of town.",
+    "waiting": "Six eels, my duck. They bite, mind.",
+    "done": "Look at them! Pie tonight, and you'll have the first slice. Don't tell the sergeant, she thinks she gets the first slice."
+  },
+  "objectives": [
+    {
+      "id": "eels",
+      "bring": "heartland/bfeel001",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "stock/eel",
+          "area": "nhca0008",
+          "chance": 0.75
+        }
+      ],
+      "mapAreas": ["nhca0008"]
+    }
+  ]
+}

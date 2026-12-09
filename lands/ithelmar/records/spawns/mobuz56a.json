@@ -1,0 +1,9 @@
+{
+  "id": "mobuz56a",
+  "creature": "stock/stag",
+  "at": [5828.1, null, 24669.7],
+  "yaw": 124,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnplc7"
+}

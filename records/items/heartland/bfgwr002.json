@@ -1,0 +1,14 @@
+{
+  "id": "bfgwr002",
+  "name": "Plinth-stone Bracers",
+  "icon": "bracer",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "wrists",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

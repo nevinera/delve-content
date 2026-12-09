@@ -1,0 +1,9 @@
+{
+  "id": "mobasxoh",
+  "creature": "stock/eel",
+  "at": [8841.7, null, 23620.1],
+  "yaw": 176,
+  "levels": [5, 5],
+  "respawn": 300,
+  "spawnArea": "spwnnkdi"
+}

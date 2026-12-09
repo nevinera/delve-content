@@ -1,0 +1,13 @@
+{
+  "name": "A slippery trader",
+  "summary": "Ottar laughs off most questions, but tithe sacks are hard to laugh off.",
+  "objectives": "Ask Ottar Haldsson where the tithe sacks came from.",
+  "why": "He bought them honestly, he says, from a Council carter who comes over the saddle at night. He has the bill of sale, and he'd rather you had it than the Council found it on him.",
+  "level": "10",
+  "areas": ["Northgate"],
+  "giver": "Sigrun Asa's-daughter",
+  "handIn": "Ottar Haldsson",
+  "chain": "northroad",
+  "after": ["ngwagon1"],
+  "zone": "3e5710y9"
+}

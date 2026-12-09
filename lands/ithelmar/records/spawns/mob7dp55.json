@@ -1,0 +1,9 @@
+{
+  "id": "mob7dp55",
+  "creature": "stock/bandit-archer",
+  "at": [11456.1, null, 18520.7],
+  "yaw": 161,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwn4hac"
+}

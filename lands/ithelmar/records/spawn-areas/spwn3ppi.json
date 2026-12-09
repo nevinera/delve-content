@@ -1,0 +1,13 @@
+{
+  "id": "spwn3ppi",
+  "area": "nhca0003",
+  "notes": "Eyeless fry (camp 9ou1pjl3)",
+  "spawns": [
+    {
+      "density": 28.5,
+      "respawn": 300,
+      "creature": "nhfry001",
+      "levels": [3, 3]
+    }
+  ]
+}

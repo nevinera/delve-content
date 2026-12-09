@@ -1,0 +1,12 @@
+{
+  "name": "Gull eggs",
+  "summary": "Eggs for the baker from the coast bluff.",
+  "objectives": "Collect 6 gull eggs on the bluff south of the river mouth.",
+  "why": "The fair wants cakes, and the hens are off laying.",
+  "level": "10",
+  "areas": ["The coast bluff"],
+  "giver": "Wynn Fallow",
+  "handIn": "Wynn Fallow",
+  "after": [],
+  "zone": "s6b02igy"
+}

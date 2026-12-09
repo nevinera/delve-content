@@ -1,0 +1,43 @@
+{
+  "id": "csspide1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Rope for the Chute",
+  "level": 7,
+  "giver": "nhtarra1",
+  "text": {
+    "offer": "Damp up here rots hemp in a month, and a rope that goes on the chute drops a log on someone. Spider silk doesn't rot. The big spiders at the cliff foot, south of camp, spin it thick as your finger. Nobody here'll go near them. Would you?",
+    "summary": "Bring 6 coils of silk from the spiders at the cliff foot, south of Cliffside camp.",
+    "waiting": "South along the cliff foot. Mind the webs.",
+    "done": "Look at that. You could hang a bull from it. Nan'll braid it into a rope by tonight."
+  },
+  "objectives": [
+    {
+      "id": "silk",
+      "bring": "heartland/cssilk01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "stock/cave-spider",
+          "area": "nhca000c",
+          "chance": 0.7
+        }
+      ],
+      "mapAreas": ["nhca000c"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/csgwa001"
+      },
+      {
+        "item": "heartland/csgwa002"
+      },
+      {
+        "item": "heartland/csgwa003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

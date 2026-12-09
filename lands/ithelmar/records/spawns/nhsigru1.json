@@ -1,0 +1,14 @@
+{
+  "id": "nhsigru1",
+  "npc": "nhnordic",
+  "name": "Sigrun Asa's-daughter",
+  "title": "Herder",
+  "vendor": {
+    "sells": ["stock/tanned-cap", "stock/tanned-shoulderpads", "stock/travelers-cloak", "stock/tanned-jerkin", "stock/tanned-bracers", "stock/tanned-gloves", "stock/tanned-belt", "stock/tanned-leggings", "stock/tanned-boots"]
+  },
+  "at": [7352, null, 18524],
+  "yaw": 300,
+  "levels": [11, 11],
+  "respawn": 300,
+  "dialogue": "nhsigru1"
+}

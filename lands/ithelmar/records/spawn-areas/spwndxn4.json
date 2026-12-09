@@ -1,0 +1,13 @@
+{
+  "id": "spwndxn4",
+  "area": "nhca0014",
+  "notes": "Boars, barley north (camp 4zu5p1bm)",
+  "spawns": [
+    {
+      "density": 33.9,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [4, 5]
+    }
+  ]
+}

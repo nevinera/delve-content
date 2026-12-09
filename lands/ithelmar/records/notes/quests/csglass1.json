@@ -1,0 +1,13 @@
+{
+  "name": "Glass in the dark",
+  "summary": "The kobolds inside carry shards of glass that glow on their own, like the ones at the Abbey.",
+  "objectives": "Bring 8 glowing shards from the kobolds inside the diggings.",
+  "why": "Tarrant thinks the glass is what they're digging for, and wants to know how much is in there before the Council does.",
+  "level": "7",
+  "areas": ["the kobold diggings"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "glowdiggers",
+  "after": ["csdigs01"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Crown-touched",
+  "summary": "Changed animals in Crownhill's park.",
+  "objectives": "Kill 8 foxes and badgers in the old park.",
+  "why": "Something under the hill has changed them, and they're coming out at the farms.",
+  "level": "19",
+  "areas": ["Crownhill park"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Captain Aldric Moor",
+  "after": [],
+  "zone": "s6b02igy"
+}

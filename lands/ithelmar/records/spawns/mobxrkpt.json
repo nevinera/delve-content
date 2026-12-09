@@ -1,0 +1,9 @@
+{
+  "id": "mobxrkpt",
+  "creature": "stock/wolf",
+  "at": [8507.1, null, 17927.8],
+  "yaw": 291,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwn2xhc"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "nhgwr003",
+  "name": "Warden's Chain Cuffs",
+  "icon": "bracer",
+  "quality": "uncommon",
+  "itemLevel": 10,
+  "requiredLevel": 1,
+  "slot": "wrists",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "chain"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobtui83",
+  "creature": "stock/boar",
+  "at": [7095.4, null, 21065.7],
+  "yaw": 98,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwnxk14"
+}

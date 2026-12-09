@@ -1,0 +1,9 @@
+{
+  "id": "mobvjy76",
+  "creature": "stock/wolf-pup",
+  "at": [13476.1, null, 21734.9],
+  "yaw": 131,
+  "levels": [2, 4],
+  "respawn": 300,
+  "spawnArea": "spwnrng3"
+}

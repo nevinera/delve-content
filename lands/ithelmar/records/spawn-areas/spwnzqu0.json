@@ -1,0 +1,13 @@
+{
+  "id": "spwnzqu0",
+  "area": "areaimze",
+  "notes": "Wildlife over the Cliff Foot",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [7, 8]
+    }
+  ]
+}

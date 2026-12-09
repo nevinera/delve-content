@@ -1,0 +1,20 @@
+{
+  "style": "natural",
+  "width": 16,
+  "length": 64,
+  "slope": "down",
+  "id": "e46",
+  "net": "the-sea-cave",
+  "yaw": 180,
+  "mouth": [6690, 51.5, 22450],
+  "carved": {
+    "style": "natural",
+    "width": 16,
+    "length": 64,
+    "slope": "down",
+    "id": "e46",
+    "net": "the-sea-cave",
+    "yaw": 180,
+    "mouth": [6690, 51.5, 22450]
+  }
+}

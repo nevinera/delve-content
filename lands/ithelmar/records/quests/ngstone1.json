@@ -1,0 +1,81 @@
+{
+  "id": "ngstone1",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhsigru1",
+  "name": "The Boundary Stones",
+  "level": 8,
+  "text": {
+    "offer": "The Angean farmers say the meadow south of the gap is theirs. My herd has no right to it, they say. There are three old stones in that meadow. Older than their farms. Older than our tents. Go and read them. Then we'll know whose meadow it is.",
+    "summary": "Read the 3 old boundary stones in the north meadow, south of Northgate.",
+    "waiting": "South, out of the gate, in the long grass. Big grey stones. You can't miss them.",
+    "done": "Common grazing. For any herd that keeps the road open. Not theirs. Not ours either. Good. That's harder to argue with than either."
+  },
+  "objectives": [
+    {
+      "id": "west",
+      "use": "objl97eh",
+      "time": 2,
+      "text": "The west stone",
+      "doneText": "The marks are worn almost smooth, but you can make them out: a road, and beasts grazing either side of it.",
+      "mapAreas": [
+        [
+          [7480, 19050],
+          [7471, 19071],
+          [7450, 19080],
+          [7429, 19071],
+          [7420, 19050],
+          [7429, 19029],
+          [7450, 19020],
+          [7471, 19029]
+        ]
+      ]
+    },
+    {
+      "id": "east",
+      "use": "objxjcn2",
+      "time": 2,
+      "text": "The east stone",
+      "doneText": "Under the lichen, an old hand has cut: \"Grass for every herd that keeps the road.\"",
+      "mapAreas": [
+        [
+          [7990, 19120],
+          [7981, 19141],
+          [7960, 19150],
+          [7939, 19141],
+          [7930, 19120],
+          [7939, 19099],
+          [7960, 19090],
+          [7981, 19099]
+        ]
+      ]
+    },
+    {
+      "id": "south",
+      "use": "objwnb7w",
+      "time": 2,
+      "text": "The south stone",
+      "doneText": "The same words again, and below them, the marks of the road's keepers: a gate, and a horn.",
+      "mapAreas": [
+        [
+          [7550, 19480],
+          [7541, 19501],
+          [7520, 19510],
+          [7499, 19501],
+          [7490, 19480],
+          [7499, 19459],
+          [7520, 19450],
+          [7541, 19459]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/ngbac001"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

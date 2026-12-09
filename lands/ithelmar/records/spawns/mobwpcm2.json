@@ -1,0 +1,9 @@
+{
+  "id": "mobwpcm2",
+  "creature": "stock/stag",
+  "at": [13439.2, null, 16087.7],
+  "yaw": 181,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrqm0"
+}

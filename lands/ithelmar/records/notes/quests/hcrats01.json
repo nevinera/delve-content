@@ -1,0 +1,12 @@
+{
+  "name": "Rats in the barns",
+  "summary": "Rats in the Hallams' barns eat into the grain they owe.",
+  "objectives": "Kill 8 barn rats in the Hallams' barns.",
+  "why": "Every sack the rats get into is a sack short at the count, and the Hallams are short already. Wenna has no cat that'll face them.",
+  "level": "4",
+  "areas": ["Hallam's barns"],
+  "giver": "Wenna Hallam",
+  "handIn": "Wenna Hallam",
+  "after": [],
+  "zone": "3e5710y9"
+}

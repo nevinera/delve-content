@@ -1,0 +1,13 @@
+{
+  "name": "Lamp oil",
+  "summary": "Cade Lusk's plan to burn the records.",
+  "objectives": "Smash 6 casks of lamp oil hidden round the records hall.",
+  "why": "Lusk's men have stacked oil round the hall the auditors work in.",
+  "level": "16",
+  "areas": ["Brennock records hall"],
+  "giver": "Miller Tamsin Brennock",
+  "handIn": "Miller Tamsin Brennock",
+  "after": ["bmgreen1"],
+  "zone": "s6b02igy",
+  "chain": "bmfields"
+}

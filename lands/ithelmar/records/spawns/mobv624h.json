@@ -1,0 +1,9 @@
+{
+  "id": "mobv624h",
+  "creature": "stock/snake",
+  "at": [8792.4, null, 22920.3],
+  "yaw": 266,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnpaq6"
+}

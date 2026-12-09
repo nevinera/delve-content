@@ -1,0 +1,19 @@
+{
+  "id": "spwntznv",
+  "area": "area79um",
+  "notes": "Wildlife over the South Shore",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/giant-toad",
+      "levels": [6, 7]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/stag",
+      "levels": [6, 7]
+    }
+  ]
+}

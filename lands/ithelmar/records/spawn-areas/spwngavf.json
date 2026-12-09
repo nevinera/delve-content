@@ -1,0 +1,13 @@
+{
+  "id": "spwngavf",
+  "area": "nhca003k",
+  "notes": "Hill wolves, knoll west (camp q3m6eqk7)",
+  "spawns": [
+    {
+      "density": 30.7,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [7, 8]
+    }
+  ]
+}

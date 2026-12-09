@@ -1,0 +1,9 @@
+{
+  "id": "nghide01",
+  "name": "The Hill Bear's Hide",
+  "icon": "animal-hide",
+  "quality": "common",
+  "itemLevel": 45,
+  "kind": "quest",
+  "description": "A great black hide, grey at the muzzle, scarred across the shoulders by old fights."
+}

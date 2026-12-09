@@ -1,0 +1,12 @@
+{
+  "name": "The shrine's bell",
+  "summary": "With the iron traded, the Hallams' bell can go home.",
+  "objectives": "Take the shrine bell back to Grandsire Tobin at Hallam's cross, on your way east or north.",
+  "why": "Ludo's glad to see it gone. Tobin rang that bell for the old lord's wedding.",
+  "level": "6",
+  "areas": ["Brightford", "Hallam's cross"],
+  "giver": "Ludo Crake",
+  "handIn": "Grandsire Tobin Hallam",
+  "after": ["bfbell01"],
+  "zone": "3e5710y9"
+}

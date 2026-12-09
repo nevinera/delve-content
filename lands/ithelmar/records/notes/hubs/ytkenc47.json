@@ -1,0 +1,13 @@
+{
+  "name": "Wrackholm",
+  "what": "A fishing village of two or three cottages and a drying rack on the cove under Gull Head.",
+  "where": "On the beach of the cove on the west coast, north of Gull Head, up the coast from Brightford.",
+  "mood": "Scared and stubborn. The dead come up the beach at night, and nobody will leave the boats.",
+  "people": ["Marra Tidwell, the net-mender who speaks for the village", "Tam Fenn, a fisherman"],
+  "lines": ["The drowned dead (6-8): the dead from the old wreck, and the necromancer in the sea-cave"],
+  "nearby": ["The Old Wreck off Gull Head, where the dead come from", "The sea-cave at the foot of Gull Head's cliff, reached from the beach south of it"],
+  "quests": "About 4.",
+  "site": "Low beach ground on the cove, out of sight of the other hubs behind Gull Head and the hill north of it.",
+  "situation": "Off the coast road by a short lane, between Brightford and Northgate.",
+  "scene": "The lane from the coast road ends above the beach, at three thatched cottages round a well on the low ground of the cove. Marra Tidwell's cottage, where travellers sleep behind a barred door, faces the beach; Tam Fenn's stands north of it, with a woodshed behind, and Petra Skerry tans hides outside the third, to the south-east. Fish drying racks, net racks and crates line the beach, with beached and upturned boats and crab pots, and a short dock runs out into the cove. The village dead lie in a small fenced plot of grave mounds and cairns up the rise to the north-east, off the lane."
+}

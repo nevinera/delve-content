@@ -1,0 +1,42 @@
+{
+  "id": "bfbell02",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "The Shrine's Bell",
+  "level": 6,
+  "giver": "nhcrake1",
+  "turnIn": "nhtobin1",
+  "after": ["bfbell01"],
+  "given": [
+    {
+      "item": "heartland/bfbell01"
+    }
+  ],
+  "text": {
+    "offer": "Here's your bell. Glad to see the back of it, honestly. Gives me the eye. Take it back to the Hallams, at the cross up the road north-east. The old man, Tobin. He'll know it.",
+    "summary": "Take the shrine bell back to Grandsire Tobin Hallam at Hallam's cross, north-east up the Brightford road.",
+    "waiting": "Hallam's cross, up the road. The old man.",
+    "done": "Well, I never. That's our bell. I rang it for the old lord's wedding, you know, before you were born, before your mother was born. Rang it so hard the rope broke. Back on the shrine it goes, and I'll ring it gently this time."
+  },
+  "objectives": [
+    {
+      "id": "bell",
+      "bring": "heartland/bfbell01",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/bfghe001"
+      },
+      {
+        "item": "heartland/bfghe002"
+      },
+      {
+        "item": "heartland/bfghe003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

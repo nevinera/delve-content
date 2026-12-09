@@ -1,0 +1,9 @@
+{
+  "id": "mobloxwp",
+  "creature": "stock/boar",
+  "at": [7732.8, null, 20246.2],
+  "yaw": 72,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwnhlqi"
+}

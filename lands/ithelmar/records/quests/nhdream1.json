@@ -1,0 +1,62 @@
+{
+  "id": "nhdream1",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "The First Dream",
+  "level": 3,
+  "giver": "nhaubin1",
+  "after": ["nhdroot1", "nhansel1"],
+  "given": [
+    {
+      "item": "heartland/nhdrau01"
+    }
+  ],
+  "text": {
+    "offer": "Every Waker has a first dream. I keep a book of them... Here. Nell's draught. Drink it on the flat stone at the falls pool's edge, and sleep. Then come and tell me what you saw. Will you?",
+    "summary": "Drink Nell's draught on the flat stone at the falls pool's edge, then tell Aubin what you dreamed.",
+    "waiting": "The flat stone, at the water's edge. Did you sleep?",
+    "done": "You've gone pale. Water, was it? And falling... Yes. They all dream that now, every one this year. Something listening, you say? That's new. I'll write it down."
+  },
+  "objectives": [
+    {
+      "id": "sleep",
+      "act": [
+        {
+          "item": "heartland/nhdrau01",
+          "pool": "stone"
+        }
+      ],
+      "count": 1,
+      "text": "Slept on the stone by the falls pool",
+      "doneText": "You lie down on the cold stone and drink. The draught tastes of rain. Water closes over you, and you're falling, slowly, through a dark that glows. Far below, something is listening. Then the falls are loud, and you're awake, wet with spray.",
+      "mapAreas": ["pool:stone"]
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "stone",
+      "type": "built:b0g8k16y",
+      "show": 1,
+      "spots": [
+        {
+          "at": [14800, 22768],
+          "yaw": 0,
+          "scale": 1.6
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/nhgft001"
+      },
+      {
+        "item": "heartland/nhgft002"
+      },
+      {
+        "item": "heartland/nhgft003"
+      }
+    ]
+  }
+}

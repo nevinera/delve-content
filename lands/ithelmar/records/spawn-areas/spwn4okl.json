@@ -1,0 +1,19 @@
+{
+  "id": "spwn4okl",
+  "area": "nhca000e",
+  "notes": "Slade's camp (camp nk87zuej)",
+  "spawns": [
+    {
+      "density": 23.7,
+      "respawn": 300,
+      "creature": "stock/bandit-raider",
+      "levels": [9, 10]
+    },
+    {
+      "density": 15.8,
+      "respawn": 300,
+      "creature": "stock/bandit-archer",
+      "levels": [9, 10]
+    }
+  ]
+}

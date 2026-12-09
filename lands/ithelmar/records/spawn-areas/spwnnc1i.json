@@ -1,0 +1,13 @@
+{
+  "id": "spwnnc1i",
+  "area": "nhca001c",
+  "notes": "Drowned dead, the cove (camp t6san6t1)",
+  "spawns": [
+    {
+      "density": 37.5,
+      "respawn": 300,
+      "creature": "stock/zombie",
+      "levels": [6, 8]
+    }
+  ]
+}

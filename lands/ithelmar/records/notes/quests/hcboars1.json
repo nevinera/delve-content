@@ -1,0 +1,12 @@
+{
+  "name": "Boars in the barley",
+  "summary": "Boars come down off the rise at night and root up the barley.",
+  "objectives": "Bring 5 boar hides from the boars in the barley.",
+  "why": "The boars cost the Hallams a row a night, and the cart cover's in rags. Wenna would have both problems gone at once.",
+  "level": "4",
+  "areas": ["the barley fields"],
+  "giver": "Wenna Hallam",
+  "handIn": "Wenna Hallam",
+  "after": [],
+  "zone": "3e5710y9"
+}

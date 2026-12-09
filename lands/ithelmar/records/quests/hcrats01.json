@@ -1,0 +1,23 @@
+{
+  "id": "hcrats01",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "Rats in the Barn",
+  "level": 4,
+  "giver": "hxwenna1",
+  "text": {
+    "offer": "If the Abbess sent you, you're welcome. If she didn't, you're still welcome, if you'll work. Start in the big barn, behind the house. Rats. Every sack they open is a sack short when the collector comes, and we're short enough. The cat won't go in. Kill eight.",
+    "summary": "Kill 8 barn rats in the Hallams' big barn, behind their farmhouse.",
+    "waiting": "Eight. I can hear them from here.",
+    "done": "Quieter. Good. That's eight sacks I won't have to explain."
+  },
+  "objectives": [
+    {
+      "id": "rats",
+      "kill": "hcrat001",
+      "count": 8,
+      "area": "nhca0005",
+      "mapAreas": ["nhca0005"]
+    }
+  ]
+}

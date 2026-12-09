@@ -1,0 +1,20 @@
+{
+  "id": "forc5gos",
+  "name": "The straw men",
+  "color": "#c9a227",
+  "notes": "Mother Grisel's scarecrows, raised as farmhands at the Hollins estate when the levy took its men. They wander off over the fields, scare the stock and stand in doorways at night, and the first of them, the Tall Man, feeds on the rest.",
+  "loci": [
+    [6050, 26250]
+  ],
+  "strokes": [
+    [
+      [6050, 26250],
+      [6900, 26150],
+      [7500, 26300]
+    ],
+    [
+      [6050, 26250],
+      [5600, 25700]
+    ]
+  ]
+}

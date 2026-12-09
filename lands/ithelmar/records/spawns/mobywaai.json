@@ -1,0 +1,9 @@
+{
+  "id": "mobywaai",
+  "creature": "stock/boar",
+  "at": [11680.1, null, 22373.9],
+  "yaw": 260,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwnc7ow"
+}

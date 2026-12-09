@@ -1,0 +1,19 @@
+{
+  "id": "spwnhzka",
+  "area": "nhca0027",
+  "notes": "Bandits, eastern hills west (camp b9oky1gc)",
+  "spawns": [
+    {
+      "density": 15.9,
+      "respawn": 300,
+      "creature": "stock/bandit-raider",
+      "levels": [9, 10]
+    },
+    {
+      "density": 10.6,
+      "respawn": 300,
+      "creature": "stock/bandit-archer",
+      "levels": [9, 10]
+    }
+  ]
+}

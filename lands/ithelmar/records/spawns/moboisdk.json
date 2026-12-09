@@ -1,0 +1,9 @@
+{
+  "id": "moboisdk",
+  "creature": "stock/crow",
+  "at": [12683.3, null, 21765.9],
+  "yaw": 217,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwnlx1d"
+}

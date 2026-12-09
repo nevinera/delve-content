@@ -1,0 +1,13 @@
+{
+  "name": "Cade Lusk",
+  "summary": "Lusk gives up.",
+  "objectives": "Defeat Cade Lusk at the records hall door, where he yields.",
+  "why": "He's at the door with a torch, and the auditors are inside.",
+  "level": "17",
+  "areas": ["Brennock records hall"],
+  "giver": "Miller Tamsin Brennock",
+  "handIn": "Miller Tamsin Brennock",
+  "after": ["bmoil001"],
+  "zone": "s6b02igy",
+  "chain": "bmfields"
+}

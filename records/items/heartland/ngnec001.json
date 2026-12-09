@@ -1,0 +1,13 @@
+{
+  "id": "ngnec001",
+  "name": "Skald's Torc",
+  "icon": "linked-rings",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "neck",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  }
+}

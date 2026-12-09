@@ -1,0 +1,49 @@
+{
+  "id": "hcreeve1",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "To the Reeve",
+  "level": 5,
+  "giver": "hxwenna1",
+  "turnIn": "nhodile1",
+  "after": ["hcsacks1"],
+  "given": [
+    {
+      "item": "heartland/hcletr01"
+    },
+    {
+      "item": "heartland/hcsack01"
+    }
+  ],
+  "text": {
+    "offer": "The reeve at Brightford keeps the Council's true weight. Odile Marchbank. I don't trust her. I trust Varn less. Take her my letter, and this sack, sealed, so she can weigh it herself. And tell her you saw the others weighed. Brightford's south-west, down the Brightford road, past the rise.",
+    "summary": "Take Wenna's letter and the sealed tithe sack to Reeve Odile Marchbank in Brightford, south-west down the Brightford road.",
+    "waiting": "Down the Brightford road, past the rise. Don't let anyone open that sack.",
+    "done": "A letter from Wenna Hallam. She writes only when she is angry, and she is seldom wrong when she is. You saw her sacks weighed, and they were full? Then I will not take her word, or yours. I will test Varn's scales myself."
+  },
+  "objectives": [
+    {
+      "id": "letter",
+      "bring": "heartland/hcletr01",
+      "count": 1
+    },
+    {
+      "id": "sack",
+      "bring": "heartland/hcsack01",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/hcgsh001"
+      },
+      {
+        "item": "heartland/hcgsh002"
+      },
+      {
+        "item": "heartland/hcgsh003"
+      }
+    ]
+  }
+}

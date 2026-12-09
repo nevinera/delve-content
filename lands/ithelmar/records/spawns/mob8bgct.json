@@ -1,0 +1,9 @@
+{
+  "id": "mob8bgct",
+  "creature": "stock/kobold-spearman",
+  "at": [12225.4, null, 19139.8],
+  "yaw": 251,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnp4p4"
+}

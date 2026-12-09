@@ -1,0 +1,15 @@
+{
+  "id": "csgwp001",
+  "name": "Glass-chip Wand",
+  "icon": "crystal-wand",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "staff",
+  "caster": true
+}

@@ -1,0 +1,9 @@
+{
+  "id": "hcsack01",
+  "name": "Sealed Tithe Sack",
+  "icon": "powder-bag",
+  "quality": "common",
+  "itemLevel": 25,
+  "kind": "quest",
+  "description": "A sack of the Hallams' barley, its neck tied and sealed with wax."
+}

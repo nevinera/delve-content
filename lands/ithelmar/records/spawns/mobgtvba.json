@@ -1,0 +1,9 @@
+{
+  "id": "mobgtvba",
+  "creature": "stock/wolf",
+  "at": [9815.7, null, 17855.3],
+  "yaw": 156,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnnz43"
+}

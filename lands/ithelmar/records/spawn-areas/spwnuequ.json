@@ -1,0 +1,19 @@
+{
+  "id": "spwnuequ",
+  "area": "nhca001n",
+  "notes": "Bandits, eastern hills northeast (camp jth34gji)",
+  "spawns": [
+    {
+      "density": 18.9,
+      "respawn": 300,
+      "creature": "stock/bandit-raider",
+      "levels": [9, 10]
+    },
+    {
+      "density": 12.6,
+      "respawn": 300,
+      "creature": "stock/bandit-archer",
+      "levels": [9, 10]
+    }
+  ]
+}

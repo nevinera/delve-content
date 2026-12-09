@@ -1,0 +1,13 @@
+{
+  "id": "spwncna9",
+  "area": "nhca001d",
+  "notes": "Crows, farms east middle (camp dcl7m4ry)",
+  "spawns": [
+    {
+      "density": 27,
+      "respawn": 300,
+      "creature": "stock/crow",
+      "levels": [4, 5]
+    }
+  ]
+}

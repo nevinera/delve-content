@@ -1,0 +1,13 @@
+{
+  "name": "Ruts over the saddle",
+  "summary": "Some wagons come in lighter than they left Brightford, and late.",
+  "objectives": "Follow the wagon ruts that turn off the grain road over the saddle, to where they meet the north road.",
+  "why": "Hale wants to know where his missing sacks go before he writes to the Council. The ruts run west toward Northgate, where the Nordish traders buy grain.",
+  "level": "9",
+  "areas": ["the saddle", "the north road"],
+  "giver": "Captain Wystan Hale",
+  "handIn": "Captain Wystan Hale",
+  "chain": "tithe",
+  "after": ["thcount1"],
+  "zone": "3e5710y9"
+}

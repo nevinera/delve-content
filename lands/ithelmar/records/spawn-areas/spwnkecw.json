@@ -1,0 +1,13 @@
+{
+  "id": "spwnkecw",
+  "area": "nhca0025",
+  "notes": "Spiders, rise north 3 (camp bnp0u09f)",
+  "spawns": [
+    {
+      "density": 28.9,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [5, 6]
+    }
+  ]
+}

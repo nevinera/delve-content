@@ -1,0 +1,15 @@
+{
+  "id": "nhtobin1",
+  "npc": "nhfarmer",
+  "name": "Grandsire Tobin Hallam",
+  "title": "Cider-maker",
+  "trains": {
+    "profession": "cooking",
+    "upTo": "Journeyman"
+  },
+  "at": [10795, null, 21326],
+  "yaw": 250,
+  "levels": [6, 6],
+  "respawn": 300,
+  "dialogue": "nhtobin1"
+}

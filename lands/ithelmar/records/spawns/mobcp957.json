@@ -1,0 +1,9 @@
+{
+  "id": "mobcp957",
+  "creature": "stock/bandit-thief",
+  "at": [11469.8, null, 18438.8],
+  "yaw": 271,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwn4hac"
+}

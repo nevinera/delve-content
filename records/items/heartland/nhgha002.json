@@ -1,0 +1,14 @@
+{
+  "id": "nhgha002",
+  "name": "Fisher's Grips",
+  "icon": "gloves",
+  "quality": "uncommon",
+  "itemLevel": 15,
+  "requiredLevel": 2,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pale fish",
+  "summary": "Pale, eyeless fish swim in the shallows by the falls, where no fish like them used to be.",
+  "objectives": "Bring 4 pale fish from the eyeless fry in the falls pool's shallows.",
+  "why": "Aubin wants them for his book, beside the first dreams. He doesn't say what made them, or how big the thing is that breeds them.",
+  "level": "3",
+  "areas": ["the falls pool"],
+  "giver": "Keeper Aubin",
+  "handIn": "Keeper Aubin",
+  "after": ["nhdream1"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "bfrobber",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "Grey Coats on the North Road",
+  "level": 6,
+  "giver": "nhpike01",
+  "text": {
+    "offer": "Robbers on the north road. Grey coats. Greycoats, the old lord's men, gone bandit since the revolution. They've stopped two carts this month, and if the grain wagons stop, the town eats bark. Take the left fork north of town. Their camp's in the trees west of the road, a good walk up. Half my lads are at the gap. You're not. Clear them out, and bring me those notched sticks they all carry. Five. I want to know what they're counting.",
+    "summary": "Clear out the grey-coated robbers at their camp west of the north road, the left fork north of town, and bring back 5 of their notched sticks.",
+    "waiting": "North road, camp in the trees. Five sticks.",
+    "done": "Notches. Rows of them. Carts, maybe, or days. Can't read it. Doesn't matter. Fewer robbers is fewer robbers."
+  },
+  "objectives": [
+    {
+      "id": "sticks",
+      "bring": "heartland/bfstick1",
+      "count": 5,
+      "drops": [
+        {
+          "creature": "stock/bandit-raider",
+          "area": "nhca000a",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock/bandit-archer",
+          "area": "nhca000a",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock/bandit-thief",
+          "area": "nhca000a",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["nhca000a"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/bfgwp001"
+      },
+      {
+        "item": "heartland/bfgwp002"
+      },
+      {
+        "item": "heartland/bfgwp003"
+      }
+    ]
+  }
+}

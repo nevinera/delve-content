@@ -1,0 +1,9 @@
+{
+  "id": "bforder1",
+  "name": "The Reeve's Order",
+  "icon": "scroll-unfurled",
+  "quality": "common",
+  "itemLevel": 30,
+  "kind": "quest",
+  "description": "An order in Reeve Marchbank's hand, sealed with the Council's mark."
+}

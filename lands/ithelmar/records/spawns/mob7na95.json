@@ -1,0 +1,9 @@
+{
+  "id": "mob7na95",
+  "creature": "stock/skeleton-warrior",
+  "at": [6801.1, null, 22577.3],
+  "yaw": 53,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnd1rg"
+}

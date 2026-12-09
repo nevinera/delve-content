@@ -1,0 +1,8 @@
+{
+  "name": "The diggings",
+  "zone": "3e5710y9",
+  "levels": "6-8",
+  "what": "A kobold mine into the cliff foot east of Cliffside, up the basin from the camp. A gallery splits: the north side gallery holds the glass shrines; the main way goes on to the glass chamber, where the Glowmother is, and past it the deepest tunnel, cold air at its end.",
+  "quests": ["csdigs01", "csglass1", "csshrin1", "csglowm1", "csrock01"],
+  "inside": "Waits for the cave skills (#714)."
+}

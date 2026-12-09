@@ -1,0 +1,9 @@
+{
+  "id": "csline01",
+  "name": "Ithriel's Marked Cord",
+  "icon": "sewing-string",
+  "quality": "common",
+  "itemLevel": 35,
+  "kind": "quest",
+  "description": "A long cord knotted at even lengths, with a leaf tied in at each knot where the line turns."
+}

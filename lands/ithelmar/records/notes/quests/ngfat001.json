@@ -1,0 +1,12 @@
+{
+  "name": "Fat for the lamps",
+  "summary": "Northgate's lamps burn bear fat, and the hall is almost out.",
+  "objectives": "Bring 6 rounds of bear fat from the bears in the western hills.",
+  "why": "The hunters who'd fetch it are watching the north road for the wolves.",
+  "level": "9",
+  "areas": ["the western hills"],
+  "giver": "Sigrun Asa's-daughter",
+  "handIn": "Sigrun Asa's-daughter",
+  "after": [],
+  "zone": "3e5710y9"
+}

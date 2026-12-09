@@ -1,0 +1,13 @@
+{
+  "name": "The hill bear",
+  "summary": "A hill bear took a calf from under the palisade, and the wolves follow where it goes.",
+  "objectives": "Kill the hill bear in its den in the western hills and bring back its hide.",
+  "why": "With the bear gone the wolves scatter. Both herds owe the same hunter, and that's a thing to build on.",
+  "level": "9",
+  "areas": ["the bear's den"],
+  "giver": "Sigrun Asa's-daughter",
+  "handIn": "Sigrun Asa's-daughter",
+  "chain": "northroad",
+  "after": ["ngcalf01"],
+  "zone": "3e5710y9"
+}
