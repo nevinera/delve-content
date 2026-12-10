@@ -1,0 +1,13 @@
+{
+  "id": "spwnxcla",
+  "area": "nhca0005",
+  "notes": "Barn rats (camp 3fhl1u5w)",
+  "spawns": [
+    {
+      "density": 160,
+      "respawn": 120,
+      "creature": "hcrat001",
+      "levels": [4, 4]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwn4z29",
+  "area": "nhca000v",
+  "notes": "Boars by coast pasture north (camp gmbbsibz)",
+  "spawns": [
+    {
+      "density": 37.6,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [6, 8]
+    }
+  ]
+}

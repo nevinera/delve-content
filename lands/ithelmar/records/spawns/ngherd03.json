@@ -1,0 +1,9 @@
+{
+  "id": "ngherd03",
+  "npc": "nhnordic",
+  "name": "Nordish Herder",
+  "at": [7340, null, 18498],
+  "yaw": 200,
+  "levels": [10, 10],
+  "respawn": 300
+}

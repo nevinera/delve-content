@@ -1,0 +1,9 @@
+{
+  "id": "mobyxwig",
+  "creature": "stock/boar",
+  "at": [11799.1, null, 21877.6],
+  "yaw": 75,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwn70r6"
+}

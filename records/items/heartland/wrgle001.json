@@ -1,0 +1,14 @@
+{
+  "id": "wrgle001",
+  "name": "Salt-stiff Trousers",
+  "icon": "trousers",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "legs",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

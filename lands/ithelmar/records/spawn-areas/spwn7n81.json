@@ -1,0 +1,13 @@
+{
+  "id": "spwn7n81",
+  "area": "nhca001m",
+  "notes": "Spiders, rise northwest (camp kcsq6vt7)",
+  "spawns": [
+    {
+      "density": 37.8,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [5, 6]
+    }
+  ]
+}

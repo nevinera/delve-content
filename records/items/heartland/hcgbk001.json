@@ -1,0 +1,13 @@
+{
+  "id": "hcgbk001",
+  "name": "Hedge-grey Cloak",
+  "icon": "cape",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "back",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  }
+}

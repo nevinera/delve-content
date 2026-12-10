@@ -1,0 +1,9 @@
+{
+  "id": "mobkpvpr",
+  "creature": "stock/wisp",
+  "at": [14959, null, 22702.1],
+  "yaw": 290,
+  "levels": [2, 3],
+  "respawn": 300,
+  "spawnArea": "spwnx7v6"
+}

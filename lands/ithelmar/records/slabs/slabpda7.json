@@ -1,0 +1,14 @@
+{
+  "id": "slabpda7",
+  "at": [10463, 61.35, 18464],
+  "turn": [0, 0, 0],
+  "outline": [
+    [0, 0],
+    [27, 0],
+    [27, 6],
+    [0, 6]
+  ],
+  "thickness": 0.2,
+  "surface": "flagstones",
+  "template": "bfur0050"
+}

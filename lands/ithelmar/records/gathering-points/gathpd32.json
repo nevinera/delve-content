@@ -1,0 +1,7 @@
+{
+  "id": "gathpd32",
+  "profession": "herbalism",
+  "at": [7374.9, 18654.4],
+  "nodes": ["chamomile", "sage", "burdock", "yarrow"],
+  "filled": true
+}

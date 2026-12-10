@@ -1,0 +1,13 @@
+{
+  "name": "The diggers' journal",
+  "summary": "The journal of the vault's breaking-in.",
+  "objectives": "Bring the builders' journal from the burned study.",
+  "why": "Moor wants proof of what the family found, forty years ago.",
+  "level": "19",
+  "areas": ["Crownhill ruins"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Captain Aldric Moor",
+  "after": ["mcwall01"],
+  "zone": "s6b02igy",
+  "chain": "mccrown"
+}

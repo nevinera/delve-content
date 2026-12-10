@@ -1,0 +1,9 @@
+{
+  "id": "moba70vi",
+  "creature": "stock/crow",
+  "at": [12748.6, null, 21397.3],
+  "yaw": 0,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwncna9"
+}

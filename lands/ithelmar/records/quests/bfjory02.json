@@ -1,0 +1,31 @@
+{
+  "id": "bfjory02",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "Jory's Message",
+  "level": 8,
+  "giver": "nhjory01",
+  "turnIn": "nhhale01",
+  "after": ["bfjory01"],
+  "given": [
+    {
+      "item": "heartland/bfmesg01"
+    }
+  ],
+  "text": {
+    "offer": "Those robbers aren't after carts. They're after the grain wagons to Tennely Hall, and they want it pinned on us. The granary's captain, Wystan Hale, wore the grey once. He'll listen, if it comes from me. Take him this. Up the road to Hallam's cross, then north on the grain road, the way the wagons go. And don't read it. I'd know.",
+    "summary": "Take Jory's message to Captain Wystan Hale at Tennely Hall, north of Hallam's cross up the grain road.",
+    "waiting": "Captain Hale, at Tennely Hall. Nobody else.",
+    "done": "Jory Venn. In a cell, and still sending me orders. Hm. False coats, and they want my wagons. Then they'll come here before long. I'm glad you brought this. I'll need you."
+  },
+  "objectives": [
+    {
+      "id": "message",
+      "bring": "heartland/bfmesg01",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

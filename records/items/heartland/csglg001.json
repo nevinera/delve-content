@@ -1,0 +1,14 @@
+{
+  "id": "csglg001",
+  "name": "Sawdust Trousers",
+  "icon": "trousers",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "legs",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

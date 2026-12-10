@@ -1,0 +1,12 @@
+{
+  "name": "Nell's salve",
+  "summary": "Nell has a salve for the assessor's knee.",
+  "objectives": "Take Nell's salve to Assessor Pell Duvane.",
+  "why": "Nell doesn't like the Council, but she won't let a man limp. She'd rather not be thanked for it.",
+  "level": "2",
+  "areas": ["Wakewell Abbey"],
+  "giver": "Keeper Nell Sallow",
+  "handIn": "Assessor Pell Duvane",
+  "after": ["nhwisps1", "nhdroot1"],
+  "zone": "3e5710y9"
+}

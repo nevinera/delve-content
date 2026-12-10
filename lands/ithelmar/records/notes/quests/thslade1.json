@@ -1,0 +1,13 @@
+{
+  "name": "Slade",
+  "summary": "Slade keeps the camp's tally in a book, and keeps the book on him.",
+  "objectives": "Kill Slade at his camp and bring back his tally book.",
+  "why": "With Slade gone the band breaks up. The book shows grain taken in grey coats and sold on, and it clears every Greycoat the Council has blamed.",
+  "level": "10",
+  "areas": ["Slade's camp"],
+  "giver": "Captain Wystan Hale",
+  "handIn": "Captain Wystan Hale",
+  "chain": "greycoats",
+  "after": ["thcamp01"],
+  "zone": "3e5710y9"
+}

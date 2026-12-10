@@ -1,0 +1,37 @@
+{
+  "id": "thcamp01",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "Slade's Band",
+  "level": 9,
+  "giver": "nhhale01",
+  "after": ["thtally1"],
+  "text": {
+    "offer": "I can't take the garrison off the granary. The Council would call it desertion before we were through the gate. But you're not the garrison. Slade's band camps on that shelf, east in the hills. Thin it out. Slade will have to come out of his tent himself.",
+    "summary": "Kill 10 of Slade's band at his camp, on the shelf in the hills east of Tennely Hall.",
+    "waiting": "Up on the shelf. They'll see you coming, so don't stop.",
+    "done": "Ten. He'll be out of his tent now, and angry. Good."
+  },
+  "objectives": [
+    {
+      "id": "band",
+      "kill": "stock/bandit-raider",
+      "count": 10,
+      "area": "nhca000e",
+      "mapAreas": ["nhca000e"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/thgch001"
+      },
+      {
+        "item": "heartland/thgch002"
+      },
+      {
+        "item": "heartland/thgch003"
+      }
+    ]
+  }
+}

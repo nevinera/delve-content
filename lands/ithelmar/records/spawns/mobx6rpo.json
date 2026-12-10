@@ -1,0 +1,9 @@
+{
+  "id": "mobx6rpo",
+  "creature": "stock/bandit-archer",
+  "at": [12662.2, null, 18019.5],
+  "yaw": 92,
+  "levels": [10, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrol8"
+}

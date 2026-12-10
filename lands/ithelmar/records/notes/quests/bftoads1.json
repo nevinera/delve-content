@@ -1,0 +1,12 @@
+{
+  "name": "Toads in the cress",
+  "summary": "Toads have taken over the cress beds Bertil cuts along the river.",
+  "objectives": "Kill 8 toads in the river meadows' cress beds.",
+  "why": "He sells the cress at the ford. Without it he has nothing to sell.",
+  "level": "6",
+  "areas": ["the river meadows"],
+  "giver": "Old Bertil",
+  "handIn": "Old Bertil",
+  "after": [],
+  "zone": "3e5710y9"
+}

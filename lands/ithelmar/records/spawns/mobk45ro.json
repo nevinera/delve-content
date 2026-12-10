@@ -1,0 +1,9 @@
+{
+  "id": "mobk45ro",
+  "creature": "stock/stag",
+  "at": [10196.8, null, 19286.1],
+  "yaw": 359,
+  "levels": [7, 8],
+  "respawn": 300,
+  "spawnArea": "spwnjg2q"
+}

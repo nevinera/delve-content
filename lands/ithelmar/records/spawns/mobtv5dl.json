@@ -1,0 +1,9 @@
+{
+  "id": "mobtv5dl",
+  "creature": "stock/frog",
+  "at": [6835.8, null, 19353.6],
+  "yaw": 137,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnffsm"
+}

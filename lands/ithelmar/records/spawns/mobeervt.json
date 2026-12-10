@@ -1,0 +1,9 @@
+{
+  "id": "mobeervt",
+  "creature": "stock/wolf",
+  "at": [7619.2, null, 24940.7],
+  "yaw": 77,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnrpgs"
+}

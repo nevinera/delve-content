@@ -1,0 +1,25 @@
+{
+  "id": "spwn4hac",
+  "area": "nhca000d",
+  "notes": "Slade's tallyman (camp 30bzemc3)",
+  "spawns": [
+    {
+      "density": 18,
+      "respawn": 300,
+      "creature": "stock/bandit-raider",
+      "levels": [8, 8]
+    },
+    {
+      "density": 10.8,
+      "respawn": 300,
+      "creature": "stock/bandit-archer",
+      "levels": [8, 8]
+    },
+    {
+      "density": 7.2,
+      "respawn": 300,
+      "creature": "stock/bandit-thief",
+      "levels": [8, 8]
+    }
+  ]
+}

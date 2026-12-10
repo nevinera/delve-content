@@ -1,0 +1,19 @@
+{
+  "id": "spwnbxc6",
+  "area": "areah0a7",
+  "notes": "Wildlife over the North Coast",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/sand-crab",
+      "levels": [8, 9]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 9]
+    }
+  ]
+}

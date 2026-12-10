@@ -1,0 +1,13 @@
+{
+  "name": "Pratt's other ledger",
+  "summary": "The toll-keeper's double ledger.",
+  "objectives": "Copy the toll-house's second ledger while Edda Rook keeps Pratt talking.",
+  "why": "If Pratt keeps two books, the second is in the toll-house.",
+  "level": "14",
+  "areas": ["Tollbridge"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": ["tbtoll01"],
+  "zone": "s6b02igy",
+  "chain": "tbtoll"
+}

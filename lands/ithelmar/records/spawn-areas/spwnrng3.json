@@ -1,0 +1,25 @@
+{
+  "id": "spwnrng3",
+  "area": "area8b6b",
+  "notes": "Wildlife over the Prow",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "nhfox001",
+      "levels": [2, 4]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/wolf-pup",
+      "levels": [2, 4]
+    },
+    {
+      "density": 0.5,
+      "respawn": 300,
+      "creature": "stock/rabbit",
+      "levels": [2, 4]
+    }
+  ]
+}

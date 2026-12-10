@@ -1,0 +1,6 @@
+{
+  "name": "The glowdiggers (4-8)",
+  "zone": "3e5710y9",
+  "summary": "Kobold sneaks steal the Abbey's candles and drop shards of glowing glass, which lead to Cliffside camp and the diggings in the cliff foot, where the kobolds have broken into an Age of Light chamber and worship its glass, until the Glowmother who hoards it is dealt with and the deepest tunnel ends at a rockfall with cold, wet air and singing behind it, the Underfall's upper reaches; against the kobolds, their locus dealt with.",
+  "quests": ["nhcandle", "nhtallow", "nhglass1", "csdigs01", "csglass1", "csshrin1", "csglowm1", "csrock01"]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "bffarmb1",
+  "npc": "nhfarmer",
+  "name": "Hob Fairley",
+  "title": "Farmer",
+  "at": [9195, null, 23282],
+  "yaw": 180,
+  "levels": [5, 5],
+  "respawn": 300
+}

@@ -1,0 +1,66 @@
+{
+  "id": "csshrin1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "The Glass Shrines",
+  "level": 7,
+  "giver": "nhtarra1",
+  "after": ["csdigs01"],
+  "text": {
+    "offer": "Ossie went in after a stolen saw. Came out white as flour. Says in the north tunnel they've built little heaps of the glass, with our lamps and axes and saws piled round them, and they bow to them. Bow! To our tools! And they fought him hardest right there. Pull those shrines apart and fetch our gear back. Kobolds with nothing to bow to might just lose heart and keep to their holes.",
+    "summary": "Pull apart 3 shrines in the north tunnel of the diggings, and take back the camp's stolen tools.",
+    "waiting": "The north tunnel, Ossie says. Left past the first bend. Bring the saws if you can carry them.",
+    "done": "My good saw! And Nan's lamp, and three axes I'd written off. Ossie'll be glad. He's been sleeping with a lamp lit."
+  },
+  "objectives": [
+    {
+      "id": "shrines",
+      "use": "pool:shrines",
+      "count": 3,
+      "time": 2,
+      "text": "Shrines pulled apart",
+      "doneText": "You pull the heap apart. Glass shards spill out from among stolen lamps, axe heads and a saw blade, all polished bright.",
+      "mapAreas": ["pool:shrines"]
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "shrines",
+      "type": "built:bcave005",
+      "show": 3,
+      "spots": [
+        {
+          "at": [15239, 18939],
+          "yaw": 0,
+          "scale": 1,
+          "y": 145.3
+        },
+        {
+          "at": [15257, 18912],
+          "yaw": 1.7,
+          "scale": 1,
+          "y": 144.4
+        },
+        {
+          "at": [15277, 18900],
+          "yaw": 3.4,
+          "scale": 1,
+          "y": 144
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/csglg001"
+      },
+      {
+        "item": "heartland/csglg002"
+      },
+      {
+        "item": "heartland/csglg003"
+      }
+    ]
+  }
+}

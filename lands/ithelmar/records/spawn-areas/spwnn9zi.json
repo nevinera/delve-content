@@ -1,0 +1,13 @@
+{
+  "id": "spwnn9zi",
+  "area": "nhca0038",
+  "notes": "Boars by Tennely valley northwest (camp 3cfd7ew6)",
+  "spawns": [
+    {
+      "density": 38.7,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [8, 9]
+    }
+  ]
+}

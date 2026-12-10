@@ -1,0 +1,6 @@
+{
+  "name": "The tollbridge (13-17)",
+  "zone": "s6b02igy",
+  "summary": "At Tollbridge the keeper doubles the toll and pockets it, so bargemen smuggle past the bridge; you copy Pratt's second ledger, read both out on the bridge so the hamlet names a new keeper, break up the smugglers' reed camp and take their boatmaster, whose map points down to an old weir fort; against the river smugglers, their cause found as the toll.",
+  "quests": ["tbtoll01", "tbledgr1", "tbread01", "tbreed01", "tbcrate1", "tbboat01", "tbweir01"]
+}

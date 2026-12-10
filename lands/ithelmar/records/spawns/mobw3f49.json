@@ -1,0 +1,9 @@
+{
+  "id": "mobw3f49",
+  "creature": "stock/crow",
+  "at": [12785.2, null, 21470.5],
+  "yaw": 227,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwncna9"
+}

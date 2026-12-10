@@ -1,0 +1,13 @@
+{
+  "name": "The dreamers",
+  "summary": "A pointer to the Underfall.",
+  "objectives": "Hear Fenwright out, after Lusk.",
+  "why": "He's shaken, and talking about dreamers who never woke.",
+  "level": "17",
+  "areas": ["Brennock green"],
+  "giver": "Hollis Fenwright",
+  "handIn": "Hollis Fenwright",
+  "after": ["bmlusk02"],
+  "zone": "s6b02igy",
+  "chain": "bmfields"
+}

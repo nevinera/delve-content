@@ -1,0 +1,9 @@
+{
+  "id": "mobhaaky",
+  "creature": "stock/sewer-rat",
+  "at": [11857.3, null, 22807.9],
+  "yaw": 181,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwn70r6"
+}

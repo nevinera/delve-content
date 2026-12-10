@@ -1,0 +1,9 @@
+{
+  "id": "mobkes4s",
+  "creature": "stock/sand-crab",
+  "at": [7325.3, null, 23601.2],
+  "yaw": 114,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwn0o1s"
+}

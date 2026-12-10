@@ -1,0 +1,14 @@
+{
+  "id": "csgsh003",
+  "name": "Cliff-root Pauldrons",
+  "icon": "shoulder-armor",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "shoulders",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "plate"
+}

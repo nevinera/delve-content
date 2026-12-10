@@ -1,0 +1,13 @@
+{
+  "id": "csgbk002",
+  "name": "Tally-keeper's Cloak",
+  "icon": "cape",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "back",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  }
+}

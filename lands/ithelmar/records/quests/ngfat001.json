@@ -1,0 +1,42 @@
+{
+  "id": "ngfat001",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhsigru1",
+  "name": "Fat for the Lamps",
+  "level": 9,
+  "text": {
+    "offer": "Our lamps burn bear fat. The hall's nearly out, and the hunters who'd fetch it are out on the road watching for wolves. There are bears in the hills east of here, past the beck. Bring me six rounds of fat.",
+    "summary": "Bring Sigrun 6 rounds of bear fat from the bears in the western hills, east of Northgate.",
+    "waiting": "East, in the hills. Black bears. Big ones.",
+    "done": "Six. The lamps will burn till spring. Hild will want some for her kitchen. Don't tell her."
+  },
+  "objectives": [
+    {
+      "id": "fat",
+      "bring": "heartland/ngfat001",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "stock/black-bear",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["nhca0035", "nhca001y", "areax6g7"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngwai001"
+      },
+      {
+        "item": "heartland/ngwai002"
+      },
+      {
+        "item": "heartland/ngwai003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

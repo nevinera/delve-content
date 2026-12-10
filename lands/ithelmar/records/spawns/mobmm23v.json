@@ -1,0 +1,9 @@
+{
+  "id": "mobmm23v",
+  "creature": "stock/wolf",
+  "at": [10661.6, null, 18439.1],
+  "yaw": 84,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwndvfs"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "hcappl01",
+  "name": "Hedge Apple",
+  "icon": "throwing-ball",
+  "quality": "common",
+  "itemLevel": 25,
+  "kind": "quest",
+  "description": "A small hard apple from the hedgerow, sour enough to make your eyes water.",
+  "stack": 20
+}

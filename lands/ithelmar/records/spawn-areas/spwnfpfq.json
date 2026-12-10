@@ -1,0 +1,13 @@
+{
+  "id": "spwnfpfq",
+  "area": "nhca001o",
+  "notes": "Wolves, north meadow northwest (camp 9uq1x189)",
+  "spawns": [
+    {
+      "density": 43.3,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 8]
+    }
+  ]
+}

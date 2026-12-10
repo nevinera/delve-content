@@ -1,0 +1,9 @@
+{
+  "id": "mob9qnq9",
+  "creature": "stock/zombie",
+  "at": [6736.4, null, 21863.6],
+  "yaw": 42,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwnnc1i"
+}

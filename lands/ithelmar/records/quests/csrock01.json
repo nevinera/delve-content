@@ -1,0 +1,39 @@
+{
+  "id": "csrock01",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Cold Air",
+  "level": 8,
+  "giver": "nhtarra1",
+  "after": ["csshrin1"],
+  "text": {
+    "offer": "One tunnel runs on past where they've been bowing. Past the glass chamber, Ossie says, down and down. They were still digging it. I'll not send a logger down there. Go to the end of it and tell me what they were digging toward.",
+    "summary": "Go to the end of the deepest tunnel in the diggings, past the glass chamber, and tell Foreman Tarrant what you find.",
+    "waiting": "Past the chamber, down to the end. Then come straight back.",
+    "done": "Singing. Right. No. I'll have stone hauled up and it'll be walled shut before the week's out, and nobody goes past the chamber again. Not for glass, not for anything."
+  },
+  "objectives": [
+    {
+      "id": "rockfall",
+      "use": "objij1ix",
+      "time": 3,
+      "text": "The deepest tunnel's end",
+      "doneText": "The tunnel ends at a fall of fresh rock. Cold, wet air comes through the gaps, smelling of deep water. You put your ear to the stones. Far behind them, something is singing, one long low note, and then another.",
+      "mapAreas": [
+        [
+          [15671, 19259],
+          [15663, 19280],
+          [15641, 19289],
+          [15620, 19280],
+          [15611, 19259],
+          [15620, 19238],
+          [15641, 19229],
+          [15663, 19238]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

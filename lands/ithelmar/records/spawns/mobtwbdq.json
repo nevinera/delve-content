@@ -1,0 +1,9 @@
+{
+  "id": "mobtwbdq",
+  "creature": "stock/bandit-thief",
+  "at": [7278.2, null, 21415.2],
+  "yaw": 317,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnspyt"
+}

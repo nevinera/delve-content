@@ -1,0 +1,9 @@
+{
+  "id": "mobhaugb",
+  "creature": "nhfox001",
+  "at": [13721.2, null, 21122.2],
+  "yaw": 1,
+  "levels": [2, 4],
+  "respawn": 300,
+  "spawnArea": "spwnrng3"
+}

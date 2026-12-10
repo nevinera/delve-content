@@ -1,0 +1,13 @@
+{
+  "name": "The warden",
+  "summary": "Orr reads the copies and sends for Kell, who's gone.",
+  "objectives": "Show Warden Orr the copies.",
+  "why": "She has to see it herself before she can act on it.",
+  "level": "12",
+  "areas": ["Sowerby"],
+  "giver": "Warden Sabine Orr",
+  "handIn": "Warden Sabine Orr",
+  "after": ["swcopy01"],
+  "zone": "s6b02igy",
+  "chain": "swdeeds"
+}

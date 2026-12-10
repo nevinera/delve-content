@@ -1,0 +1,13 @@
+{
+  "name": "The green",
+  "summary": "The preacher and the auditors, both.",
+  "objectives": "Hear Hollis Fenwright on the green, and Auditor Calloway in the mill.",
+  "why": "The miller wants someone with no side in it to hear both.",
+  "level": "14",
+  "areas": ["Brennock green"],
+  "giver": "Miller Tamsin Brennock",
+  "handIn": "Miller Tamsin Brennock",
+  "after": [],
+  "zone": "s6b02igy",
+  "chain": "bmfields"
+}

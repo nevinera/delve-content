@@ -1,0 +1,9 @@
+{
+  "id": "mobhgwor",
+  "creature": "stock/bandit-raider",
+  "at": [13394.7, null, 18768.6],
+  "yaw": 95,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnj5p0"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Slade's band",
+  "summary": "Slade's band camps in the hills east of the valley, on a shelf above the steep foot.",
+  "objectives": "Kill 10 of Slade's band at his camp.",
+  "why": "Hale can't take the garrison off the granary. Thin the band, and Slade will have to come out himself.",
+  "level": "9",
+  "areas": ["Slade's camp"],
+  "giver": "Captain Wystan Hale",
+  "handIn": "Captain Wystan Hale",
+  "chain": "greycoats",
+  "after": ["thtally1"],
+  "zone": "3e5710y9"
+}

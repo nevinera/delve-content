@@ -1,0 +1,19 @@
+{
+  "id": "spwng149",
+  "area": "arealy5t",
+  "notes": "Wildlife over the Coast Meadows",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock/sand-crab",
+      "levels": [5, 6]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/stag",
+      "levels": [5, 6]
+    }
+  ]
+}

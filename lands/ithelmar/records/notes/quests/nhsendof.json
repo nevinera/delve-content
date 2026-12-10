@@ -1,0 +1,13 @@
+{
+  "name": "The Abbey's neighbours",
+  "summary": "The Abbess sends you out along the north shore to Hallam's cross.",
+  "objectives": "Take a bundle of Nell's rushlights to Wenna Hallam at Hallam's cross.",
+  "why": "The Hallams are the Abbey's neighbours and are behind on their tithe, and the Abbess owes them for seed barley. She thinks you've done all the Abbey can teach you.",
+  "level": "4",
+  "areas": ["Wakewell Abbey", "the north shore", "Hallam's cross"],
+  "giver": "Abbess Corra Lind",
+  "handIn": "Wenna Hallam",
+  "chain": "newwoken",
+  "after": ["nhdream1"],
+  "zone": "3e5710y9"
+}

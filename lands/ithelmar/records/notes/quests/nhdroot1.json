@@ -1,0 +1,13 @@
+{
+  "name": "Dreamroot",
+  "summary": "Nell's sleeping draught needs dreamroot, which grows only in the falls pool's shallows.",
+  "objectives": "Gather 5 dreamroot in the falls pool's shallows.",
+  "why": "Aubin has asked for a draught for you. Dreamroot only grows where the Dream's water runs, and the wisps make Nell's skin crawl.",
+  "level": "2",
+  "areas": ["the falls pool"],
+  "giver": "Keeper Nell Sallow",
+  "handIn": "Keeper Nell Sallow",
+  "chain": "newwoken",
+  "after": ["nhrushes"],
+  "zone": "3e5710y9"
+}

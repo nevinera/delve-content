@@ -1,0 +1,41 @@
+{
+  "id": "csline01",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "A No-cut Line",
+  "level": 9,
+  "giver": "nhithri1",
+  "turnIn": "nhtarra1",
+  "after": ["csroots1"],
+  "given": [
+    {
+      "item": "heartland/csline01"
+    }
+  ],
+  "text": {
+    "offer": "This cord is the line. Below it, your foreman may cut what he likes. Above it, not one tree. Where it turns, I have tied a leaf, and I will put my own marks on the trunks tonight. Take it to him. Tell him what you saw. If the line holds, the arrows stop.",
+    "summary": "Take Ithriel's marked cord to Foreman Tarrant, and tell him where her line runs and what you saw on the ledge.",
+    "waiting": "Take it down to him. I will be watching.",
+    "done": "A line. Above it, nothing. Do you know what that does to the quota? The Council will have my hide. ...And a cliff on the cook tent would cost more than a short year. Fine. Fine! Tell her the line holds. Gods, I need a drink."
+  },
+  "objectives": [
+    {
+      "id": "cord",
+      "bring": "heartland/csline01",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/csgsh001"
+      },
+      {
+        "item": "heartland/csgsh002"
+      },
+      {
+        "item": "heartland/csgsh003"
+      }
+    ]
+  }
+}

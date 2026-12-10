@@ -1,0 +1,13 @@
+{
+  "id": "spwno4ef",
+  "area": "areaszq1",
+  "notes": "Wildlife over Brightford Pass",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [6, 7]
+    }
+  ]
+}

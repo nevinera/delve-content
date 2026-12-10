@@ -1,0 +1,9 @@
+{
+  "id": "mob8or81",
+  "creature": "stock/stag",
+  "at": [6533.1, null, 24871.1],
+  "yaw": 48,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnplc7"
+}

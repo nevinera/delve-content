@@ -1,0 +1,13 @@
+{
+  "id": "spwnfwol",
+  "area": "nhca0007",
+  "notes": "Old Bristle's wallow (camp 0kgnoj78)",
+  "spawns": [
+    {
+      "density": 34.3,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [5, 5]
+    }
+  ]
+}

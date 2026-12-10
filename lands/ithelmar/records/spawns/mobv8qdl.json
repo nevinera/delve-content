@@ -1,0 +1,9 @@
+{
+  "id": "mobv8qdl",
+  "creature": "stock/bandit-raider",
+  "at": [12679.5, null, 18105.9],
+  "yaw": 3,
+  "levels": [10, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrol8"
+}

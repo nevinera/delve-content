@@ -1,0 +1,9 @@
+{
+  "id": "mobxtjoe",
+  "creature": "stock/stag",
+  "at": [6885.6, null, 24065.4],
+  "yaw": 139,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnplc7"
+}

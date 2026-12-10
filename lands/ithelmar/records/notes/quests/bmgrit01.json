@@ -1,0 +1,12 @@
+{
+  "name": "Millstone grit",
+  "summary": "Stones for the mill.",
+  "objectives": "Gather 8 good stones from the brook bed.",
+  "why": "The stones are worn, and the mill's grinding for half the south.",
+  "level": "16",
+  "areas": ["The mill brook"],
+  "giver": "Miller Tamsin Brennock",
+  "handIn": "Miller Tamsin Brennock",
+  "after": [],
+  "zone": "s6b02igy"
+}

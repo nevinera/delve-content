@@ -1,0 +1,9 @@
+{
+  "id": "mob1zumu",
+  "creature": "stock/stag",
+  "at": [13809.3, null, 16299.2],
+  "yaw": 204,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrqm0"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ngbear01",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhsigru1",
+  "name": "The Hill Bear",
+  "level": 9,
+  "after": ["ngcalf01"],
+  "text": {
+    "offer": "A bear came down out of the crags and took a calf from under the palisade. From under the wall. The wolves follow it, eat what it leaves. Kill the bear and the wolves scatter. Its den is up in the crags north-east, above the north road. Bring me its hide.",
+    "summary": "Kill the hill bear in its den in the crags above the north road, north-east of Northgate, and bring Sigrun its hide.",
+    "waiting": "Up in the crags, above the road. A hole in the rock. You'll smell it first.",
+    "done": "That's him. Grey round the mouth. He's been up there longer than I've been herding. Both herds owe you now. The same hunter. That's a thing to build on."
+  },
+  "objectives": [
+    {
+      "id": "hide",
+      "bring": "heartland/nghide01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "nghbear1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [8330, 17866],
+          [8321, 17887],
+          [8300, 17896],
+          [8279, 17887],
+          [8270, 17866],
+          [8279, 17845],
+          [8300, 17836],
+          [8321, 17845]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngche001"
+      },
+      {
+        "item": "heartland/ngche002"
+      },
+      {
+        "item": "heartland/ngche003"
+      }
+    ]
+  }
+}

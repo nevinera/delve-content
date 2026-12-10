@@ -1,0 +1,28 @@
+{
+  "id": "nhsalve1",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Nell's Salve",
+  "level": 2,
+  "giver": "nhnell01",
+  "turnIn": "nhpell01",
+  "after": ["nhwisps1", "nhdroot1"],
+  "given": [
+    {
+      "item": "heartland/nhsalv01"
+    }
+  ],
+  "text": {
+    "offer": "That assessor. Limps like a three-legged dog. I don't care for the Council, but I'll not watch a man hobble. Comfrey and arnica, that tin. Give it him for the knee. And don't say it's from me.",
+    "summary": "Take Nell's salve to Assessor Pell Duvane.",
+    "waiting": "Well? Go on. Before I change my mind.",
+    "done": "For the knee? That's kind. Very kind. Who should I thank? No? Then I'll thank you, and perhaps you'll pass it along."
+  },
+  "objectives": [
+    {
+      "id": "salve",
+      "bring": "heartland/nhsalv01",
+      "count": 1
+    }
+  ]
+}

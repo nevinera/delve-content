@@ -1,0 +1,25 @@
+{
+  "id": "spwnesyj",
+  "area": "area7kkm",
+  "notes": "Wildlife over the Prow Ponds",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [4, 6]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/stag",
+      "levels": [4, 6]
+    },
+    {
+      "density": 0.5,
+      "respawn": 300,
+      "creature": "stock/frog",
+      "levels": [4, 6]
+    }
+  ]
+}

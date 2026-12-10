@@ -1,0 +1,9 @@
+{
+  "id": "mobbasnz",
+  "creature": "nhfry001",
+  "at": [14826.3, null, 23259.3],
+  "yaw": 229,
+  "levels": [3, 3],
+  "respawn": 300,
+  "spawnArea": "spwn3ppi"
+}

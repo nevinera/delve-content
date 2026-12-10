@@ -1,0 +1,15 @@
+{
+  "name": "Northgate",
+  "what": "A palisaded trading post shared with Nordish herders.",
+  "where": "On the coast plain under the north-west crags, where Northgate beck comes down to the north stream, on the north road up the coast to the Northwest coast.",
+  "mood": "Friendly and competing. Nordish herds push south into Angean pasture.",
+  "people": ["Ottar Haldsson, Nordish trader, genial and slippery", "Sigrun Asa's-daughter, Nordish herder", "Arnbjorn the skald", "Hild Gunnar's-daughter, the alewife"],
+  "lines": ["The north road (8-10): the pasture fight, wolves from the hills, and the tithe's skimmed grain in Ottar's wagon"],
+  "nearby": ["North road wolves", "The hill bear that took a calf"],
+  "forces": "The Nordish herders' locus.",
+  "breadcrumbs": ["A sideways nod to the Northwest coast (18-28), not a quest to go now"],
+  "quests": "About 5.",
+  "site": "The beck's bank on the flat below the crags, a short walk from the sea.",
+  "situation": "A gap: the north road's only easy way between the crags and the sea.",
+  "scene": "A log palisade on the beck's bank below the crags, with gates on the north road, the south road from the farms and the river road from the east, and towers at its north-east and south-west corners. Inside, the roads meet by a rune stone the Nordish raised at the north gate. Hild Gunnar's-daughter's alehouse stands on the west side, where Arnbjorn the skald sings for his drink, and Ottar Haldsson's trading hall south of it, with barrels, sacks and his handcart in the yard. The Nordish herders camp in the north-east corner in big tents round a fire, with Sigrun Asa's-daughter, and their calves are penned in the south-east corner by a trough and a haystack. A well stands between. The graveyard lies outside the west wall, toward the sea, off the road."
+}

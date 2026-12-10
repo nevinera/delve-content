@@ -1,0 +1,14 @@
+{
+  "id": "nhgha003",
+  "name": "Abbey Gauntlets",
+  "icon": "gauntlet",
+  "quality": "uncommon",
+  "itemLevel": 15,
+  "requiredLevel": 2,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "plate"
+}

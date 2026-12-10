@@ -1,0 +1,25 @@
+{
+  "id": "spwn70r6",
+  "area": "areath9u",
+  "notes": "Wildlife over the Barley Fields",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [4, 5]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/sewer-rat",
+      "levels": [4, 5]
+    },
+    {
+      "density": 0.5,
+      "respawn": 300,
+      "creature": "stock/crow",
+      "levels": [4, 5]
+    }
+  ]
+}

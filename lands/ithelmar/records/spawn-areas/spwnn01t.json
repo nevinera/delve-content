@@ -1,0 +1,13 @@
+{
+  "id": "spwnn01t",
+  "area": "nhca002t",
+  "notes": "Frogs by coast meadows east (camp 2v1nnfc2)",
+  "spawns": [
+    {
+      "density": 26.4,
+      "respawn": 300,
+      "creature": "stock/frog",
+      "levels": [5, 6]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "style": "natural",
+  "width": 16,
+  "length": 64,
+  "slope": "down",
+  "id": "e5",
+  "net": "bears-den",
+  "yaw": 180,
+  "mouth": [8300, 95.75, 18000],
+  "carved": {
+    "style": "natural",
+    "width": 16,
+    "length": 64,
+    "slope": "down",
+    "id": "e5",
+    "net": "bears-den",
+    "yaw": 180,
+    "mouth": [8300, 95.75, 18000]
+  }
+}

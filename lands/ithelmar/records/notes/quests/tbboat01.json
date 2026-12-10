@@ -1,0 +1,13 @@
+{
+  "name": "The boatmaster",
+  "summary": "The smugglers' boatmaster gives himself up.",
+  "objectives": "Defeat the smugglers' boatmaster, who yields.",
+  "why": "He runs the camp, and the bargemen want him handed over, not floating.",
+  "level": "16",
+  "areas": ["The reed camp"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": ["tbreed01"],
+  "zone": "s6b02igy",
+  "chain": "tbtoll"
+}

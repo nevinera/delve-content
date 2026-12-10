@@ -1,0 +1,9 @@
+{
+  "id": "mobjcirm",
+  "creature": "stock/bandit-archer",
+  "at": [7369.9, null, 21415.2],
+  "yaw": 143,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnspyt"
+}

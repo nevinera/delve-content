@@ -1,0 +1,13 @@
+{
+  "name": "A verse for the meadow",
+  "summary": "Sigrun wants the meadow shared, and wants it said where both sides will hear.",
+  "objectives": "Tell Arnbjorn the skald about the stones, the calves and the bear.",
+  "why": "A song is how the Nordish keep a promise. Arnbjorn makes the verse, and sings of the coast to the north-west while he's at it, where the old songs came from.",
+  "level": "9",
+  "areas": ["Northgate"],
+  "giver": "Sigrun Asa's-daughter",
+  "handIn": "Arnbjorn the skald",
+  "chain": "northroad",
+  "after": ["ngbear01"],
+  "zone": "3e5710y9"
+}

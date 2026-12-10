@@ -1,0 +1,9 @@
+{
+  "id": "mobt07yc",
+  "creature": "stock/sand-crab",
+  "at": [6965.1, null, 17866.2],
+  "yaw": 279,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnpnzu"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Iron for a bell",
+  "summary": "Ludo has the Hallams' shrine bell, bought from the militia for the gap. He'll trade it for its weight in iron.",
+  "objectives": "Gather 6 lots of old iron from the wrecked carts along the north road.",
+  "why": "Ludo sells by weight and can't sell a bell anyone would recognise. He'd sooner have iron, and you'd sooner the Hallams had their bell.",
+  "level": "6",
+  "areas": ["the north road"],
+  "giver": "Ludo Crake",
+  "handIn": "Ludo Crake",
+  "after": [],
+  "zone": "3e5710y9"
+}

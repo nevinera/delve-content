@@ -1,0 +1,9 @@
+{
+  "id": "mobxgut2",
+  "creature": "stock/stag",
+  "at": [6231, null, 24065.4],
+  "yaw": 203,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnplc7"
+}

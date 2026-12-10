@@ -1,0 +1,13 @@
+{
+  "name": "Moved, not punished",
+  "summary": "Varn only followed his orders, and Odile won't hang a clerk for them.",
+  "objectives": "Take the reeve's order to Varn Ostrey: he's to keep the Abbey's books with Assessor Duvane.",
+  "why": "Odile thinks the scales were set by someone above Varn, and a frightened clerk out of the way is safer than one in a cell. Where the extra grain went is still open.",
+  "level": "7",
+  "areas": ["Brightford"],
+  "giver": "Reeve Odile Marchbank",
+  "handIn": "Varn Ostrey",
+  "chain": "tithe",
+  "after": ["bfledger"],
+  "zone": "3e5710y9"
+}

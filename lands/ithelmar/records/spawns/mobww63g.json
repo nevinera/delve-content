@@ -1,0 +1,9 @@
+{
+  "id": "mobww63g",
+  "creature": "stock/wolf",
+  "at": [8665, null, 17426.7],
+  "yaw": 47,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnqxlu"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwntlb8",
+  "area": "nhca0009",
+  "notes": "South bank wolves (camp 1uy4ocha)",
+  "spawns": [
+    {
+      "density": 34.2,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [6, 6]
+    }
+  ]
+}

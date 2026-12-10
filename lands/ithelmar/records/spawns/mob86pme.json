@@ -1,0 +1,9 @@
+{
+  "id": "mob86pme",
+  "creature": "stock/bandit-raider",
+  "at": [12322.3, null, 18633.4],
+  "yaw": 213,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwn6w2d"
+}

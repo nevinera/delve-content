@@ -1,0 +1,14 @@
+{
+  "id": "slab2mdm",
+  "at": [9251.57, 28.6, 18816.49],
+  "turn": [-179, 2.16, 0],
+  "outline": [
+    [-7, 0],
+    [7, 0],
+    [7, 27.82],
+    [-7, 27.82]
+  ],
+  "thickness": 0.6,
+  "surface": "floorboards",
+  "road": "roadg7vm"
+}

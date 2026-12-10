@@ -1,0 +1,19 @@
+{
+  "id": "spwnysth",
+  "area": "nhca000b",
+  "notes": "Kobold diggers (camp 4fp17dik)",
+  "spawns": [
+    {
+      "density": 26,
+      "respawn": 240,
+      "creature": "csdigr01",
+      "levels": [6, 7]
+    },
+    {
+      "density": 8,
+      "respawn": 240,
+      "creature": "stock/kobold-slinger",
+      "levels": [6, 7]
+    }
+  ]
+}

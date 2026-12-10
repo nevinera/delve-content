@@ -1,0 +1,70 @@
+{
+  "id": "hcbristl",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "Old Bristle",
+  "level": 5,
+  "giver": "hxwenna1",
+  "after": ["hcboars1"],
+  "text": {
+    "offer": "The young boars follow an old one. Old Bristle, Grandfather calls him. He breaks the hedges to let them through, and he wallows at the edge of the rise, west of here off the Brightford road. Kill him and the rest will keep to the woods. Grandfather wants the tusks over the door. I want the hedges whole.",
+    "summary": "Kill Old Bristle in his wallow at the edge of the rise, west off the Brightford road, and bring back his tusks.",
+    "waiting": "He's big, and he's old. Old means clever.",
+    "done": "Those are his. Grandfather will tell you how he nearly had him once, in the old lord's day. Let him. It's a long story, but it's mostly true."
+  },
+  "objectives": [
+    {
+      "id": "bristle",
+      "kill": "hcbrist1",
+      "count": 1,
+      "mapAreas": [
+        [
+          [10180, 21560],
+          [10171, 21581],
+          [10150, 21590],
+          [10129, 21581],
+          [10120, 21560],
+          [10129, 21539],
+          [10150, 21530],
+          [10171, 21539]
+        ]
+      ]
+    },
+    {
+      "id": "tusks",
+      "bring": "heartland/hctusk01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "hcbrist1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [10180, 21560],
+          [10171, 21581],
+          [10150, 21590],
+          [10129, 21581],
+          [10120, 21560],
+          [10129, 21539],
+          [10150, 21530],
+          [10171, 21539]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/hcgwp001"
+      },
+      {
+        "item": "heartland/hcgwp002"
+      },
+      {
+        "item": "heartland/hcgwp003"
+      }
+    ]
+  }
+}

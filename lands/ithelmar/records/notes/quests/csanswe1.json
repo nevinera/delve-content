@@ -1,0 +1,13 @@
+{
+  "name": "An answer",
+  "summary": "Tarrant wants the arrows answered, and you'd rather talk than shoot.",
+  "objectives": "Take Tarrant's message to the chute's head and wait for whoever comes down.",
+  "why": "Tarrant would sooner know what they want than lose a man finding out. The elven warden Ithriel comes down to the ledge, once.",
+  "level": "8",
+  "areas": ["the chute's ledge"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Ithriel",
+  "chain": "wardens",
+  "after": ["csarrow1"],
+  "zone": "3e5710y9"
+}

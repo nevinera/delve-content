@@ -1,0 +1,18 @@
+{
+  "id": "bfwilma1",
+  "npc": "nhtownfk",
+  "name": "Wilma Rooke",
+  "title": "Apothecary",
+  "dialogue": "bfwilma1",
+  "vendor": {
+    "sells": ["stock/glass-vial", "stock/leaded-vial", "stock/crystal-vial"]
+  },
+  "trains": {
+    "profession": "alchemy",
+    "upTo": "Journeyman"
+  },
+  "at": [8236.9, 8.9, 23911.6],
+  "yaw": 195,
+  "levels": [10, 10],
+  "respawn": 300
+}

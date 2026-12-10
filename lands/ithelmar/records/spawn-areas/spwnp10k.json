@@ -1,0 +1,19 @@
+{
+  "id": "spwnp10k",
+  "area": "areadruf",
+  "notes": "Wildlife over the North Road",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 10]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/stag",
+      "levels": [8, 10]
+    }
+  ]
+}

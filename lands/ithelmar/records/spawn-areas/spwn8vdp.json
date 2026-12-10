@@ -1,0 +1,13 @@
+{
+  "id": "spwn8vdp",
+  "area": "nhca0010",
+  "notes": "Boars by coast pasture east (camp 5to2y3rm)",
+  "spawns": [
+    {
+      "density": 41.4,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [6, 8]
+    }
+  ]
+}

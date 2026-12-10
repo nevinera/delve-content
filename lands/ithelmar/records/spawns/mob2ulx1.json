@@ -1,0 +1,9 @@
+{
+  "id": "mob2ulx1",
+  "creature": "stock/wolf",
+  "at": [7600.7, null, 25051.7],
+  "yaw": 310,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnrpgs"
+}

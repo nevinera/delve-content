@@ -1,0 +1,9 @@
+{
+  "id": "mobrfcli",
+  "creature": "stock/stag",
+  "at": [15184.2, null, 16510.7],
+  "yaw": 219,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrqm0"
+}

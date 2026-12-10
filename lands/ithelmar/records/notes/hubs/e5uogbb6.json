@@ -1,0 +1,15 @@
+{
+  "name": "Brightford",
+  "what": "The zone's town, called Tennelford until the revolution. Inn, vendors, trainers, the reeve's hall, a tithe barn, a militia post with a lock-up, and the Tennelys' statue lying toppled in the square.",
+  "where": "On the south bank of the Lake river at its lowest ford, the way south through the crags to the Southern heartland.",
+  "mood": "Busy and careful. The Council's seat here, and the old guard's memories in the same square.",
+  "people": ["Reeve Odile Marchbank, the Council's reeve", "Varn Ostrey, the tithe collector", "Sergeant Ada Pike, the militia", "Moll Abernathy, the innkeeper", "Old Bertil, the old guard veteran", "Jory Venn, a Greycoat in the lock-up", "Hettie Croft, who wants the statue's plaque kept", "a scrap dealer, who wants it sold"],
+  "lines": ["The tithe (4-9): the reeve's standard, Varn's scales and ledger; Varn is moved, not punished", "The Greycoats (6-10): robbers in grey coats on the north road, and Jory Venn's message"],
+  "nearby": ["The ford: eels and pike", "South bank woods: wolves", "Farms south of the road, for weighing tithe sacks"],
+  "forces": "The Council's locus: requisitions out to every farm and the Abbey, grain wagons out to Tennely Hall.",
+  "breadcrumbs": ["To Cliffside camp: the loggers need hands", "To Tennely Hall: the granary needs a guard", "Out south over the ford to the Southern heartland"],
+  "quests": "About 15.",
+  "site": "Low meadow on the south bank, a few feet over the river, with the south crags behind it.",
+  "situation": "The lowest ford on the Lake river, where the south road over the crags meets the river road to the coast and the way north to the farms.",
+  "scene": "The road comes over the ford from the north-east and turns south past the town. Brightford sits east of the bend round a grass market square, where the Tennelys' statue lies toppled among the stalls: Jessa Thorne's leather and bows, Ludo Crake's scrap, and a well. The reeve's hall closes the square on the east, with the jettied tailor's shop to its north-west, toward the river. Moll Abernathy's inn faces the square from the south, the stone shop stands at its west corner by the road, and town houses, the apothecary's among them, line the lane behind the inn. West of the road the militia post holds the lock-up, with stocks, a banner and a wanted poster out front, and the smithy beside it. The tithe barn stands east of the inn, and the graveyard lies beyond it on the rise, off the road."
+}

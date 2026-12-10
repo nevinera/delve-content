@@ -1,0 +1,8 @@
+{
+  "id": "nhtallow",
+  "creature": "nhtallo1",
+  "at": [15110, 45, 21430],
+  "yaw": 0,
+  "levels": [4, 4],
+  "respawn": 120
+}

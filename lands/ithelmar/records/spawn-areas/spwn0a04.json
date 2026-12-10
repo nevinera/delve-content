@@ -1,0 +1,19 @@
+{
+  "id": "spwn0a04",
+  "area": "areatpt8",
+  "notes": "Wildlife over the South Bank Woods",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [6, 7]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/stag",
+      "levels": [6, 7]
+    }
+  ]
+}

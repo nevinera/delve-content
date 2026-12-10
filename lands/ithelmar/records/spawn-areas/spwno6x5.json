@@ -1,0 +1,13 @@
+{
+  "id": "spwno6x5",
+  "area": "nhca0029",
+  "notes": "Wolves by eastern hills northwest (camp 945elwzr)",
+  "spawns": [
+    {
+      "density": 42.8,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [9, 10]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "bfplaque",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "The Old Lord's Plaque",
+  "level": 6,
+  "giver": "nhhetti1",
+  "text": {
+    "offer": "\"Raised by the people of Tennelford, to the Tennelys, who kept this ford.\" That's what it says. I know it by heart. I never loved them, mind. But this town was Tennelford for a hundred years, and Ludo Crake means to buy that plaque off the Council for the weight of its bronze. I asked Odile, and she's given leave for it to hang in the reeve's hall instead. Only my hands won't manage a crowbar. Take it down off the plinth for me, before Ludo's offer comes through.",
+    "summary": "Take the plaque down from the old lord's toppled statue in the square, with the reeve's leave, before Ludo Crake can buy it.",
+    "waiting": "Off the plinth, gently. Odile's said yes, and I won't give her the chance to change her mind.",
+    "done": "There. \"To the Tennelys, who kept this ford.\" They did keep it, whatever else they did. It'll hang in the reeve's hall. Ludo can have the statue's toes."
+  },
+  "objectives": [
+    {
+      "id": "plaque",
+      "bring": "heartland/bfplaq01",
+      "count": 1,
+      "drops": [
+        {
+          "object": "objrgpch",
+          "chance": 1,
+          "time": 4
+        }
+      ],
+      "mapAreas": [
+        [
+          [8292, 23712],
+          [8283, 23733],
+          [8262, 23742],
+          [8241, 23733],
+          [8232, 23712],
+          [8241, 23691],
+          [8262, 23682],
+          [8283, 23691]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/bfgwr001"
+      },
+      {
+        "item": "heartland/bfgwr002"
+      },
+      {
+        "item": "heartland/bfgwr003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

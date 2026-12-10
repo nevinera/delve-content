@@ -1,0 +1,13 @@
+{
+  "name": "The Abbey's charter",
+  "summary": "The Abbey's charter.",
+  "objectives": "Take the Tennelys' grant of the fields from the miller.",
+  "why": "The grant is in her strongroom, where the old lord left it. She'll give it to someone who'll see it gets to the Abbey.",
+  "level": "15",
+  "areas": ["Brennock mill"],
+  "giver": "Miller Tamsin Brennock",
+  "handIn": "Miller Tamsin Brennock",
+  "after": ["bmgreen1"],
+  "zone": "s6b02igy",
+  "chain": "bmfields"
+}

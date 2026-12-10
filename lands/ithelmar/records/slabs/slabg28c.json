@@ -1,0 +1,22 @@
+{
+  "id": "slabg28c",
+  "at": [14477.83, 44.959999999999994, 22284.17],
+  "turn": [90, 0, 0],
+  "outline": [
+    [0, 0],
+    [0.35, 0],
+    [0.35, 0.35],
+    [0, 0.35]
+  ],
+  "thickness": 11.5,
+  "surface": {
+    "color": "#7a5a3a",
+    "tile": {
+      "image": "biplank0",
+      "every": 3,
+      "jitter": 0.1
+    },
+    "palette": ["#8a6a44", "#7a5a3a"]
+  },
+  "template": "bstru017"
+}

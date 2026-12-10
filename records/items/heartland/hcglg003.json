@@ -1,0 +1,14 @@
+{
+  "id": "hcglg003",
+  "name": "Old Ruin Legguards",
+  "icon": "leg-armor",
+  "quality": "uncommon",
+  "itemLevel": 25,
+  "requiredLevel": 4,
+  "slot": "legs",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "chain"
+}

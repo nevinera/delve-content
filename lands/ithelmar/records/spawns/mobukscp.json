@@ -1,0 +1,9 @@
+{
+  "id": "mobukscp",
+  "creature": "stock/wolf",
+  "at": [8222.3, null, 18324.8],
+  "yaw": 277,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnv5js"
+}

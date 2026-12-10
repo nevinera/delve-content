@@ -1,0 +1,28 @@
+{
+  "id": "csanswe1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "An Answer",
+  "level": 8,
+  "giver": "nhtarra1",
+  "turnIn": "nhithri1",
+  "after": ["csarrow1"],
+  "given": [
+    {
+      "item": "heartland/csmesg01"
+    }
+  ],
+  "text": {
+    "offer": "I'd rather know what they want than lose a man finding out. I've written it down. Take it up to the chute's head and wait. If they're watching the stumps, they'll see you.",
+    "summary": "Take Foreman Tarrant's message to the chute's head, north of the camp, and wait for whoever comes down.",
+    "waiting": "Up to the chute's head. Hold it up where they can see it, I suppose.",
+    "done": "\"No man of mine will lift a bow.\" He writes like a man who means it. I am Ithriel. I keep the high forest, and I have watched your foreman's people cut it for two summers. I did not come down to bargain. I came down to show you something."
+  },
+  "objectives": [
+    {
+      "id": "message",
+      "bring": "heartland/csmesg01",
+      "count": 1
+    }
+  ]
+}

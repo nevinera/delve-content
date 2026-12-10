@@ -1,0 +1,53 @@
+{
+  "id": "nhottar1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Friend! You have the look of someone who needs things. I have things. Funny how that works.",
+      "choices": [
+        {
+          "text": "Show me your things.",
+          "do": "vendor"
+        },
+        {
+          "text": "Where does your grain come from?",
+          "next": "grain"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "grain": {
+      "text": "From the ground, friend! Where else? Ha! Have you tried the smoked herring? Best on the coast. Don't answer, I know it is.",
+      "choices": [
+        {
+          "text": "That isn't an answer.",
+          "next": "hello"
+        }
+      ]
+    },
+    "fair": {
+      "text": "Friend! You told the captain I trade fair? Twice? Good. I'm buying my grain off farmers now. Honest farmers. It's dull. Have some herring.",
+      "choices": [
+        {
+          "text": "Show me your things.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "fair",
+      "when": {
+        "finished": ["ngbill01"]
+      }
+    }
+  ]
+}

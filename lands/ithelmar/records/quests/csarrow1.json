@@ -1,0 +1,67 @@
+{
+  "id": "csarrow1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Arrows at the Chute",
+  "level": 7,
+  "giver": "nhtarra1",
+  "text": {
+    "offer": "Chute's stopped. Every time a man goes up to the head of it, arrows come down off the cliff top. Never hit anyone. Not yet. But no one'll go up, and the quota's due. You go. The chute's head is up the slope, north of camp, under the cliff. See what they're shooting at.",
+    "summary": "Climb to the chute's head, north of Cliffside camp under the cliff, and find what the arrows are aimed at.",
+    "waiting": "Up the slope behind camp. Keep your head down.",
+    "done": "The stumps. Only the stumps, the newest cut, every arrow. Not one in a man, not one in the chute. Somebody up there's telling us something. I wish they'd just say it."
+  },
+  "objectives": [
+    {
+      "id": "stumps",
+      "use": "pool:stumps",
+      "count": 3,
+      "time": 2,
+      "text": "Arrow-struck stumps looked at",
+      "doneText": "Another stump, cut this season, the sap still wet. Three arrows stand in it, fletched with grey feathers, in a tight ring round the heart of the wood.",
+      "mapAreas": ["pool:stumps"]
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "stumps",
+      "type": "built:bmill006",
+      "show": 4,
+      "spots": [
+        {
+          "at": [14030, 18615],
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "at": [14055, 18640],
+          "yaw": 1.7,
+          "scale": 1
+        },
+        {
+          "at": [14120, 18630],
+          "yaw": 3.4,
+          "scale": 1
+        },
+        {
+          "at": [14150, 18605],
+          "yaw": 5.1,
+          "scale": 1
+        },
+        {
+          "at": [14010, 18590],
+          "yaw": 0.5199999999999996,
+          "scale": 1
+        },
+        {
+          "at": [14175, 18640],
+          "yaw": 2.22,
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

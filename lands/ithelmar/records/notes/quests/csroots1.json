@@ -1,0 +1,13 @@
+{
+  "name": "What holds the cliff",
+  "summary": "Ithriel says the camp is cutting the trees that hold the cliff together.",
+  "objectives": "Look at 3 places along the ledge where the ground has slumped since the cutting began.",
+  "why": "She won't argue with loggers, only show them. The roots go down into the cliff, and where the trees came out, the rock is coming away.",
+  "level": "9",
+  "areas": ["the chute's ledge", "the cliff foot"],
+  "giver": "Ithriel",
+  "handIn": "Ithriel",
+  "chain": "wardens",
+  "after": ["csanswe1"],
+  "zone": "3e5710y9"
+}

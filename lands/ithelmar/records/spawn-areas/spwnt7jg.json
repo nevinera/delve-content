@@ -1,0 +1,25 @@
+{
+  "id": "spwnt7jg",
+  "area": "nhca0036",
+  "notes": "Kobolds, loggers' valley west 3 (camp 7dbfycqm)",
+  "spawns": [
+    {
+      "density": 15.1,
+      "respawn": 300,
+      "creature": "stock/kobold-spearman",
+      "levels": [6, 7]
+    },
+    {
+      "density": 15.1,
+      "respawn": 300,
+      "creature": "stock/kobold-slinger",
+      "levels": [6, 7]
+    },
+    {
+      "density": 7.5,
+      "respawn": 300,
+      "creature": "stock/kobold-geomancer",
+      "levels": [6, 7]
+    }
+  ]
+}

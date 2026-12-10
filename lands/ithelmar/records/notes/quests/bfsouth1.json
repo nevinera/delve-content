@@ -1,0 +1,13 @@
+{
+  "name": "Farms south of the road",
+  "summary": "If Varn's scales are light for the Hallams, they're light for everyone.",
+  "objectives": "Ask the 3 farms south of the road what Varn's scales made of their sacks.",
+  "why": "Odile needs more than one farm before she brings it to the Council. Each farm was counted short by the same tenth.",
+  "level": "6",
+  "areas": ["the farms south of the road"],
+  "giver": "Reeve Odile Marchbank",
+  "handIn": "Reeve Odile Marchbank",
+  "chain": "tithe",
+  "after": ["bfstand1"],
+  "zone": "3e5710y9"
+}

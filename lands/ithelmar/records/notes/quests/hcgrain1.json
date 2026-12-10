@@ -1,0 +1,13 @@
+{
+  "name": "Grain on the step",
+  "summary": "Some mornings there's a sack of grain on the Hallams' step, and nobody saw who left it.",
+  "objectives": "Search the hedge gap behind the shrine, where whoever leaves the grain comes and goes, and bring Tobin what you find.",
+  "why": "Tobin wants to know who's feeding them before the Council asks. You find a torn scrap of grey wool. Tobin knows Tennely grey, says it's \"a kindness from the old days\", and won't say more.",
+  "level": "6",
+  "areas": ["Hallam's cross", "the hedges"],
+  "giver": "Grandsire Tobin Hallam",
+  "handIn": "Grandsire Tobin Hallam",
+  "chain": "greycoats",
+  "after": ["hcapples"],
+  "zone": "3e5710y9"
+}

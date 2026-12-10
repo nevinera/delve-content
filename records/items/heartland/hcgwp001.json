@@ -1,0 +1,14 @@
+{
+  "id": "hcgwp001",
+  "name": "Hedger's Billhook",
+  "icon": "battle-axe",
+  "quality": "uncommon",
+  "itemLevel": 25,
+  "requiredLevel": 4,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "axe"
+}

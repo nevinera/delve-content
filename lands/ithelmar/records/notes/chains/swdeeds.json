@@ -1,0 +1,6 @@
+{
+  "name": "The deeds (10-13)",
+  "zone": "s6b02igy",
+  "summary": "At Sowerby the land office's deeds don't match the fields: two farmers hold deeds to one strip, two boundary stones have been moved, and the office's own copy-book shows the land clerk Ambrose Kell selling fields twice, until he runs for a boat on the coast road and Warden Orr puts the fields right; against the Council's land office, its cause found as Kell.",
+  "quests": ["swdeeds1", "swstone1", "swcopy01", "sworr002", "swkell02", "swright1"]
+}

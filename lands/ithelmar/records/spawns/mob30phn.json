@@ -1,0 +1,9 @@
+{
+  "id": "mob30phn",
+  "creature": "stock/stag",
+  "at": [13193.1, null, 23428.6],
+  "yaw": 113,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwntznv"
+}

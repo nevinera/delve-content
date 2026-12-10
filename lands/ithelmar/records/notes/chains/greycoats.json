@@ -1,0 +1,6 @@
+{
+  "name": "The Greycoats (6-10)",
+  "zone": "3e5710y9",
+  "summary": "Grain left on Hallam's step by someone in a grey coat, robbers in grey coats on the north road and Jory Venn's message from Brightford's lock-up show two sets of grey coats, and the trail runs north to Tennely Hall, Slade's tally and his hill camp, until Slade is dealt with and the Greycoats' captain thanks you at the burned lodge with a letter that names the heir; against Slade's band, its locus dealt with.",
+  "quests": ["hcgrain1", "bfrobber", "bfjory01", "bfjory02", "thtally1", "thcamp01", "thslade1", "thlodge1"]
+}

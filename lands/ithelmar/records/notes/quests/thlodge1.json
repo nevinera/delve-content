@@ -1,0 +1,13 @@
+{
+  "name": "The burned lodge",
+  "summary": "Hale quietly asks you to take Slade's book somewhere he can't be seen going.",
+  "objectives": "Take Slade's tally book to Captain Elsbet Rook at the burned hunting lodge.",
+  "why": "The book clears the Greycoats, and Hale served with Rook before the revolution. Rook thanks you with a letter that names the Tennely heir, and asks you to keep it.",
+  "level": "10",
+  "areas": ["the burned lodge"],
+  "giver": "Captain Wystan Hale",
+  "handIn": "Captain Elsbet Rook",
+  "chain": "greycoats",
+  "after": ["thslade1"],
+  "zone": "3e5710y9"
+}

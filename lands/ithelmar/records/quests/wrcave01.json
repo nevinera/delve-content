@@ -1,0 +1,68 @@
+{
+  "id": "wrcave01",
+  "zone": "3e5710y9",
+  "hub": "ytkenc47",
+  "giver": "wrmarra1",
+  "name": "The Sea-Cave",
+  "level": 7,
+  "after": ["wrwreck1"],
+  "text": {
+    "offer": "A cave, then. I don't like it. Nothing good ever sat in a cave and waited. Go in and find out who's in there, and what they're doing with my beach. Look, don't fight, if you can help it. I want to know what we're dealing with first.",
+    "summary": "Go into the sea-cave under Gull Head, by the hole on its south slope above the Old Wreck, find out who is raising the dead, and tell Marra.",
+    "waiting": "Follow the footprints up from the wreck. They go in through a hole in the turf, on the south slope of Gull Head.",
+    "done": "Show me that. No. No, I know this hand. I taught him his letters at my kitchen table. Corwin. My grandson. He went off to the city to study, and he wrote that he was doing well. He wrote that every month."
+  },
+  "objectives": [
+    {
+      "id": "bones",
+      "use": "objbo09s",
+      "time": 2,
+      "text": "Bones in the passage",
+      "doneText": "Bones from the wreck lie in a heap in the passage, sorted, as if someone had been choosing among them.",
+      "mapAreas": [
+        [
+          [6724, 22378],
+          [6715, 22399],
+          [6694, 22408],
+          [6673, 22399],
+          [6664, 22378],
+          [6673, 22357],
+          [6694, 22348],
+          [6715, 22357]
+        ]
+      ]
+    },
+    {
+      "id": "notes",
+      "use": "objl6vev",
+      "time": 3,
+      "text": "Notes on a lectern",
+      "doneText": "Notes in a neat, schoolroom hand: what the drowned can be made to do, what they can't, and how many he managed last night. Each page is signed C. Tidwell. From further in, someone reads aloud, and stumbles, and starts again.",
+      "mapAreas": [
+        [
+          [6752, 22250],
+          [6743, 22271],
+          [6722, 22280],
+          [6701, 22271],
+          [6692, 22250],
+          [6701, 22229],
+          [6722, 22220],
+          [6743, 22229]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/wrgle001"
+      },
+      {
+        "item": "heartland/wrgle002"
+      },
+      {
+        "item": "heartland/wrgle003"
+      }
+    ]
+  }
+}

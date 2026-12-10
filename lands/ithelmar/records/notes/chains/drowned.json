@@ -1,0 +1,6 @@
+{
+  "name": "The drowned dead (6-8)",
+  "zone": "3e5710y9",
+  "summary": "At Wrackholm the dead walk up out of the sea from an old wreck. The trail leads to the sea-cave under Gull Head, where Marra's grandson Corwin, a weak necromancer, is raising them.",
+  "quests": ["wrbeach1", "wrwreck1", "wrcave01", "wrcorwn1"]
+}

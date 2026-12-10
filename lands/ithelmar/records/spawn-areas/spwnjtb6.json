@@ -1,0 +1,13 @@
+{
+  "id": "spwnjtb6",
+  "area": "nhca003f",
+  "notes": "Spiders, rise southwest 3 (camp 6tiuy0me)",
+  "spawns": [
+    {
+      "density": 45.1,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [5, 6]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwnk1sc",
+  "area": "nhca0024",
+  "notes": "Frogs by coast meadows southeast 3 (camp q77h95wz)",
+  "spawns": [
+    {
+      "density": 33.4,
+      "respawn": 300,
+      "creature": "stock/frog",
+      "levels": [5, 6]
+    }
+  ]
+}

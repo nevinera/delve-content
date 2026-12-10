@@ -1,0 +1,9 @@
+{
+  "id": "mobe1cya",
+  "creature": "nhfox001",
+  "at": [13231, null, 20938.4],
+  "yaw": 146,
+  "levels": [2, 4],
+  "respawn": 300,
+  "spawnArea": "spwnrng3"
+}

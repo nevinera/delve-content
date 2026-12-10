@@ -1,0 +1,12 @@
+{
+  "name": "Over the ford",
+  "summary": "A letter from Brightford's reeve to the land office in Sowerby.",
+  "objectives": "Take Reeve Marchbank's letter to Warden Orr at the land office in Sowerby.",
+  "why": "The reeve owes the land office a report on the Northern heartland's farms, and you're going south anyway.",
+  "level": "10",
+  "areas": ["Sowerby"],
+  "giver": "Reeve Odile Marchbank",
+  "handIn": "Warden Sabine Orr",
+  "after": [],
+  "zone": "s6b02igy"
+}

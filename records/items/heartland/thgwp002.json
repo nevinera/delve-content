@@ -1,0 +1,14 @@
+{
+  "id": "thgwp002",
+  "name": "Slade's Grey Blade",
+  "icon": "broadsword",
+  "quality": "uncommon",
+  "itemLevel": 50,
+  "requiredLevel": 9,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "sword"
+}

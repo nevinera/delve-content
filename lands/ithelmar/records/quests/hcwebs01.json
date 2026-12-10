@@ -1,0 +1,105 @@
+{
+  "id": "hcwebs01",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "Webs in the Ruin",
+  "level": 5,
+  "giver": "nhtobin1",
+  "given": [
+    {
+      "item": "heartland/hctorch1"
+    }
+  ],
+  "text": {
+    "offer": "We graze the sheep down by Crumbling Ruin in summer, out west at the rise's south-west foot. Did, I should say. Two ewes last year, wrapped up and hung like hams. Spiders. The ruin's full of their webs. Take this torch and burn out the nests, five of them, and I'll put the flock back. I'd go myself, but my knees have opinions.",
+    "summary": "Burn 5 web nests in and round Crumbling Ruin, west at the rise's south-west foot, with Tobin's torch.",
+    "waiting": "Burn them right through. Half a web's a whole spider.",
+    "done": "All five? Then the sheep go down next week. That ruin was old when I was a boy, you know, and my grandfather never knew what it had been. Something holy, he thought. Holy or not, it's ours to graze."
+  },
+  "objectives": [
+    {
+      "id": "nests",
+      "act": [
+        {
+          "item": "heartland/hctorch1",
+          "pool": "nests"
+        }
+      ],
+      "count": 5,
+      "text": "Web nests burned",
+      "mapAreas": ["pool:nests"]
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "nests",
+      "type": "built:bwood013",
+      "show": 5,
+      "spots": [
+        {
+          "at": [8903, 22080],
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "at": [8926, 22071],
+          "yaw": 1.3,
+          "scale": 1
+        },
+        {
+          "at": [8880, 22068],
+          "yaw": 2.6,
+          "scale": 1
+        },
+        {
+          "at": [8947, 22090],
+          "yaw": 3.9,
+          "scale": 1
+        },
+        {
+          "at": [8905, 22117],
+          "yaw": 5.2,
+          "scale": 1
+        },
+        {
+          "at": [8868, 22102],
+          "yaw": 0.21999999999999975,
+          "scale": 1
+        },
+        {
+          "at": [8955, 22072],
+          "yaw": 1.5200000000000005,
+          "scale": 1
+        },
+        {
+          "at": [8930, 22042],
+          "yaw": 2.8199999999999994,
+          "scale": 1
+        },
+        {
+          "at": [8890, 22045],
+          "yaw": 4.12,
+          "scale": 1
+        },
+        {
+          "at": [8858, 22082],
+          "yaw": 5.420000000000001,
+          "scale": 1
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/hcglg001"
+      },
+      {
+        "item": "heartland/hcglg002"
+      },
+      {
+        "item": "heartland/hcglg003"
+      }
+    ]
+  }
+}

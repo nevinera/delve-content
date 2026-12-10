@@ -1,0 +1,9 @@
+{
+  "id": "mobunwv0",
+  "creature": "stock/rabbit",
+  "at": [13782.5, null, 21796.1],
+  "yaw": 273,
+  "levels": [2, 4],
+  "respawn": 300,
+  "spawnArea": "spwnrng3"
+}

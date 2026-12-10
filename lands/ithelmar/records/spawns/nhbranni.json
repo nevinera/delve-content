@@ -1,0 +1,11 @@
+{
+  "id": "nhbranni",
+  "npc": "wkwarden",
+  "name": "Keeper Brannick",
+  "title": "Warden",
+  "at": [14760, null, 22075],
+  "yaw": 200,
+  "levels": [14, 14],
+  "respawn": 300,
+  "dialogue": "nhbranni"
+}

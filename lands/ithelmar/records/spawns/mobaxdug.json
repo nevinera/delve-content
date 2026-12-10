@@ -1,0 +1,9 @@
+{
+  "id": "mobaxdug",
+  "creature": "hcrat001",
+  "at": [10916.7, null, 21184.1],
+  "yaw": 96,
+  "levels": [4, 4],
+  "respawn": 120,
+  "spawnArea": "spwnxcla"
+}

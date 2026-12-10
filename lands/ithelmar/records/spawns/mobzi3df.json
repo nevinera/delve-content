@@ -1,0 +1,9 @@
+{
+  "id": "mobzi3df",
+  "creature": "stock/cave-spider",
+  "at": [9457.3, null, 19585.2],
+  "yaw": 42,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnwdm6"
+}

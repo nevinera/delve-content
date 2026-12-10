@@ -1,0 +1,9 @@
+{
+  "id": "mobrlecj",
+  "creature": "stock/eel",
+  "at": [8764.4, null, 23697.4],
+  "yaw": 99,
+  "levels": [5, 5],
+  "respawn": 300,
+  "spawnArea": "spwnnkdi"
+}

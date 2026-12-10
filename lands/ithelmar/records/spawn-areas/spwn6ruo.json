@@ -1,0 +1,13 @@
+{
+  "id": "spwn6ruo",
+  "area": "nhca001f",
+  "notes": "Crows by barley south (camp x5u8voau)",
+  "spawns": [
+    {
+      "density": 32.6,
+      "respawn": 300,
+      "creature": "stock/crow",
+      "levels": [4, 5]
+    }
+  ]
+}

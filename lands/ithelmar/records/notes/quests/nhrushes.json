@@ -1,0 +1,13 @@
+{
+  "name": "Rushlights",
+  "summary": "The chapel's candles keep going missing, so Nell makes rushlights.",
+  "objectives": "Gather 8 lamp rushes along the lakeshore.",
+  "why": "Rushes dipped in fat burn nearly as well as candles, and nobody steals them. Nell can't leave the herb garden to cut them herself.",
+  "level": "1",
+  "areas": ["the lakeshore"],
+  "giver": "Keeper Nell Sallow",
+  "handIn": "Keeper Nell Sallow",
+  "chain": "newwoken",
+  "after": ["nhcometo"],
+  "zone": "3e5710y9"
+}

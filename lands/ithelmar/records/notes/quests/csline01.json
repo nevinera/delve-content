@@ -1,0 +1,13 @@
+{
+  "name": "A no-cut line",
+  "summary": "Ithriel marks a line the loggers mustn't cut past.",
+  "objectives": "Tell Foreman Tarrant where Ithriel's line runs, and what you saw on the ledge.",
+  "why": "The arrows stop if the line holds. Tarrant swears at the Council's quota and agrees, since a falling cliff costs more than a short year.",
+  "level": "9",
+  "areas": ["Cliffside camp"],
+  "giver": "Ithriel",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "wardens",
+  "after": ["csroots1"],
+  "zone": "3e5710y9"
+}

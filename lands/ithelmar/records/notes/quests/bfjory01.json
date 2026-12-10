@@ -1,0 +1,13 @@
+{
+  "name": "The man in the lock-up",
+  "summary": "Old Bertil says the north road's robbers aren't Greycoats, and Jory Venn can prove it.",
+  "objectives": "Take a robber's grey coat to Jory Venn in the lock-up.",
+  "why": "Bertil visits Jory, who was taken for a robbery he didn't do. Jory turns the coat in his hands: the dye's wrong, the cut's wrong, it's made to look like Tennely grey.",
+  "level": "7",
+  "areas": ["Brightford"],
+  "giver": "Old Bertil",
+  "handIn": "Jory Venn",
+  "chain": "greycoats",
+  "after": ["bfrobber"],
+  "zone": "3e5710y9"
+}

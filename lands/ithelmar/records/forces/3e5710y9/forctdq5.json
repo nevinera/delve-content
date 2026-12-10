@@ -1,0 +1,16 @@
+{
+  "id": "forctdq5",
+  "name": "The Dream",
+  "color": "#9b7fe0",
+  "notes": "Where the cascade falls into the lake, the Dream touches the world: dream-wisps and dreamroot at the falls pool, and the Wakers who come to at the Abbey across the water. Odd, not hostile. The Underfall's cave on the falls ledge, just past the border, is its source.",
+  "loci": [
+    [14850, 22950]
+  ],
+  "strokes": [
+    [
+      [14800, 22850],
+      [14750, 22500],
+      [14700, 22200]
+    ]
+  ]
+}

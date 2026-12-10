@@ -1,0 +1,13 @@
+{
+  "name": "The bill of sale",
+  "summary": "Ottar's bill of sale names the carter and the price.",
+  "objectives": "Take Ottar's bill of sale to Captain Hale at Tennely Hall.",
+  "why": "Hale's missing sacks have a seller now, and it isn't the Greycoats. He writes to the Council with the bill, and with Varn's ledger beside it.",
+  "level": "10",
+  "areas": ["Tennely Hall"],
+  "giver": "Ottar Haldsson",
+  "handIn": "Captain Wystan Hale",
+  "chain": "northroad",
+  "after": ["ngottar1"],
+  "zone": "3e5710y9"
+}

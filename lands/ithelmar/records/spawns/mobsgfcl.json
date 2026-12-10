@@ -1,0 +1,9 @@
+{
+  "id": "mobsgfcl",
+  "creature": "stock/cave-spider",
+  "at": [13153.2, null, 19284.9],
+  "yaw": 140,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwn2oaa"
+}

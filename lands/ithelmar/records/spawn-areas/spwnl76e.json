@@ -1,0 +1,13 @@
+{
+  "id": "spwnl76e",
+  "area": "nhca000q",
+  "notes": "Frogs by north coast southeast 3 (camp n5s7l2ga)",
+  "spawns": [
+    {
+      "density": 36,
+      "respawn": 300,
+      "creature": "stock/frog",
+      "levels": [8, 9]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "thgrey02",
+  "npc": "thgreyco",
+  "name": "Greycoat",
+  "at": [10872, null, 19192],
+  "yaw": 200,
+  "levels": [10, 10],
+  "respawn": 300
+}

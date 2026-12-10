@@ -1,0 +1,9 @@
+{
+  "id": "r322s8fi",
+  "name": "Cliffside camp",
+  "type": "outpost",
+  "at": [14050, 19030],
+  "goal": 1.2,
+  "levels": [6, 9],
+  "shown": true
+}

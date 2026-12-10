@@ -1,0 +1,14 @@
+{
+  "id": "bfghe002",
+  "name": "Hedgerow Cap",
+  "icon": "hood",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "head",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

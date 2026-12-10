@@ -1,0 +1,140 @@
+{
+  "id": "cschalk1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Chalk Marks",
+  "level": 7,
+  "giver": "nhtarra1",
+  "text": {
+    "offer": "Kobolds in the loggers' valley, west of here, have taken to marking our trees. Chalk, a scratch on every trunk we've felled and every one we haven't. Counting them, Dell says. What does a kobold count trees for? Bring me some of their tallies and let's see.",
+    "summary": "Bring 5 chalk tallies from the kobolds in the loggers' valley, west of Cliffside camp.",
+    "waiting": "They carry their tallies on sticks. West, in the valley.",
+    "done": "One row for pine, one for oak, one for ash... and this one. That's us. A mark for every logger. They're not counting trees. They're counting what we take, and who takes it. Someone taught them that."
+  },
+  "objectives": [
+    {
+      "id": "tallies",
+      "bring": "heartland/cschlk01",
+      "count": 5,
+      "drops": [
+        {
+          "creature": "stock/kobold-spearman",
+          "area": "nhca000s",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-slinger",
+          "area": "nhca000s",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-geomancer",
+          "area": "nhca000s",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-spearman",
+          "area": "nhca000x",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-slinger",
+          "area": "nhca000x",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-geomancer",
+          "area": "nhca000x",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-spearman",
+          "area": "nhca0013",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-slinger",
+          "area": "nhca0013",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-geomancer",
+          "area": "nhca0013",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-spearman",
+          "area": "nhca0016",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-slinger",
+          "area": "nhca0016",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-geomancer",
+          "area": "nhca0016",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-spearman",
+          "area": "nhca0031",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-slinger",
+          "area": "nhca0031",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-geomancer",
+          "area": "nhca0031",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-spearman",
+          "area": "nhca0036",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-slinger",
+          "area": "nhca0036",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-geomancer",
+          "area": "nhca0036",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-spearman",
+          "area": "nhca003a",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-slinger",
+          "area": "nhca003a",
+          "chance": 0.4
+        },
+        {
+          "creature": "stock/kobold-geomancer",
+          "area": "nhca003a",
+          "chance": 0.4
+        }
+      ],
+      "mapAreas": ["nhca000s", "nhca000x", "nhca0013", "nhca0016", "nhca0031", "nhca0036", "nhca003a"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/csgbk001"
+      },
+      {
+        "item": "heartland/csgbk002"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

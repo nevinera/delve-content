@@ -1,0 +1,14 @@
+{
+  "id": "bfgch003",
+  "name": "Old Guard Breastplate",
+  "icon": "breastplate",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "chest",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "plate"
+}

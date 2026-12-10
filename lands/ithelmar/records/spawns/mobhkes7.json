@@ -1,0 +1,9 @@
+{
+  "id": "mobhkes7",
+  "creature": "hcrat001",
+  "at": [10910.4, null, 21140],
+  "yaw": 6,
+  "levels": [4, 4],
+  "respawn": 120,
+  "spawnArea": "spwnxcla"
+}

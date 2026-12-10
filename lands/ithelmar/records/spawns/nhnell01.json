@@ -1,0 +1,15 @@
+{
+  "id": "nhnell01",
+  "npc": "wkkeeper",
+  "name": "Keeper Nell Sallow",
+  "title": "Herbalist",
+  "trains": {
+    "profession": "herbalism",
+    "upTo": "Journeyman"
+  },
+  "at": [14716, null, 22092],
+  "yaw": 160,
+  "levels": [10, 10],
+  "respawn": 300,
+  "dialogue": "nhnell01"
+}

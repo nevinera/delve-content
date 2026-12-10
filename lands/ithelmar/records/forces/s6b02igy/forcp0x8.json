@@ -1,0 +1,20 @@
+{
+  "id": "forcp0x8",
+  "name": "The Sleeper preacher",
+  "color": "#8fbf5a",
+  "notes": "Hollis Fenwright, preaching on Brennock's green that the Wakers are holy and the Council has no right to the Abbey's fields. Farmhands walk in from every farm to hear him, and his angriest follower plans to burn the auditors' records.",
+  "loci": [
+    [10050, 28750]
+  ],
+  "strokes": [
+    [
+      [8600, 27700],
+      [9500, 28400],
+      [10050, 28750]
+    ],
+    [
+      [11800, 28700],
+      [10500, 28800]
+    ]
+  ]
+}

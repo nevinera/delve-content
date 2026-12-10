@@ -1,0 +1,14 @@
+{
+  "id": "hcglg001",
+  "name": "Shepherd's Leggings",
+  "icon": "trousers",
+  "quality": "uncommon",
+  "itemLevel": 25,
+  "requiredLevel": 4,
+  "slot": "legs",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

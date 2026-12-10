@@ -1,0 +1,9 @@
+{
+  "id": "nhsalv01",
+  "name": "Nell's Salve",
+  "icon": "bubbling-flask",
+  "quality": "common",
+  "itemLevel": 5,
+  "kind": "quest",
+  "description": "A tin of green salve that smells of comfrey."
+}

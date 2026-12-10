@@ -1,0 +1,14 @@
+{
+  "id": "slabzsds",
+  "at": [7395, 3.95, 18496],
+  "turn": [0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1, 0],
+    [1, 21.5],
+    [0, 21.5]
+  ],
+  "thickness": 1,
+  "surface": "logs",
+  "template": "bstru080"
+}

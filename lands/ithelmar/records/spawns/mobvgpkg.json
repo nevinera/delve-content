@@ -1,0 +1,9 @@
+{
+  "id": "mobvgpkg",
+  "creature": "stock/black-bear",
+  "at": [9363, null, 18384.7],
+  "yaw": 328,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwncgho"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Arrows at the chute",
+  "summary": "Arrows from the cliff top have stopped the log chute.",
+  "objectives": "Climb to the chute's head on the ledge and find what the arrows are aimed at.",
+  "why": "Tarrant's men won't go up while the arrows fly, and the quota's due. The arrows all land in the same stumps, the newest cut, and never in a man.",
+  "level": "7",
+  "areas": ["the chute's ledge"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "wardens",
+  "after": [],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bfgha001",
+  "name": "Gleaner's Gloves",
+  "icon": "gloves",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

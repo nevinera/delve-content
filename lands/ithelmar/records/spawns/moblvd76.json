@@ -1,0 +1,9 @@
+{
+  "id": "moblvd76",
+  "creature": "stock/crow",
+  "at": [12638.8, null, 21433.9],
+  "yaw": 259,
+  "levels": [4, 5],
+  "respawn": 300,
+  "spawnArea": "spwncna9"
+}

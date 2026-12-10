@@ -1,0 +1,9 @@
+{
+  "id": "mobu9omx",
+  "creature": "stock/cave-spider",
+  "at": [8962, null, 20823.8],
+  "yaw": 348,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwn7n81"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "nhgft002",
+  "name": "Falls-wet Boots",
+  "icon": "boots",
+  "quality": "uncommon",
+  "itemLevel": 15,
+  "requiredLevel": 2,
+  "slot": "feet",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

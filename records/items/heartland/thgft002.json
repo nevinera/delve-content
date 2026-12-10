@@ -1,0 +1,14 @@
+{
+  "id": "thgft002",
+  "name": "Wolf-hide Boots",
+  "icon": "boots",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "feet",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

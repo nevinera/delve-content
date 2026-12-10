@@ -1,0 +1,14 @@
+{
+  "id": "csgwp002",
+  "name": "Felling Mace",
+  "icon": "flanged-mace",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "mace"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "forcq4w4",
+  "name": "The Council's tithe",
+  "color": "#d4a838",
+  "notes": "The Council's reeve and tithe collector at Brightford, counting everybody's grain against a false measure. Requisitions go out to every farm and the Abbey, quotas to the loggers, and grain wagons up to the granary at Tennely Hall. Not an enemy: the heroes take its work, set its measure right and move its collector on, never fight it.",
+  "loci": [
+    [8250, 23550]
+  ],
+  "strokes": [
+    [
+      [8300, 23450],
+      [9500, 23050],
+      [10000, 22500],
+      [10600, 21450]
+    ],
+    [
+      [8350, 23500],
+      [10500, 22300],
+      [12300, 22000],
+      [14600, 22100]
+    ],
+    [
+      [8250, 23450],
+      [9300, 21000],
+      [10150, 19700],
+      [10200, 18450]
+    ],
+    [
+      [8350, 23450],
+      [11000, 20600],
+      [12600, 19650],
+      [14000, 19050]
+    ]
+  ]
+}

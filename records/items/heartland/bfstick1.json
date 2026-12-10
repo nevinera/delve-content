@@ -1,0 +1,10 @@
+{
+  "id": "bfstick1",
+  "name": "Notched Stick",
+  "icon": "wood-pile",
+  "quality": "common",
+  "itemLevel": 30,
+  "kind": "quest",
+  "description": "A hazel stick cut with rows of notches, in groups no one in Brightford can read.",
+  "stack": 20
+}

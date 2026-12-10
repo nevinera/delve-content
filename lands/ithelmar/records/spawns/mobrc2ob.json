@@ -1,0 +1,9 @@
+{
+  "id": "mobrc2ob",
+  "creature": "stock/frog",
+  "at": [7528.8, null, 23469.9],
+  "yaw": 187,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnn01t"
+}

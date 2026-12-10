@@ -1,0 +1,10 @@
+{
+  "id": "nhglim01",
+  "name": "Wisp-glimmer",
+  "icon": "crystal-ball",
+  "quality": "common",
+  "itemLevel": 5,
+  "kind": "quest",
+  "description": "A mote of cold light that won't go out, though it gives no warmth.",
+  "stack": 20
+}

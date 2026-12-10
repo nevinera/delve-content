@@ -1,0 +1,60 @@
+{
+  "id": "hcsacks1",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "Short Sacks",
+  "level": 5,
+  "giver": "hxwenna1",
+  "after": ["hcrats01"],
+  "text": {
+    "offer": "Varn Ostrey weighs the tithe at Brightford, for the Council. His scales say we owe another cart. Our sacks are full. I filled them. But a Hallam saying so is farmers' lying, to the reeve. Weigh three of them on our steelyard, in the big barn. You aren't a Hallam. You'll say what you saw.",
+    "summary": "Weigh 3 of the Hallams' tithe sacks on the steelyard in their big barn.",
+    "waiting": "Three sacks. Read the beam, not my face.",
+    "done": "Full. You saw it. Then Varn's scales are wrong, or Varn is. I'd like to know which."
+  },
+  "objectives": [
+    {
+      "id": "weigh",
+      "use": "pool:sacks",
+      "count": 3,
+      "time": 3,
+      "text": "Tithe sacks weighed on the steelyard",
+      "doneText": "Each time, the beam swings, then settles level at the Council's mark, with grain to spare. The sacks are full.",
+      "mapAreas": ["pool:sacks"]
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "sacks",
+      "type": "built:bvill006",
+      "show": 3,
+      "spots": [
+        {
+          "at": [10880, 21194],
+          "yaw": 0,
+          "scale": 1
+        },
+        {
+          "at": [10893, 21194],
+          "yaw": 1.3,
+          "scale": 1
+        },
+        {
+          "at": [10879, 21181],
+          "yaw": 2.6,
+          "scale": 1
+        },
+        {
+          "at": [10893, 21181],
+          "yaw": 3.9,
+          "scale": 1
+        },
+        {
+          "at": [10886, 21199],
+          "yaw": 5.2,
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobfpteu",
+  "creature": "stock/snake",
+  "at": [12143.3, null, 23980.6],
+  "yaw": 119,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwnsenh"
+}

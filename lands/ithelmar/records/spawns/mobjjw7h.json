@@ -1,0 +1,19 @@
+{
+  "id": "mobjjw7h",
+  "creature": "stock/white-stag",
+  "patrol": {
+    "points": [
+      [7700, 17100],
+      [8100, 16950],
+      [8500, 17200],
+      [8300, 17600],
+      [7800, 17550]
+    ],
+    "loop": true,
+    "pause": [5, 20]
+  },
+  "at": [7700, null, 17100],
+  "yaw": 0,
+  "levels": 9,
+  "respawn": 3600
+}

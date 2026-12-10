@@ -1,0 +1,12 @@
+{
+  "name": "Snappers",
+  "summary": "Snappers below the falls.",
+  "objectives": "Kill 8 snapping turtles in the shallows below the falls.",
+  "why": "The smugglers' leavings draw them, and they take the bargemen's lines.",
+  "level": "13",
+  "areas": ["The cliff-foot shallows"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": [],
+  "zone": "s6b02igy"
+}

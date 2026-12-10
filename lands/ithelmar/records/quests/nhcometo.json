@@ -1,0 +1,16 @@
+{
+  "id": "nhcometo",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Come To",
+  "level": 1,
+  "giver": "nhcorra1",
+  "turnIn": "nhbranni",
+  "next": "nhfoxes1",
+  "text": {
+    "offer": "There you are, love. You came to in the dormitory, same as the rest of them, and nobody can tell you why, least of all me. The levy took our lay brothers for the war in the gap, so I'm afraid you're our lay brother now. Keeper Brannick's out on the road. He'll want to see if you can hold a stick.",
+    "summary": "Find Keeper Brannick on the road outside the Abbey's front door.",
+    "done": "So you're the new one. On your feet, sleeper. Let's see what you're good for."
+  },
+  "objectives": []
+}

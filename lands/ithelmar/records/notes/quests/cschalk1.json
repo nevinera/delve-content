@@ -1,0 +1,12 @@
+{
+  "name": "Chalk marks",
+  "summary": "Kobold scouts mark the loggers' trees with chalk, counting them.",
+  "objectives": "Bring 5 chalk tallies from the kobold scouts in the loggers' valley.",
+  "why": "Tarrant wants to know what they're counting, and why so many.",
+  "level": "7",
+  "areas": ["the loggers' valley"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "after": [],
+  "zone": "3e5710y9"
+}

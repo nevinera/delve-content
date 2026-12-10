@@ -1,0 +1,9 @@
+{
+  "id": "mob5crna",
+  "creature": "stock/cave-spider",
+  "at": [6936, null, 23864],
+  "yaw": 139,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnplc7"
+}

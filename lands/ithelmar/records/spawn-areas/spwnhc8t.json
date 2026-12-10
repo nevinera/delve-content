@@ -1,0 +1,13 @@
+{
+  "id": "spwnhc8t",
+  "area": "nhca000w",
+  "notes": "Hill wolves, Tennely valley middle (camp k4gvf57s)",
+  "spawns": [
+    {
+      "density": 36.9,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [8, 9]
+    }
+  ]
+}

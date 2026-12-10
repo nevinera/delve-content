@@ -1,0 +1,13 @@
+{
+  "name": "The glass shrines",
+  "summary": "Deeper in, the kobolds have built shrines round heaps of the glass and bow to them.",
+  "objectives": "Topple 3 glass shrines in the diggings.",
+  "why": "The kobolds fight hardest round the shrines. Tarrant reckons that without them they'll lose heart and keep to their holes.",
+  "level": "7",
+  "areas": ["the kobold diggings"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "glowdiggers",
+  "after": ["csdigs01"],
+  "zone": "3e5710y9"
+}

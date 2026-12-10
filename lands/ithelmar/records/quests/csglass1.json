@@ -1,0 +1,137 @@
+{
+  "id": "csglass1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Glass in the Dark",
+  "level": 7,
+  "giver": "nhtarra1",
+  "after": ["csdigs01"],
+  "text": {
+    "offer": "Dell found one dead by the brook this morning, and it had a shard of glass on a string round its neck. Glowing. On its own. Like the old windows at the Abbey. If that's what they're digging for, there's more of it in that cliff than anyone knows, and the Council will want it before we've hauled another log. I want to know first. Bring me what the ones inside are carrying.",
+    "summary": "Bring 8 glowing shards from the glowdiggers inside the diggings.",
+    "waiting": "Inside, mind. The ones out front only carry what they stole from us.",
+    "done": "Eight shards, and every one glowing. That's not a seam they've struck. That's someone's window, broken up small. Somebody built in that cliff, long before any of us."
+  },
+  "objectives": [
+    {
+      "id": "shards",
+      "bring": "heartland/csshard1",
+      "count": 8,
+      "drops": [
+        {
+          "creature": "csglowd1",
+          "chance": 0.7
+        }
+      ],
+      "mapAreas": [
+        [
+          [15150, 19060],
+          [15141, 19081],
+          [15120, 19090],
+          [15098, 19081],
+          [15090, 19060],
+          [15098, 19039],
+          [15120, 19030],
+          [15141, 19039]
+        ],
+        [
+          [15233, 19078],
+          [15224, 19099],
+          [15203, 19108],
+          [15182, 19099],
+          [15173, 19078],
+          [15182, 19056],
+          [15203, 19048],
+          [15224, 19056]
+        ],
+        [
+          [15299, 19105],
+          [15290, 19126],
+          [15269, 19135],
+          [15248, 19126],
+          [15239, 19105],
+          [15248, 19084],
+          [15269, 19075],
+          [15290, 19084]
+        ],
+        [
+          [15239, 19004],
+          [15230, 19025],
+          [15209, 19034],
+          [15188, 19025],
+          [15179, 19004],
+          [15188, 18983],
+          [15209, 18974],
+          [15230, 18983]
+        ],
+        [
+          [15275, 18930],
+          [15266, 18951],
+          [15245, 18960],
+          [15224, 18951],
+          [15215, 18930],
+          [15224, 18909],
+          [15245, 18900],
+          [15266, 18909]
+        ],
+        [
+          [15301, 18903],
+          [15292, 18924],
+          [15271, 18933],
+          [15250, 18924],
+          [15241, 18903],
+          [15250, 18882],
+          [15271, 18873],
+          [15292, 18882]
+        ],
+        [
+          [15285, 18903],
+          [15276, 18924],
+          [15255, 18933],
+          [15234, 18924],
+          [15225, 18903],
+          [15234, 18882],
+          [15255, 18873],
+          [15276, 18882]
+        ],
+        [
+          [15375, 19135],
+          [15366, 19156],
+          [15345, 19165],
+          [15324, 19156],
+          [15315, 19135],
+          [15324, 19114],
+          [15345, 19105],
+          [15366, 19114]
+        ],
+        [
+          [15405, 19160],
+          [15396, 19181],
+          [15375, 19190],
+          [15354, 19181],
+          [15345, 19160],
+          [15354, 19139],
+          [15375, 19130],
+          [15396, 19139]
+        ],
+        [
+          [15425, 19140],
+          [15416, 19161],
+          [15395, 19170],
+          [15374, 19161],
+          [15365, 19140],
+          [15374, 19119],
+          [15395, 19110],
+          [15416, 19119]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/csgnk001"
+      }
+    ]
+  }
+}

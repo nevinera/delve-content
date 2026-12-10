@@ -1,0 +1,62 @@
+{
+  "id": "hcboars1",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "Boars in the Barley",
+  "level": 4,
+  "giver": "hxwenna1",
+  "text": {
+    "offer": "Boars come down off the rise at night and root up the barley, east of the cross along the Abbey road. A row a night, near enough. And the cart cover's in rags. Bring me five hides, and I'm rid of both troubles.",
+    "summary": "Bring 5 boar hides from the boars in the barley, east of the cross along the Abbey road.",
+    "waiting": "Five hides. Whole ones, if you can.",
+    "done": "Good hides. Orla will scrape them, and the cart goes covered to Brightford."
+  },
+  "objectives": [
+    {
+      "id": "hides",
+      "bring": "heartland/hchide01",
+      "count": 5,
+      "drops": [
+        {
+          "creature": "stock/boar",
+          "area": "nhca0006",
+          "chance": 0.7
+        },
+        {
+          "creature": "stock/boar",
+          "area": "nhca0014",
+          "chance": 0.7
+        },
+        {
+          "creature": "stock/boar",
+          "area": "nhca003m",
+          "chance": 0.7
+        },
+        {
+          "creature": "stock/boar",
+          "area": "nhca001e",
+          "chance": 0.7
+        },
+        {
+          "creature": "stock/boar",
+          "area": "nhca002g",
+          "chance": 0.7
+        }
+      ],
+      "mapAreas": ["nhca0006", "nhca0014", "nhca003m", "nhca001e", "nhca002g"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/hcgwa001"
+      },
+      {
+        "item": "heartland/hcgwa002"
+      },
+      {
+        "item": "heartland/hcgwa003"
+      }
+    ]
+  }
+}

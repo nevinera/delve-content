@@ -1,0 +1,13 @@
+{
+  "id": "spwn2ltc",
+  "area": "nhca0023",
+  "notes": "Crabs, coast meadows southeast 3 (camp 2ragnsb3)",
+  "spawns": [
+    {
+      "density": 29.9,
+      "respawn": 300,
+      "creature": "stock/sand-crab",
+      "levels": [5, 6]
+    }
+  ]
+}

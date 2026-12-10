@@ -1,0 +1,18 @@
+{
+  "id": "bfedric1",
+  "npc": "nhtownfk",
+  "name": "Edric Lowe",
+  "title": "Tailor",
+  "dialogue": "bfedric1",
+  "vendor": {
+    "sells": ["stock/oak-wand", "stock/birch-wand", "stock/linen-hood", "stock/linen-mantle", "stock/wool-cloak", "stock/patched-cloak", "stock/linen-robe", "stock/linen-cuffs", "stock/linen-gloves", "stock/linen-sash", "stock/linen-trousers", "stock/linen-shoes", "stock/yew-wand", "stock/polished-orb", "stock/homespun-hood", "stock/homespun-mantle", "stock/travelers-cloak", "stock/homespun-robe", "stock/homespun-cuffs", "stock/homespun-gloves", "stock/homespun-sash", "stock/homespun-trousers", "stock/homespun-shoes", "stock/coarse-thread", "stock/fine-thread", "stock/silken-thread", "stock/heavy-silken-thread", "stock/golden-thread"]
+  },
+  "trains": {
+    "profession": "tailoring",
+    "upTo": "Journeyman"
+  },
+  "at": [8309, 9.46, 23677.6],
+  "yaw": 30,
+  "levels": [9, 9],
+  "respawn": 300
+}

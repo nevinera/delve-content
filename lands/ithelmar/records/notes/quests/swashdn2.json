@@ -1,0 +1,12 @@
+{
+  "name": "The drunk steward",
+  "summary": "Ashdown says the house sits on \"a dead man's money\". A pointer to the undercroft.",
+  "objectives": "Hear Lowen Ashdown out at the inn's door.",
+  "why": "The Tennelys' old steward says things when he's drunk that nobody else will say sober.",
+  "level": "14",
+  "areas": ["Sowerby"],
+  "giver": "Lowen Ashdown",
+  "handIn": "Lowen Ashdown",
+  "after": [],
+  "zone": "s6b02igy"
+}

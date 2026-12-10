@@ -1,0 +1,53 @@
+{
+  "id": "nhpike01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Sergeant Pike. Militia. Half of it, anyway. Other half's at the gap. You hurt? Bandage. You fit? Work.",
+      "choices": [
+        {
+          "text": "Teach me to bandage.",
+          "do": "train"
+        },
+        {
+          "text": "Who are the Greycoats?",
+          "next": "grey"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "grey": {
+      "text": "Old lord's men. Kept the roads, once. Now they rob 'em. Grey coat, robbery, Greycoat. Don't need a why.",
+      "choices": [
+        {
+          "text": "If you say so.",
+          "next": "hello"
+        }
+      ]
+    },
+    "doubts": {
+      "text": "Old Bertil says the coats are wrong. Too blue. Buttoned wrong. Bertil says a lot. Still. Wrong coats, wrong men. Noted.",
+      "choices": [
+        {
+          "text": "Teach me to bandage.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "doubts",
+      "when": {
+        "finished": ["bfjory01"]
+      }
+    }
+  ]
+}

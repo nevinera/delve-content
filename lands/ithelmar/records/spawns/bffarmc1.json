@@ -1,0 +1,10 @@
+{
+  "id": "bffarmc1",
+  "npc": "nhfarmer",
+  "name": "Tamsin Ware",
+  "title": "Farmer",
+  "at": [9615, null, 23192],
+  "yaw": 180,
+  "levels": [6, 6],
+  "respawn": 300
+}

@@ -1,0 +1,12 @@
+{
+  "name": "The bonfire",
+  "summary": "The fair's bonfire.",
+  "objectives": "Light the harvest fair's bonfire with the wheat you brought.",
+  "why": "It's the fair's first night, and the one who brought the wheat lights it.",
+  "level": "13",
+  "areas": ["Sowerby"],
+  "giver": "Nan Thorley",
+  "handIn": "Nan Thorley",
+  "after": ["swfair01"],
+  "zone": "s6b02igy"
+}

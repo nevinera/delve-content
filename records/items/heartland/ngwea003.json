@@ -1,0 +1,15 @@
+{
+  "id": "ngwea003",
+  "name": "Rune-cut Staff",
+  "icon": "wizard-staff",
+  "quality": "uncommon",
+  "itemLevel": 50,
+  "requiredLevel": 9,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "staff",
+  "caster": true
+}

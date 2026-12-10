@@ -1,0 +1,9 @@
+{
+  "id": "mobvvpwm",
+  "creature": "stock/eel",
+  "at": [8702.6, null, 23666.4],
+  "yaw": 247,
+  "levels": [5, 5],
+  "respawn": 300,
+  "spawnArea": "spwnnkdi"
+}

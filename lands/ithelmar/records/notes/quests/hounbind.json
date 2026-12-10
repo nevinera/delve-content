@@ -1,0 +1,13 @@
+{
+  "name": "Unbinding",
+  "summary": "Grisel's unbinding.",
+  "objectives": "Stake 4 rowan charms round the estate's barns.",
+  "why": "Ring the barns and the straw men can't come back to them.",
+  "level": "13",
+  "areas": ["Hollins barns"],
+  "giver": "Mother Grisel",
+  "handIn": "Mother Grisel",
+  "after": ["hogrisl1", "horowan1"],
+  "zone": "s6b02igy",
+  "chain": "hostraw"
+}

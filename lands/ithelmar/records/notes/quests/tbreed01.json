@@ -1,0 +1,13 @@
+{
+  "name": "The reed camp",
+  "summary": "The smugglers' camp in the reeds.",
+  "objectives": "Kill 8 smugglers in the reeds below the bridge.",
+  "why": "They shoot at anyone who comes near their reeds, bargemen included.",
+  "level": "15",
+  "areas": ["The reed camp"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": [],
+  "zone": "s6b02igy",
+  "chain": "tbtoll"
+}

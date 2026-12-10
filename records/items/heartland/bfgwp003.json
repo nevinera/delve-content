@@ -1,0 +1,15 @@
+{
+  "id": "bfgwp003",
+  "name": "Ash Quarterstaff",
+  "icon": "wizard-staff",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "staff",
+  "caster": true
+}

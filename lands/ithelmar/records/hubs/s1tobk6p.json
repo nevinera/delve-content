@@ -1,0 +1,9 @@
+{
+  "id": "s1tobk6p",
+  "name": "Brennock mill",
+  "type": "dwelling",
+  "at": [10100, 28820],
+  "goal": 1.5,
+  "levels": [14, 18],
+  "shown": true
+}

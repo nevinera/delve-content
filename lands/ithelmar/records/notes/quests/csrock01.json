@@ -1,0 +1,13 @@
+{
+  "name": "Cold air",
+  "summary": "The deepest tunnel runs on past the glass chamber, and the kobolds were still digging it.",
+  "objectives": "Go to the end of the deepest tunnel and see what the kobolds were digging toward.",
+  "why": "Tarrant won't send a logger down there. It ends at a rockfall with cold, wet air coming through and a faint singing behind it, and he means to wall it up.",
+  "level": "8",
+  "areas": ["the kobold diggings"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "glowdiggers",
+  "after": ["csshrin1"],
+  "zone": "3e5710y9"
+}

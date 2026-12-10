@@ -1,0 +1,9 @@
+{
+  "id": "mob4idie",
+  "creature": "stock/cave-spider",
+  "at": [8669.6, null, 21393.3],
+  "yaw": 94,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnp6a9"
+}

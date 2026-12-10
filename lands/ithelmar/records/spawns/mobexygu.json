@@ -1,0 +1,9 @@
+{
+  "id": "mobexygu",
+  "creature": "stock/bandit-raider",
+  "at": [7324, null, 21323.5],
+  "yaw": 178,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnspyt"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "nhaubin1",
+  "npc": "wkkeeper",
+  "name": "Keeper Aubin",
+  "title": "Dream-keeper",
+  "at": [14492, null, 22262],
+  "yaw": 250,
+  "levels": [11, 11],
+  "respawn": 300,
+  "dialogue": "nhaubin1"
+}

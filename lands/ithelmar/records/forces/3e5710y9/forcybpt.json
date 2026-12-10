@@ -1,0 +1,29 @@
+{
+  "id": "forcybpt",
+  "name": "Slade's band",
+  "color": "#c0392b",
+  "notes": "Robbers in grey coats, so the Greycoats take the blame. Slade runs them from a camp in the hills east of Tennely Hall, robbing the north road and the grain wagons and keeping a tally of what he takes. The zone's villains, and the only people the heroes fight.",
+  "loci": [
+    [11900, 17750]
+  ],
+  "strokes": [
+    [
+      [11800, 17800],
+      [10800, 18100],
+      [9800, 18300],
+      [8600, 18950],
+      [7350, 18600]
+    ],
+    [
+      [11800, 17850],
+      [10700, 18800],
+      [10300, 19700],
+      [10600, 20800]
+    ],
+    [
+      [11950, 17850],
+      [12300, 18700],
+      [13300, 19250]
+    ]
+  ]
+}

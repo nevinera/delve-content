@@ -1,0 +1,9 @@
+{
+  "id": "mobtraoa",
+  "creature": "stock/stag",
+  "at": [9122.3, null, 18678],
+  "yaw": 82,
+  "levels": [8, 10],
+  "respawn": 300,
+  "spawnArea": "spwnp10k"
+}

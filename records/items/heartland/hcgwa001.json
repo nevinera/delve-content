@@ -1,0 +1,14 @@
+{
+  "id": "hcgwa001",
+  "name": "Hallam Rope Belt",
+  "icon": "belt-buckles",
+  "quality": "uncommon",
+  "itemLevel": 20,
+  "requiredLevel": 3,
+  "slot": "waist",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

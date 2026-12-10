@@ -1,0 +1,13 @@
+{
+  "id": "spwnvmu3",
+  "area": "nhca001p",
+  "notes": "Boars by north meadow northwest (camp ym298acj)",
+  "spawns": [
+    {
+      "density": 37.6,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [8, 8]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bfgch002",
+  "name": "Greycoat's Jerkin",
+  "icon": "leather-armor",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "chest",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

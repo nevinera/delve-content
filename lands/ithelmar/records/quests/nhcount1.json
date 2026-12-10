@@ -1,0 +1,68 @@
+{
+  "id": "nhcount1",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "The Assessor's Count",
+  "level": 2,
+  "giver": "nhcorra1",
+  "after": ["nhwisps1", "nhdroot1"],
+  "text": {
+    "offer": "The Council's assessor is here, Pell Duvane, to count our stores for the tithe. He seems an honest man. But the Council's rule is a tenth of what is there, and I would like the Abbey to know what is there before anyone else tells us. Would you count the stores for us? The barrels, the crates and the big crate, up the tower. Then Duvane and I can compare.",
+    "summary": "Count the barrel stack, the crate stack and the large crate in the Abbey's stores, for Abbess Corra.",
+    "waiting": "The barrels, the crates, and the big crate up the tower. Take your time. The assessor's knee is in no hurry.",
+    "done": "Good. That matches what the keepers told me, and I will give it to Duvane myself. If his count differs, we will know which of us to believe."
+  },
+  "objectives": [
+    {
+      "id": "barrels",
+      "use": "objc5rgh",
+      "text": "Barrel stack counted",
+      "mapAreas": [
+        [
+          [14860, 21920],
+          [14851, 21941],
+          [14830, 21950],
+          [14809, 21941],
+          [14800, 21920],
+          [14809, 21899],
+          [14830, 21890],
+          [14851, 21899]
+        ]
+      ]
+    },
+    {
+      "id": "crates",
+      "use": "obj9ly34",
+      "text": "Crate stack counted",
+      "mapAreas": [
+        [
+          [14850, 21929],
+          [14841, 21950],
+          [14820, 21959],
+          [14799, 21950],
+          [14790, 21929],
+          [14799, 21908],
+          [14820, 21899],
+          [14841, 21908]
+        ]
+      ]
+    },
+    {
+      "id": "big",
+      "use": "objh1qre",
+      "text": "Large crate counted, up the tower",
+      "mapAreas": [
+        [
+          [14848, 21916],
+          [14839, 21937],
+          [14818, 21946],
+          [14797, 21937],
+          [14788, 21916],
+          [14797, 21895],
+          [14818, 21886],
+          [14839, 21895]
+        ]
+      ]
+    }
+  ]
+}

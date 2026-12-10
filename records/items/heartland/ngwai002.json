@@ -1,0 +1,14 @@
+{
+  "id": "ngwai002",
+  "name": "Tallow-stained Belt",
+  "icon": "belt-buckles",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "waist",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather"
+}

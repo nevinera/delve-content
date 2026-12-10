@@ -1,0 +1,9 @@
+{
+  "id": "moby872i",
+  "creature": "stock/kobold-slinger",
+  "at": [12278.8, null, 19866.1],
+  "yaw": 273,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnt7jg"
+}

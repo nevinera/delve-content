@@ -1,0 +1,12 @@
+{
+  "name": "A roof",
+  "summary": "A roof for the Burrages.",
+  "objectives": "Bring 6 timbers from the mill's woodpile to the Burrages' camp.",
+  "why": "The miller's given leave for a lean-to before the rain.",
+  "level": "17",
+  "areas": ["Brennock mill"],
+  "giver": "Hob Burrage",
+  "handIn": "Hob Burrage",
+  "after": ["bmpres01"],
+  "zone": "s6b02igy"
+}

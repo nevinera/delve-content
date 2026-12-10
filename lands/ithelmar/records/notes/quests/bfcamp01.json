@@ -1,0 +1,12 @@
+{
+  "name": "Hands for the camp",
+  "summary": "The loggers drinking at Moll's say Cliffside camp needs hands.",
+  "objectives": "Go east past Hallam's cross to Cliffside camp and talk to Foreman Gus Tarrant.",
+  "why": "The Council's quota is due and the arrows from the cliff top have the loggers scared off the ledge. Moll likes the loggers, and their custom.",
+  "level": "6",
+  "areas": ["Brightford", "Cliffside camp"],
+  "giver": "Moll Abernathy",
+  "handIn": "Foreman Gus Tarrant",
+  "after": [],
+  "zone": "3e5710y9"
+}

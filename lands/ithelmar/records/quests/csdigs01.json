@@ -1,0 +1,23 @@
+{
+  "id": "csdigs01",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Kobolds at the Diggings",
+  "level": 6,
+  "giver": "nhtarra1",
+  "text": {
+    "offer": "See that hole in the cliff foot, east of camp? Kobolds. Dug in last spring, and every night since they come out and take something. A lamp. An axe. A whole barrel of nails once, and what a kobold wants with nails I couldn't tell you. The Council's quota won't wait while I send to Brightford for new axes. Thin them out for me.",
+    "summary": "Kill 8 kobold diggers outside the diggings, in the cliff foot east of Cliffside camp.",
+    "waiting": "They come out round the mouth of the hole. Can't miss it, they've hung our own lamps on posts.",
+    "done": "Eight. That'll keep them in their hole a night or two. Now I've seen what they're carrying, though, I want to know what's in there."
+  },
+  "objectives": [
+    {
+      "id": "diggers",
+      "kill": "csdigr01",
+      "count": 8,
+      "area": "nhca000b",
+      "mapAreas": ["nhca000b"]
+    }
+  ]
+}

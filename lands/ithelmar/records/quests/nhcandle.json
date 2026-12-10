@@ -1,0 +1,30 @@
+{
+  "id": "nhcandle",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Missing Candles",
+  "level": 3,
+  "giver": "nhbranni",
+  "after": ["nhfoxes1"],
+  "text": {
+    "offer": "The chapel's candles. Kobold sneaks, from burrows in the cliff's north end. They creep in at night and take them. Beeswax, bought dear, and the Council's assessor has every one on his list. Go up there. Kill sneaks. Bring back six candles.",
+    "summary": "Kill kobold sneaks at their burrows in the cliff's north end and bring back 6 stolen candles.",
+    "waiting": "Watch for them. They hide till they're on you.",
+    "done": "Chewed, some of them. Still beeswax. The assessor can count them twice for all I care."
+  },
+  "objectives": [
+    {
+      "id": "candles",
+      "bring": "heartland/nhcndl01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "stock/kobold-skulker",
+          "area": "nhca0004",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["nhca0004"]
+    }
+  ]
+}

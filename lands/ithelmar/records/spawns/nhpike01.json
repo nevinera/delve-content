@@ -1,0 +1,15 @@
+{
+  "id": "nhpike01",
+  "npc": "nhmilita",
+  "name": "Sergeant Ada Pike",
+  "title": "Militia Sergeant",
+  "trains": {
+    "profession": "first-aid",
+    "upTo": "Journeyman"
+  },
+  "at": [8045, 7.7, 23700],
+  "yaw": 270,
+  "levels": [14, 14],
+  "respawn": 300,
+  "dialogue": "nhpike01"
+}

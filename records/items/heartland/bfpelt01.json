@@ -1,0 +1,10 @@
+{
+  "id": "bfpelt01",
+  "name": "Wolf Pelt",
+  "icon": "animal-hide",
+  "quality": "common",
+  "itemLevel": 30,
+  "kind": "quest",
+  "description": "A grey wolf pelt from the south bank woods.",
+  "stack": 20
+}

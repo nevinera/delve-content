@@ -1,0 +1,9 @@
+{
+  "id": "mob6py6u",
+  "creature": "stock/snake",
+  "at": [9120.8, null, 22263.5],
+  "yaw": 130,
+  "levels": [5, 7],
+  "respawn": 300,
+  "spawnArea": "spwnpaq6"
+}

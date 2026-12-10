@@ -1,0 +1,19 @@
+{
+  "id": "spwnsowy",
+  "area": "nhca0028",
+  "notes": "Bandits, eastern hills northwest (camp 8xxr9gyv)",
+  "spawns": [
+    {
+      "density": 16,
+      "respawn": 300,
+      "creature": "stock/bandit-raider",
+      "levels": [9, 10]
+    },
+    {
+      "density": 10.7,
+      "respawn": 300,
+      "creature": "stock/bandit-archer",
+      "levels": [9, 10]
+    }
+  ]
+}

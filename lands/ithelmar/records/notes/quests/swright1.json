@@ -1,0 +1,13 @@
+{
+  "name": "Put right",
+  "summary": "The deeds line ends with the farmers' fields put right.",
+  "objectives": "Give Abel Crane and Jenet Lowe their corrected deeds.",
+  "why": "The office owes them each a field, and an apology.",
+  "level": "13",
+  "areas": ["Sowerby's fields"],
+  "giver": "Warden Sabine Orr",
+  "handIn": "Jenet Lowe",
+  "after": ["swkell02"],
+  "zone": "s6b02igy",
+  "chain": "swdeeds"
+}

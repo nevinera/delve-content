@@ -1,0 +1,9 @@
+{
+  "id": "mobilksy",
+  "creature": "stock/wolf",
+  "at": [10662.7, null, 17688],
+  "yaw": 161,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnqg7r"
+}

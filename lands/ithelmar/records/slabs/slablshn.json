@@ -1,0 +1,22 @@
+{
+  "id": "slablshn",
+  "at": [6593, 13.52, 21633],
+  "turn": [90, 0, 0],
+  "outline": [
+    [0, 0],
+    [24, 0],
+    [24, 8],
+    [0, 8]
+  ],
+  "thickness": 0.5,
+  "surface": {
+    "color": "#8a6a44",
+    "tile": {
+      "image": "biplank0",
+      "every": 3,
+      "jitter": 0.1
+    },
+    "palette": ["#8a6a44", "#7a5a3a"]
+  },
+  "template": "bstru017"
+}

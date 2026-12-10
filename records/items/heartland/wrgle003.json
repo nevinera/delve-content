@@ -1,0 +1,14 @@
+{
+  "id": "wrgle003",
+  "name": "Wreck-iron Greaves",
+  "icon": "leg-armor",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "legs",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "plate"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Short sacks",
+  "summary": "The Council's collector counted the Hallams' sacks short. Wenna says they're full.",
+  "objectives": "Weigh 3 of the Hallams' tithe sacks on the farm's steelyard.",
+  "why": "Varn Ostrey's scales said the Hallams owe another cart. Wenna wants someone who isn't a Hallam to see the sacks are full, so the reeve can't call it farmers' lying.",
+  "level": "5",
+  "areas": ["Hallam's barns"],
+  "giver": "Wenna Hallam",
+  "handIn": "Wenna Hallam",
+  "chain": "tithe",
+  "after": ["hcrats01"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "thgwp001",
+  "name": "Tallyman's Bow",
+  "icon": "bow-arrow",
+  "quality": "uncommon",
+  "itemLevel": 50,
+  "requiredLevel": 9,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "bow"
+}

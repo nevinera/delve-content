@@ -1,0 +1,9 @@
+{
+  "id": "mob1ptcc",
+  "creature": "stock/rabbit",
+  "at": [12711.7, null, 22094.2],
+  "yaw": 301,
+  "levels": [1, 3],
+  "respawn": 300,
+  "spawnArea": "spwnlfzx"
+}

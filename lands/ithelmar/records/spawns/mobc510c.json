@@ -1,0 +1,9 @@
+{
+  "id": "mobc510c",
+  "creature": "stock/giant-toad",
+  "at": [10549, null, 23458.4],
+  "yaw": 132,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnoyd1"
+}

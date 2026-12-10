@@ -1,0 +1,7 @@
+{
+  "name": "The reed camp",
+  "zone": "s6b02igy",
+  "levels": "15-16",
+  "why": "The smugglers' camp in the reeds below the bridge, with their boatmaster.",
+  "quests": ["tbreed01", "tbcrate1", "tbboat01"]
+}

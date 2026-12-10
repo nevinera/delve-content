@@ -1,0 +1,9 @@
+{
+  "id": "mobldfgo",
+  "creature": "stock/wolf",
+  "at": [7305.9, null, 19675.5],
+  "yaw": 170,
+  "levels": [8, 8],
+  "respawn": 300,
+  "spawnArea": "spwnfpfq"
+}

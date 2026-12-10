@@ -1,0 +1,9 @@
+{
+  "id": "mob4niok",
+  "creature": "nhfox001",
+  "at": [13231, null, 21673.6],
+  "yaw": 89,
+  "levels": [2, 4],
+  "respawn": 300,
+  "spawnArea": "spwnrng3"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobyrtrg",
+  "creature": "stock/cave-spider",
+  "at": [9567, null, 21962.2],
+  "yaw": 289,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwn5evo"
+}

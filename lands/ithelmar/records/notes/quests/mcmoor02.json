@@ -1,0 +1,13 @@
+{
+  "name": "The captain",
+  "summary": "The Greycoats' captain.",
+  "objectives": "Find Captain Moor in the woods on Crownhill.",
+  "why": "Someone's watching the ruins, and he's expecting you.",
+  "level": "16",
+  "areas": ["Moor's camp"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Captain Aldric Moor",
+  "after": [],
+  "zone": "s6b02igy",
+  "chain": "mccrown"
+}

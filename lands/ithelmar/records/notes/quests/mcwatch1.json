@@ -1,0 +1,13 @@
+{
+  "name": "Brask's watch",
+  "summary": "The crew's guards in the ruins.",
+  "objectives": "Kill 8 of Brask's crew guarding the ruins.",
+  "why": "They don't speak, they don't sleep, and they attack anyone who comes near.",
+  "level": "17",
+  "areas": ["Crownhill ruins"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Captain Aldric Moor",
+  "after": ["mcmoor02"],
+  "zone": "s6b02igy",
+  "chain": "mccrown"
+}

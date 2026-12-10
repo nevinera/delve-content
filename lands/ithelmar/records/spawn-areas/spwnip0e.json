@@ -1,0 +1,13 @@
+{
+  "id": "spwnip0e",
+  "area": "area4tox",
+  "notes": "Wildlife over the Burned Lodge",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [9, 10]
+    }
+  ]
+}

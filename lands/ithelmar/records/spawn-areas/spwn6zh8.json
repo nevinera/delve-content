@@ -1,0 +1,13 @@
+{
+  "id": "spwn6zh8",
+  "area": "nhca000i",
+  "notes": "The hill bear (camp lyinzz6s)",
+  "spawns": [
+    {
+      "density": 8.5,
+      "respawn": 300,
+      "creature": "stock/black-bear",
+      "levels": [9, 9]
+    }
+  ]
+}

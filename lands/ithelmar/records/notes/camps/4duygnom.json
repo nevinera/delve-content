@@ -1,0 +1,8 @@
+{
+  "name": "Sneaks' burrows",
+  "zone": "3e5710y9",
+  "levels": "3-4",
+  "why": "Kobold sneaks at their burrows under the Prow's south face, round the cave's mouth.",
+  "quests": ["nhcandle", "nhglass1"],
+  "scene": "Round the burrows' mouth at 14860,21602: stolen candles burning on rocks and in clusters, a candlestick and a candle dish taken from the Abbey, hide bedding, rubble and a crude totem."
+}

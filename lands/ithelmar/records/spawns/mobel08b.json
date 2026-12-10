@@ -1,0 +1,9 @@
+{
+  "id": "mobel08b",
+  "creature": "stock/stag",
+  "at": [12375.5, null, 20617.2],
+  "yaw": 213,
+  "levels": [4, 6],
+  "respawn": 300,
+  "spawnArea": "spwnesyj"
+}

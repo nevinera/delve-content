@@ -1,0 +1,9 @@
+{
+  "id": "mob1u4ch",
+  "creature": "stock/boar",
+  "at": [9315.5, null, 17688.6],
+  "yaw": 191,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnnz43"
+}

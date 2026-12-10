@@ -1,0 +1,9 @@
+{
+  "id": "mobo4fci",
+  "creature": "stock/wolf",
+  "at": [11053.2, null, 18248],
+  "yaw": 132,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnhc8t"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nhgwp002",
+  "name": "Lantern-hook Staff",
+  "icon": "wizard-staff",
+  "quality": "uncommon",
+  "itemLevel": 20,
+  "requiredLevel": 3,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "staff",
+  "caster": true
+}

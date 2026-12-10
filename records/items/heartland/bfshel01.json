@@ -1,0 +1,10 @@
+{
+  "id": "bfshel01",
+  "name": "Crab Shell",
+  "icon": "crab-claw",
+  "quality": "common",
+  "itemLevel": 30,
+  "kind": "quest",
+  "description": "An empty crab shell, bleached by the sun.",
+  "stack": 20
+}

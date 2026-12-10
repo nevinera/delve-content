@@ -1,0 +1,43 @@
+{
+  "id": "nhpalefi",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Pale Fish",
+  "level": 3,
+  "giver": "nhaubin1",
+  "after": ["nhdream1"],
+  "text": {
+    "offer": "There are fish in the falls pool's shallows now. Pale ones, with no eyes. There never were before... were there? I'd like four for the book, beside the first dreams. Mind your fingers. They bite.",
+    "summary": "Bring 4 pale fish from the eyeless fry in the falls pool's shallows.",
+    "waiting": "No eyes at all. Did you notice? What would need eyes, down there?",
+    "done": "Smooth where the eyes should be. Something breeds these. Something in the water. How big, I wonder?"
+  },
+  "objectives": [
+    {
+      "id": "fish",
+      "bring": "heartland/nhpfish1",
+      "count": 4,
+      "drops": [
+        {
+          "creature": "nhfry001",
+          "area": "nhca0003",
+          "chance": 0.8
+        }
+      ],
+      "mapAreas": ["nhca0003"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/nhgha001"
+      },
+      {
+        "item": "heartland/nhgha002"
+      },
+      {
+        "item": "heartland/nhgha003"
+      }
+    ]
+  }
+}

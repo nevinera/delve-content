@@ -1,0 +1,19 @@
+{
+  "id": "spwnpaq6",
+  "area": "area8qa2",
+  "notes": "Wildlife over Crumbling Ruin",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock/snake",
+      "levels": [5, 7]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/rabbit",
+      "levels": [5, 7]
+    }
+  ]
+}

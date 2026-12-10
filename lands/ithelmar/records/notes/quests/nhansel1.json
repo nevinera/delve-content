@@ -1,0 +1,13 @@
+{
+  "name": "Who walked into the water",
+  "summary": "Before he lets you sleep by the water, Aubin wants you to hear about Brother Ansel.",
+  "objectives": "Ask Abbess Corra about Brother Ansel, at his stone in the chapel garden.",
+  "why": "Aubin won't tell it himself. Ansel was a dream-keeper who walked into the water in his sleep thirty years ago, and the Abbess wants every Waker to know the falls take people.",
+  "level": "2",
+  "areas": ["Wakewell Abbey"],
+  "giver": "Keeper Aubin",
+  "handIn": "Abbess Corra Lind",
+  "chain": "newwoken",
+  "after": ["nhwisps1"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "bfweigh1",
+  "name": "The Council's Standard",
+  "icon": "weight",
+  "quality": "common",
+  "itemLevel": 30,
+  "kind": "quest",
+  "description": "A brass weight stamped with the Council's mark: the true measure of a tithe sack."
+}

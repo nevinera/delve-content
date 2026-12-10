@@ -1,0 +1,7 @@
+# Ground grids and cave air are binary: git keeps them whole, never merged as text.
+*.heights binary
+*.terrain binary
+*.paint binary
+*.seeds binary
+*.water binary
+*.voxels binary

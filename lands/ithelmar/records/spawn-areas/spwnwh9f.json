@@ -1,0 +1,13 @@
+{
+  "id": "spwnwh9f",
+  "area": "nhca0033",
+  "notes": "Frogs by Gull Head (camp pqlgiv1p)",
+  "spawns": [
+    {
+      "density": 30.5,
+      "respawn": 300,
+      "creature": "stock/frog",
+      "levels": [5, 6]
+    }
+  ]
+}

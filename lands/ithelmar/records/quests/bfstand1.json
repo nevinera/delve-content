@@ -1,0 +1,45 @@
+{
+  "id": "bfstand1",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "The True Measure",
+  "level": 5,
+  "giver": "nhodile1",
+  "text": {
+    "offer": "Farmers up the road say the tithe collector's scales weigh their sacks light. Farmers have said so since there were scales. But I will not accuse a man on a farmer's word, nor dismiss one on a collector's. This is the Council's standard, the true weight a sack must match. Varn Ostrey's scales stand in the tithe barn, east of the inn. He takes his supper at Moll's at this hour. Weigh the standard on his scales, and tell me what they read.",
+    "summary": "Weigh the Council's standard on Varn's scales in the tithe barn, east of the inn, and tell the reeve what they read.",
+    "waiting": "The standard, on his scales. Then come back and tell me plainly.",
+    "done": "A tenth light. A tenth, exactly. That is not wear, or damp, or a bent beam. Someone set them so."
+  },
+  "given": [
+    {
+      "item": "heartland/bfweigh1"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "weigh",
+      "act": [
+        {
+          "item": "heartland/bfweigh1",
+          "object": "objb3ap2",
+          "time": 3
+        }
+      ],
+      "text": "The standard weighed on Varn's scales",
+      "doneText": "You set the brass weight in the pan. The beam swings and settles, and the mark reads a tenth short of what the weight is stamped. You try it twice more. A tenth short, each time.",
+      "mapAreas": [
+        [
+          [8425, 23852],
+          [8416, 23873],
+          [8395, 23882],
+          [8374, 23873],
+          [8365, 23852],
+          [8374, 23831],
+          [8395, 23822],
+          [8416, 23831]
+        ]
+      ]
+    }
+  ]
+}

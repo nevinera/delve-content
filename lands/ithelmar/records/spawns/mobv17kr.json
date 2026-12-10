@@ -1,0 +1,9 @@
+{
+  "id": "mobv17kr",
+  "creature": "stock/stag",
+  "at": [9395.5, null, 21252],
+  "yaw": 159,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnwdm6"
+}

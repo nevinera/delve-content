@@ -1,0 +1,11 @@
+{
+  "id": "throok01",
+  "npc": "thgreyco",
+  "name": "Captain Elsbet Rook",
+  "title": "Captain of the Greycoats",
+  "at": [10882, null, 19172],
+  "yaw": 45,
+  "levels": [12, 12],
+  "respawn": 300,
+  "dialogue": "throok01"
+}

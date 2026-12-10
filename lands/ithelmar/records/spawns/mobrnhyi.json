@@ -1,0 +1,9 @@
+{
+  "id": "mobrnhyi",
+  "creature": "stock/giant-toad",
+  "at": [10166.7, null, 23050.6],
+  "yaw": 320,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwn2dra"
+}

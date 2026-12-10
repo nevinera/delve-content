@@ -1,0 +1,12 @@
+{
+  "name": "Spooked horses",
+  "summary": "Hill wolves come down to the grain road and spook the wagon horses.",
+  "objectives": "Kill 8 hill wolves along the valley's edge.",
+  "why": "A bolting team can lose a wagon in the brook. Hale has lost one that way already, and blames the wolves louder than the robbers.",
+  "level": "8",
+  "areas": ["the hills"],
+  "giver": "Captain Wystan Hale",
+  "handIn": "Captain Wystan Hale",
+  "after": [],
+  "zone": "3e5710y9"
+}

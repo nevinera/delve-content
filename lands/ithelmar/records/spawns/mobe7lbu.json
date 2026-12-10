@@ -1,0 +1,9 @@
+{
+  "id": "mobe7lbu",
+  "creature": "stock/eel",
+  "at": [8826.3, null, 23697.4],
+  "yaw": 344,
+  "levels": [5, 5],
+  "respawn": 300,
+  "spawnArea": "spwnnkdi"
+}

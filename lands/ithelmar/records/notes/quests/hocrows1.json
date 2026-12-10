@@ -1,0 +1,12 @@
+{
+  "name": "Crows",
+  "summary": "Crows in the estate's fields.",
+  "objectives": "Kill 10 crows in the Hollins wheat.",
+  "why": "With the scarecrows gone, the crows have the wheat.",
+  "level": "11",
+  "areas": ["Hollins fields"],
+  "giver": "Steward Harl Bede",
+  "handIn": "Steward Harl Bede",
+  "after": [],
+  "zone": "s6b02igy"
+}

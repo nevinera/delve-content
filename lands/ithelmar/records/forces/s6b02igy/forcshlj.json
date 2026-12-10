@@ -1,0 +1,28 @@
+{
+  "id": "forcshlj",
+  "name": "Corvane under Crownhill",
+  "color": "#6a2c70",
+  "notes": "The Age of Myth warlord whose vault the Tennelys robbed, woken when Brask's salvage crew broke the false wall. Grinding under the fields round the hill, lights in the ruins, animals in the old park changed, and a pull on anyone greedy who comes close.",
+  "loci": [
+    [11250, 27980]
+  ],
+  "strokes": [
+    [
+      [11250, 27980],
+      [10850, 26900]
+    ],
+    [
+      [11250, 27980],
+      [12700, 28200]
+    ],
+    [
+      [11250, 27980],
+      [10500, 28700]
+    ],
+    [
+      [11200, 27900],
+      [9500, 27500],
+      [8300, 27300]
+    ]
+  ]
+}

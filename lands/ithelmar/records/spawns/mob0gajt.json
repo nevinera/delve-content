@@ -1,0 +1,9 @@
+{
+  "id": "mob0gajt",
+  "creature": "stock/frog",
+  "at": [6963.4, null, 19321.7],
+  "yaw": 281,
+  "levels": [8, 9],
+  "respawn": 300,
+  "spawnArea": "spwnffsm"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Missing candles",
+  "summary": "Kobold sneaks from burrows under the cliff steal the chapel's candles.",
+  "objectives": "Kill kobold sneaks at their burrows in the cliff's north end, and bring back 6 stolen candles.",
+  "why": "The candles are the chapel's, bought dear, and the assessor has them on his list. Brannick would rather have them back than explain.",
+  "level": "3",
+  "areas": ["the sneaks' burrows"],
+  "giver": "Keeper Brannick",
+  "handIn": "Keeper Brannick",
+  "chain": "glowdiggers",
+  "after": ["nhfoxes1"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "spwnjcdf",
+  "area": "area93id",
+  "notes": "Wildlife over the North Pass",
+  "spawns": [
+    {
+      "density": 2,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [9, 10]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock/black-bear",
+      "levels": [9, 10]
+    }
+  ]
+}

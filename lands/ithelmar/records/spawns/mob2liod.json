@@ -1,0 +1,9 @@
+{
+  "id": "mob2liod",
+  "creature": "stock/wolf",
+  "at": [7848.4, null, 19720.9],
+  "yaw": 295,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwnhtah"
+}

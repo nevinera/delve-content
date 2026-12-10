@@ -1,0 +1,12 @@
+{
+  "name": "Word for Wren",
+  "summary": "A breadcrumb to the Cascade wood's wandertrail line.",
+  "objectives": "Take a letter for Wren Burrage to the Cascade wood's rangers.",
+  "why": "Their eldest is on her wandertrail and doesn't know her home is gone.",
+  "level": "16",
+  "areas": ["Brennock green"],
+  "giver": "Tilly Burrage",
+  "handIn": "a ranger at the Cascade wood's lodge",
+  "after": ["bmpres01"],
+  "zone": "s6b02igy"
+}

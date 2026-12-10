@@ -1,0 +1,13 @@
+{
+  "id": "spwni2ki",
+  "area": "nhca003d",
+  "notes": "Boars by coast pasture north 3 (camp a6hey99b)",
+  "spawns": [
+    {
+      "density": 33.8,
+      "respawn": 300,
+      "creature": "stock/boar",
+      "levels": [6, 8]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "nhpfish1",
+  "name": "Pale Fish",
+  "icon": "fish-corpse",
+  "quality": "common",
+  "itemLevel": 5,
+  "kind": "quest",
+  "description": "A small white fish with smooth skin where its eyes should be.",
+  "stack": 20
+}

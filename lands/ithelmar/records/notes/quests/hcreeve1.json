@@ -1,0 +1,13 @@
+{
+  "name": "To the reeve",
+  "summary": "With the sacks weighed, Wenna sends her complaint to Brightford.",
+  "objectives": "Take the Hallams' complaint and a sealed tithe sack to Reeve Odile Marchbank in Brightford.",
+  "why": "The reeve holds the Council's true measure. Wenna doesn't trust her, but she trusts Varn less, and you saw the sacks weighed.",
+  "level": "5",
+  "areas": ["Hallam's cross", "Brightford"],
+  "giver": "Wenna Hallam",
+  "handIn": "Reeve Odile Marchbank",
+  "chain": "tithe",
+  "after": ["hcsacks1"],
+  "zone": "3e5710y9"
+}

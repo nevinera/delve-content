@@ -1,0 +1,35 @@
+{
+  "id": "nhsendof",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "The Abbey's Neighbours",
+  "level": 4,
+  "giver": "nhcorra1",
+  "turnIn": "hxwenna1",
+  "after": ["nhdream1"],
+  "given": [
+    {
+      "item": "heartland/nhrlbun1"
+    }
+  ],
+  "text": {
+    "offer": "You've done everything this old place can teach you, love, and some things it shouldn't have. The Hallams are our neighbours west along the north shore, at Hallam's cross. We owe them for seed barley, and I can't pay in coin. Take Wenna Hallam these rushlights. Tell her they're from me, and that I'm sorry it isn't more.",
+    "summary": "Take the bundle of rushlights to Wenna Hallam at Hallam's cross.",
+    "waiting": "Hallam's cross is west along the shore road. You can't miss the shrine.",
+    "done": "Rushlights from the Abbess. She owes us for barley, and she sends what she has. That's more than some do. Welcome to Hallam's cross."
+  },
+  "objectives": [
+    {
+      "id": "bundle",
+      "bring": "heartland/nhrlbun1",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/nhgbk001"
+      }
+    ]
+  }
+}

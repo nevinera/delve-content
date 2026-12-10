@@ -1,0 +1,8 @@
+{
+  "name": "Drowned dead, the cove",
+  "zone": "3e5710y9",
+  "levels": "6-8",
+  "why": "The drowned dead Corwin raises in the sea-cave, come ashore on the cove's beach below Wrackholm.",
+  "site": "The cove's beach, below Wrackholm",
+  "quests": ["wrbeach1"]
+}

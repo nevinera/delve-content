@@ -1,0 +1,13 @@
+{
+  "name": "The door",
+  "summary": "The undercroft's door. Opens the dungeon once there are dungeons.",
+  "objectives": "Tell Captain Moor and Warden Orr both what's down there.",
+  "why": "Moor wants it sealed, and so will the Council once it knows.",
+  "level": "20",
+  "areas": ["Moor's camp", "Sowerby"],
+  "giver": "Captain Aldric Moor",
+  "handIn": "Warden Sabine Orr",
+  "after": ["mcwall01"],
+  "zone": "s6b02igy",
+  "chain": "mccrown"
+}

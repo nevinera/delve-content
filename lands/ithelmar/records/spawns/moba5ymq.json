@@ -1,0 +1,9 @@
+{
+  "id": "moba5ymq",
+  "creature": "stock/kobold-skulker",
+  "at": [14738.5, null, 21645.3],
+  "yaw": 180,
+  "levels": [3, 4],
+  "respawn": 300,
+  "spawnArea": "spwnk1av"
+}

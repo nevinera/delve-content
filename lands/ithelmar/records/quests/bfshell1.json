@@ -1,0 +1,52 @@
+{
+  "id": "bfshell1",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "Shells for the Kiln",
+  "level": 6,
+  "giver": "nhhetti1",
+  "text": {
+    "offer": "I burn shells for lime, to whitewash the plaques in the graveyard. Every name in it is going grey. The lad who gathered my shells went with the levy, and since then the crabs have come right up the coast meadows. West of town, along the river road to the sea. Eight shells, please. Whole ones.",
+    "summary": "Bring Hettie 8 crab shells from the crabs on the coast meadows, west of town along the river road.",
+    "waiting": "Eight shells. Whole, mind, not cracked.",
+    "done": "Lovely. The kiln goes on tomorrow. A town that lets its names go grey forgets them."
+  },
+  "objectives": [
+    {
+      "id": "shells",
+      "bring": "heartland/bfshel01",
+      "count": 8,
+      "drops": [
+        {
+          "creature": "stock/sand-crab",
+          "area": "nhca000k",
+          "chance": 0.7
+        },
+        {
+          "creature": "stock/sand-crab",
+          "area": "nhca001l",
+          "chance": 0.7
+        },
+        {
+          "creature": "stock/sand-crab",
+          "area": "nhca001x",
+          "chance": 0.7
+        },
+        {
+          "creature": "stock/sand-crab",
+          "area": "nhca0023",
+          "chance": 0.7
+        },
+        {
+          "creature": "stock/sand-crab",
+          "area": "nhca002s",
+          "chance": 0.7
+        }
+      ],
+      "mapAreas": ["nhca000k", "nhca001l", "nhca001x", "nhca0023", "nhca002s"]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

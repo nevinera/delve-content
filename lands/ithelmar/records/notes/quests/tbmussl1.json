@@ -1,0 +1,12 @@
+{
+  "name": "Mussels",
+  "summary": "Mussels at the piers.",
+  "objectives": "Gather 10 river mussels at the bridge piers.",
+  "why": "Edda's supper, and the bridge piers are thick with them.",
+  "level": "14",
+  "areas": ["Tollbridge"],
+  "giver": "Edda Rook",
+  "handIn": "Edda Rook",
+  "after": [],
+  "zone": "s6b02igy"
+}

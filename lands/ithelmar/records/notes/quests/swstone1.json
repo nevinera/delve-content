@@ -1,0 +1,13 @@
+{
+  "name": "The boundary stones",
+  "summary": "Two of the four stones have been moved.",
+  "objectives": "Check 4 boundary stones round the disputed fields against the deeds.",
+  "why": "If the stones stand where the deeds say, someone sold one field twice; if they don't, someone moved them.",
+  "level": "11",
+  "areas": ["Sowerby's fields"],
+  "giver": "Warden Sabine Orr",
+  "handIn": "Warden Sabine Orr",
+  "after": ["swdeeds1"],
+  "zone": "s6b02igy",
+  "chain": "swdeeds"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Two deeds, one field",
+  "summary": "Two farmers hold deeds to the same strip.",
+  "objectives": "Bring Abel Crane's deed and Jenet Lowe's deed to Warden Orr.",
+  "why": "Two farmers have come to blows over one strip, and both swear the office sold it to them.",
+  "level": "11",
+  "areas": ["Sowerby"],
+  "giver": "Warden Sabine Orr",
+  "handIn": "Warden Sabine Orr",
+  "after": [],
+  "zone": "s6b02igy",
+  "chain": "swdeeds"
+}

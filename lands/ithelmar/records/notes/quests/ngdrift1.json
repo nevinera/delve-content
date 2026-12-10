@@ -1,0 +1,12 @@
+{
+  "name": "Driftwood",
+  "summary": "Ottar needs dry wood to smoke his catch, and the north coast is thick with it.",
+  "objectives": "Gather 8 bundles of driftwood along the north coast.",
+  "why": "Crabs the size of shields work the tideline. Ottar won't go past them.",
+  "level": "9",
+  "areas": ["the north coast"],
+  "giver": "Ottar Haldsson",
+  "handIn": "Ottar Haldsson",
+  "after": [],
+  "zone": "3e5710y9"
+}

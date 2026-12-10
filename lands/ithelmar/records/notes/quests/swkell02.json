@@ -1,0 +1,13 @@
+{
+  "name": "Kell runs",
+  "summary": "Kell runs for the coast with hired thugs, and gives up when beaten.",
+  "objectives": "Defeat the 6 thugs Kell hired on the coast road, and Ambrose Kell, who yields.",
+  "why": "Kell has hired men to see him to a boat, and they'll fight anyone who tries to stop him.",
+  "level": "13",
+  "areas": ["The coast road"],
+  "giver": "Warden Sabine Orr",
+  "handIn": "Warden Sabine Orr",
+  "after": ["sworr002"],
+  "zone": "s6b02igy",
+  "chain": "swdeeds"
+}

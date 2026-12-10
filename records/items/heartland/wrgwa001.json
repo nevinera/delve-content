@@ -1,0 +1,14 @@
+{
+  "id": "wrgwa001",
+  "name": "Fisher's Rope Belt",
+  "icon": "belt-buckles",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "requiredLevel": 6,
+  "slot": "waist",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobaubmo",
+  "creature": "stock/wolf",
+  "at": [10835, null, 19924.9],
+  "yaw": 345,
+  "levels": [7, 8],
+  "respawn": 300,
+  "spawnArea": "spwn04tx"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "gatheac1",
+  "profession": "herbalism",
+  "at": [10789.4, 20209.8],
+  "nodes": ["sage", "burdock", "blackthorn"],
+  "filled": true
+}

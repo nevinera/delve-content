@@ -1,0 +1,9 @@
+{
+  "id": "mobt7ilo",
+  "creature": "stock/crow",
+  "at": [13771.4, null, 21741.3],
+  "yaw": 179,
+  "levels": [1, 2],
+  "respawn": 300,
+  "spawnArea": "spwnak5e"
+}

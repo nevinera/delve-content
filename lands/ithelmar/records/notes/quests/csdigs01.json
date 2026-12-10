@@ -1,0 +1,13 @@
+{
+  "name": "Kobolds at the diggings",
+  "summary": "Kobolds dig into the cliff foot beside the camp and come out at night for the loggers' lamps and tools.",
+  "objectives": "Kill 8 kobold diggers outside the diggings.",
+  "why": "Tarrant loses a lamp or an axe a night, and the quota won't wait for new ones.",
+  "level": "6",
+  "areas": ["the kobold diggings"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "glowdiggers",
+  "after": [],
+  "zone": "3e5710y9"
+}

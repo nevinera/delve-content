@@ -1,0 +1,9 @@
+{
+  "id": "mobsyft7",
+  "creature": "stock/wolf",
+  "at": [7555.8, null, 20826.8],
+  "yaw": 16,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwn3561"
+}

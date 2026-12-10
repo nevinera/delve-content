@@ -1,0 +1,13 @@
+{
+  "id": "spwnj0rc",
+  "area": "nhca002m",
+  "notes": "Spiders, rise northeast (camp 66set64w)",
+  "spawns": [
+    {
+      "density": 34.8,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [5, 6]
+    }
+  ]
+}

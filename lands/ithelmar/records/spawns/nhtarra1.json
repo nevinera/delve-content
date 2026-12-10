@@ -1,0 +1,11 @@
+{
+  "id": "nhtarra1",
+  "npc": "nhlogger",
+  "name": "Foreman Gus Tarrant",
+  "title": "Foreman",
+  "at": [14005.7, null, 18965.7],
+  "yaw": 315,
+  "levels": [12, 12],
+  "respawn": 300,
+  "dialogue": "nhtarra1"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwneu9g",
+  "area": "nhca002n",
+  "notes": "Crabs, north coast southeast 4 (camp 3y6uzykm)",
+  "spawns": [
+    {
+      "density": 43.6,
+      "respawn": 300,
+      "creature": "stock/sand-crab",
+      "levels": [8, 9]
+    }
+  ]
+}

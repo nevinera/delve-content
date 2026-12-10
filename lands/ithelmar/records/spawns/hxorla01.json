@@ -1,0 +1,15 @@
+{
+  "id": "hxorla01",
+  "npc": "nhfarmer",
+  "name": "Orla Cobb",
+  "title": "Hunter",
+  "trains": {
+    "profession": "skinning",
+    "upTo": "Journeyman"
+  },
+  "at": [10432, null, 21262],
+  "yaw": 120,
+  "levels": [7, 7],
+  "respawn": 300,
+  "dialogue": "hxorla01"
+}

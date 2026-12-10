@@ -1,0 +1,9 @@
+{
+  "id": "ngbell01",
+  "name": "Calf Bell",
+  "icon": "ringing-bell",
+  "quality": "common",
+  "itemLevel": 45,
+  "kind": "quest",
+  "description": "A small iron bell on a strap of hide, the kind hung on a calf so it can be found in the long grass. This one has been dragged a long way."
+}

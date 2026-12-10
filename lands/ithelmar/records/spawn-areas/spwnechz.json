@@ -1,0 +1,13 @@
+{
+  "id": "spwnechz",
+  "area": "nhca002u",
+  "notes": "Toads, lake's south shore northeast (camp 1rtem1z1)",
+  "spawns": [
+    {
+      "density": 27.4,
+      "respawn": 300,
+      "creature": "stock/giant-toad",
+      "levels": [6, 7]
+    }
+  ]
+}

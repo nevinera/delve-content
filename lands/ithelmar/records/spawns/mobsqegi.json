@@ -1,0 +1,9 @@
+{
+  "id": "mobsqegi",
+  "creature": "stock/stag",
+  "at": [11685.4, null, 20502.2],
+  "yaw": 111,
+  "levels": [4, 6],
+  "respawn": 300,
+  "spawnArea": "spwnesyj"
+}

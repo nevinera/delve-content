@@ -1,0 +1,12 @@
+{
+  "name": "What they saved",
+  "summary": "The burned-out halfling family's preserves.",
+  "objectives": "Bring back 6 jars of preserves the Burrages lost in the stream crossing.",
+  "why": "It's most of what they saved from the fire.",
+  "level": "15",
+  "areas": ["The south rise"],
+  "giver": "Tilly Burrage",
+  "handIn": "Tilly Burrage",
+  "after": [],
+  "zone": "s6b02igy"
+}

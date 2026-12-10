@@ -1,0 +1,12 @@
+{
+  "name": "A guard for the granary",
+  "summary": "Tennely Hall's granary is short of guards with the robbers about.",
+  "objectives": "Go north up the grain road to Tennely Hall and report to Captain Wystan Hale.",
+  "why": "Pike can't spare any of her own, so she sends anyone who can fight.",
+  "level": "8",
+  "areas": ["Brightford", "Tennely Hall"],
+  "giver": "Sergeant Ada Pike",
+  "handIn": "Captain Wystan Hale",
+  "after": ["bfrobber"],
+  "zone": "3e5710y9"
+}

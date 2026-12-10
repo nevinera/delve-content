@@ -1,0 +1,12 @@
+{
+  "name": "Refunds",
+  "summary": "Pratt's overcharges given back.",
+  "objectives": "Take the refunded tolls to 3 farmers Pratt overcharged.",
+  "why": "The new keeper paid back what the ledger says Pratt took.",
+  "level": "17",
+  "areas": ["Sowerby's fields"],
+  "giver": "Edda Rook",
+  "handIn": "Abel Crane",
+  "after": ["tbread01"],
+  "zone": "s6b02igy"
+}

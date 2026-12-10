@@ -1,0 +1,25 @@
+{
+  "id": "bftoads1",
+  "zone": "3e5710y9",
+  "hub": "e5uogbb6",
+  "name": "Toads in the Cress",
+  "level": 6,
+  "giver": "nhberti1",
+  "text": {
+    "offer": "I cut cress along the river, east of town, in the meadows past the farms. I sell it at the ford. An old soldier must do something. But toads have taken the beds. Great fat ones, big as dogs. Kill eight of them, and an old man will be in your debt.",
+    "summary": "Kill 8 giant toads in the river meadows east of town, past the farms.",
+    "waiting": "Eight toads. In the river meadows, east, past the farms.",
+    "done": "Eight. Then the cress will come back by spring. The old lord had a taste for it, you know. Took it with his eggs."
+  },
+  "objectives": [
+    {
+      "id": "toads",
+      "kill": "stock/giant-toad",
+      "count": 8,
+      "mapAreas": ["nhca001j", "nhca0018", "nhca0022"]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "thbook01",
+  "name": "Slade's Tally Book",
+  "icon": "open-book",
+  "quality": "common",
+  "itemLevel": 45,
+  "kind": "quest",
+  "description": "Slade's book: every wagon taken in a grey coat, every sack sold on, and to whom. Not one Greycoat is named in it."
+}

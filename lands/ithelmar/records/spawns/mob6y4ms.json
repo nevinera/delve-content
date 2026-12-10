@@ -1,0 +1,9 @@
+{
+  "id": "mob6y4ms",
+  "creature": "stock/wisp",
+  "at": [14827.1, null, 22777.5],
+  "yaw": 226,
+  "levels": [2, 3],
+  "respawn": 300,
+  "spawnArea": "spwnx7v6"
+}

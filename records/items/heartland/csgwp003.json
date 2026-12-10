@@ -1,0 +1,14 @@
+{
+  "id": "csgwp003",
+  "name": "Digger's Pick-knife",
+  "icon": "plain-dagger",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "dagger"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "nhfoxes1",
+  "zone": "3e5710y9",
+  "hub": "yrm6ylej",
+  "name": "Foxes at the Hens",
+  "level": 1,
+  "giver": "nhbranni",
+  "after": ["nhcometo"],
+  "text": {
+    "offer": "Foxes. Up from the west shore every night, after the hens. Lay brothers used to sit up with them. No lay brothers now. Go down the shore and kill six. Don't come back with feathers in your teeth.",
+    "summary": "Kill 6 foxes on the lakeshore west of the Abbey.",
+    "waiting": "Six. I'm counting the hens, sleeper.",
+    "done": "Six. Good. You'll do. I'll stop calling you sleeper. Probably."
+  },
+  "objectives": [
+    {
+      "id": "foxes",
+      "kill": "nhfox001",
+      "count": 6,
+      "mapAreas": ["nhca0001", "area8b6b", "areaym5k"]
+    }
+  ]
+}

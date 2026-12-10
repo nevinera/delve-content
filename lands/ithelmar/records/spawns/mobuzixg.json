@@ -1,0 +1,9 @@
+{
+  "id": "mobuzixg",
+  "creature": "stock/stag",
+  "at": [12963.3, null, 18308.6],
+  "yaw": 323,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrqm0"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mobi96wp",
+  "creature": "stock/cave-spider",
+  "at": [9765.9, null, 20696.4],
+  "yaw": 153,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnwdm6"
+}

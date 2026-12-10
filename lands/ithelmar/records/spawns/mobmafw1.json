@@ -1,0 +1,9 @@
+{
+  "id": "mobmafw1",
+  "creature": "stock/stag",
+  "at": [8840, null, 20572.9],
+  "yaw": 175,
+  "levels": [5, 6],
+  "respawn": 300,
+  "spawnArea": "spwnwdm6"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "wrgwp003",
+  "name": "Driftwood Staff",
+  "icon": "wizard-staff",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "staff",
+  "caster": true
+}

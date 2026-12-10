@@ -1,0 +1,9 @@
+{
+  "id": "mob25xej",
+  "creature": "stock/stag",
+  "at": [14496.8, null, 16457.9],
+  "yaw": 36,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrqm0"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "bfeel001",
+  "name": "Ford Eel",
+  "icon": "eel",
+  "quality": "common",
+  "itemLevel": 30,
+  "kind": "quest",
+  "description": "A long, slippery eel from the ford, still twisting.",
+  "stack": 20
+}

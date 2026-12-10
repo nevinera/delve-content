@@ -1,0 +1,50 @@
+{
+  "id": "ngwagon1",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhsigru1",
+  "name": "Ottar's Wagon",
+  "level": 9,
+  "after": ["thruts01"],
+  "text": {
+    "offer": "Ottar sells more grain north than any farm round here grows to sell. I've wondered all season. You've come from the saddle, you say. Ruts and sacks. Ask him to show you what's under the hides on his cart. He'll let you. He thinks everything's a joke.",
+    "summary": "Ask Ottar for a look under the hides on his handcart, in the yard of his trading hall.",
+    "waiting": "His yard, south of Hild's. The cart with the hides on it.",
+    "done": "Brightford's tithe mark. On sacks in Ottar's yard. So that's where they go. Go and ask him where he got them. He'll laugh. Make him stop laughing."
+  },
+  "objectives": [
+    {
+      "id": "cart",
+      "use": "obj9y4ix",
+      "time": 2,
+      "text": "Under the hides on Ottar's cart",
+      "doneText": "Ottar waves you on, laughing, and you lift the hides. Under them are sacks of grain, every one stamped with Brightford's tithe mark.",
+      "mapAreas": [
+        [
+          [7332, 18596],
+          [7323, 18617],
+          [7302, 18626],
+          [7281, 18617],
+          [7272, 18596],
+          [7281, 18575],
+          [7302, 18566],
+          [7323, 18575]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngwri001"
+      },
+      {
+        "item": "heartland/ngwri002"
+      },
+      {
+        "item": "heartland/ngwri003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

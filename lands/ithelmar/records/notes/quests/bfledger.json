@@ -1,0 +1,13 @@
+{
+  "name": "Varn's ledger",
+  "summary": "A tenth extra from every farm has to go somewhere.",
+  "objectives": "Take Varn's ledger from the tithe barn while he's at the inn.",
+  "why": "Odile wants to see where the extra went before Varn can explain it away. The ledger shows it loaded onto the grain wagons to Tennely Hall, by an order Varn never questioned.",
+  "level": "7",
+  "areas": ["the tithe barn"],
+  "giver": "Reeve Odile Marchbank",
+  "handIn": "Reeve Odile Marchbank",
+  "chain": "tithe",
+  "after": ["bfsouth1"],
+  "zone": "3e5710y9"
+}

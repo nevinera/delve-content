@@ -1,0 +1,9 @@
+{
+  "id": "mob4gvrs",
+  "creature": "stock/stag",
+  "at": [15078.4, null, 15982],
+  "yaw": 55,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrqm0"
+}

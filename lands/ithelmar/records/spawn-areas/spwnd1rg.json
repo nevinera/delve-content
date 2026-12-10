@@ -1,0 +1,19 @@
+{
+  "id": "spwnd1rg",
+  "area": "nhca0032",
+  "notes": "Drowned dead, Gull Head south shore (camp 9e3ws63x)",
+  "spawns": [
+    {
+      "density": 15.4,
+      "respawn": 300,
+      "creature": "stock/skeleton-warrior",
+      "levels": [5, 6]
+    },
+    {
+      "density": 10.3,
+      "respawn": 300,
+      "creature": "stock/skeleton-archer",
+      "levels": [5, 6]
+    }
+  ]
+}

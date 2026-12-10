@@ -1,0 +1,13 @@
+{
+  "id": "spwno1xv",
+  "area": "nhca001g",
+  "notes": "Spiders, rise north (camp 4sak4vjp)",
+  "spawns": [
+    {
+      "density": 29.9,
+      "respawn": 300,
+      "creature": "stock/cave-spider",
+      "levels": [5, 6]
+    }
+  ]
+}

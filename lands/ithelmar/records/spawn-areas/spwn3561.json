@@ -1,0 +1,13 @@
+{
+  "id": "spwn3561",
+  "area": "nhca001t",
+  "notes": "Wolves, coast pasture east 3 (camp k4k06brq)",
+  "spawns": [
+    {
+      "density": 37.9,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [6, 8]
+    }
+  ]
+}

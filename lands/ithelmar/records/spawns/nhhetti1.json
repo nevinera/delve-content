@@ -1,0 +1,10 @@
+{
+  "id": "nhhetti1",
+  "npc": "nhtownfk",
+  "name": "Hettie Croft",
+  "at": [8272, null, 23704],
+  "yaw": 300,
+  "levels": [8, 8],
+  "respawn": 300,
+  "dialogue": "nhhetti1"
+}

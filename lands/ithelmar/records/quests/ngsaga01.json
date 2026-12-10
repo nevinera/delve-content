@@ -1,0 +1,24 @@
+{
+  "id": "ngsaga01",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "giver": "nhsigru1",
+  "name": "A Verse for the Meadow",
+  "level": 9,
+  "after": ["ngbear01"],
+  "turnIn": "nharnbj1",
+  "text": {
+    "offer": "A promise the Nordish make is a song. If Arnbjorn sings that the meadow is shared, it's shared. The farmers come to Hild's to drink. They'll hear it. Go and tell him. The stones, the calves, the bear. All of it.",
+    "summary": "Tell Arnbjorn the skald, in Hild's alehouse, about the boundary stones, the calves and the hill bear.",
+    "waiting": "He's at Hild's. He's always at Hild's.",
+    "done": "Stones older than the farms, bells given back, and a bear that ate from both tables. Oh, that's a verse. That's three. The meadow's shared by the time the cups are empty, friend. And since you've earned an old song, I'll throw it in: the coast to the north-west, where the songs came from, where the sea stands up in cliffs. Go there one day. Not yet. One day."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "heartland/ngnec001"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "spwn0kgf",
+  "area": "nhca001k",
+  "notes": "Frogs by river meadows west (camp 0t6hvecy)",
+  "spawns": [
+    {
+      "density": 36.9,
+      "respawn": 300,
+      "creature": "stock/frog",
+      "levels": [5, 6]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Tallowtooth",
+  "summary": "The sneaks answer to a fat kobold who sits on the candles in the deepest burrow.",
+  "objectives": "Kill Tallowtooth in the deepest of the sneaks' burrows and bring back his glass lantern.",
+  "why": "Brannick says the sneaks won't stop while their chief has a hoard to grow. Take the lantern, so they've nothing to steal for.",
+  "level": "4",
+  "areas": ["the sneaks' burrows"],
+  "giver": "Keeper Brannick",
+  "handIn": "Keeper Brannick",
+  "chain": "glowdiggers",
+  "after": ["nhfoxes1"],
+  "zone": "3e5710y9"
+}

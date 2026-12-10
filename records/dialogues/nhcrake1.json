@@ -1,0 +1,53 @@
+{
+  "id": "nhcrake1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Hello, hello! Those boots, two silver. The buckle, three. You, I'd not sell, you'd only come back. What are you buying?",
+      "choices": [
+        {
+          "text": "Show me your wares.",
+          "do": "vendor"
+        },
+        {
+          "text": "What's the statue worth?",
+          "next": "statue"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "statue": {
+      "text": "Bronze? By the hundredweight? A small fortune, friend. The Council won't sell me the plaque, not yet. The head I've got my eye on. Sentiment's lovely. It doesn't eat.",
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
+    },
+    "plaque": {
+      "text": "Ah, the one who hung my plaque on the reeve's wall. No hard feelings. Mostly. I've still the statue's toes. Want them? For you, eight copper. Each.",
+      "choices": [
+        {
+          "text": "Show me your wares.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "plaque",
+      "when": {
+        "finished": ["bfplaque"]
+      }
+    }
+  ]
+}

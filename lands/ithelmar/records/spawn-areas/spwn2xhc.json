@@ -1,0 +1,13 @@
+{
+  "id": "spwn2xhc",
+  "area": "nhca001z",
+  "notes": "Wolves by western hills northwest (camp 9g1tee4b)",
+  "spawns": [
+    {
+      "density": 31,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [9, 10]
+    }
+  ]
+}

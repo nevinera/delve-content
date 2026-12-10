@@ -1,0 +1,13 @@
+{
+  "id": "spwn8t5c",
+  "area": "nhca001a",
+  "notes": "Crows by lake's north shore southwest (camp xb5pkal8)",
+  "spawns": [
+    {
+      "density": 31.2,
+      "respawn": 300,
+      "creature": "stock/crow",
+      "levels": [1, 3]
+    }
+  ]
+}

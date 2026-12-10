@@ -1,0 +1,14 @@
+{
+  "id": "bfgft003",
+  "name": "Riverstone Sabatons",
+  "icon": "boots",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "requiredLevel": 5,
+  "slot": "feet",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "chain"
+}

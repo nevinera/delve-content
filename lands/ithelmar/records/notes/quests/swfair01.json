@@ -1,0 +1,12 @@
+{
+  "name": "The fair",
+  "summary": "Wheat for the harvest fair.",
+  "objectives": "Bring 8 bundles of wheat for the harvest fair's bonfire.",
+  "why": "Nan Thorley builds the fair's bonfire every year, and this year there's nobody to cut for it.",
+  "level": "10",
+  "areas": ["Sowerby's fields"],
+  "giver": "Nan Thorley",
+  "handIn": "Nan Thorley",
+  "after": [],
+  "zone": "s6b02igy"
+}

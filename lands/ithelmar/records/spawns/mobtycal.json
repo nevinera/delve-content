@@ -1,0 +1,9 @@
+{
+  "id": "mobtycal",
+  "creature": "stock/wolf",
+  "at": [11981.5, null, 19590.6],
+  "yaw": 259,
+  "levels": [6, 8],
+  "respawn": 300,
+  "spawnArea": "spwn2oaa"
+}

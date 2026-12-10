@@ -1,0 +1,14 @@
+{
+  "id": "nhgwp003",
+  "name": "Sneak-gutter Knife",
+  "icon": "plain-dagger",
+  "quality": "uncommon",
+  "itemLevel": 20,
+  "requiredLevel": 3,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "dagger"
+}

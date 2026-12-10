@@ -1,0 +1,13 @@
+{
+  "id": "spwn04tx",
+  "area": "nhca001r",
+  "notes": "Hill wolves, knoll south (camp dus2ctqc)",
+  "spawns": [
+    {
+      "density": 30.7,
+      "respawn": 300,
+      "creature": "stock/wolf",
+      "levels": [7, 8]
+    }
+  ]
+}

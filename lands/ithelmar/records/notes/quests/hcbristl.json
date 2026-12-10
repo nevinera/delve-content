@@ -1,0 +1,12 @@
+{
+  "name": "Old Bristle",
+  "summary": "A big old boar leads the others down, and breaks the hedges to do it.",
+  "objectives": "Kill Old Bristle at the edge of the rise and bring back his tusks.",
+  "why": "The young boars follow him. With him gone they'll keep to the woods, and Tobin wants the tusks over the door.",
+  "level": "5",
+  "areas": ["the barley fields", "the rise"],
+  "giver": "Wenna Hallam",
+  "handIn": "Wenna Hallam",
+  "after": ["hcboars1"],
+  "zone": "3e5710y9"
+}
