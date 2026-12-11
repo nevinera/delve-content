@@ -35,7 +35,7 @@
   "objectPools": [
     {
       "id": "stone",
-      "type": "built:b0g8k16y",
+      "type": "stock-objects:b0g8k16y",
       "show": 1,
       "spots": [
         {

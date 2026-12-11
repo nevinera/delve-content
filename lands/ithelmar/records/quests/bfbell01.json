@@ -29,7 +29,7 @@
   "objectPools": [
     {
       "id": "carts",
-      "type": "built:broad009",
+      "type": "stock-objects:broad009",
       "show": 6,
       "spots": [
         {

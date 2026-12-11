@@ -29,7 +29,7 @@
   "objectPools": [
     {
       "id": "hedge",
-      "type": "built:bwood005",
+      "type": "stock-objects:bwood005",
       "show": 10,
       "spots": [
         {

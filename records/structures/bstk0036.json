@@ -2,8 +2,13 @@
   "id": "bstk0036",
   "version": 1,
   "name": "Family crypt",
-  "tags": ["crypt", "tomb", "graveyard", "small"],
-  "theme": "crypt",
+  "tags": [
+    "crypt",
+    "tomb",
+    "graveyard",
+    "small"
+  ],
+  "theme": "stock-structures:crypt",
   "ground": "ground",
   "floors": [
     {
@@ -13,43 +18,96 @@
       "pieces": [
         {
           "op": "add",
-          "rect": [-10, -28, 10, 0]
+          "rect": [
+            -10,
+            -28,
+            10,
+            0
+          ]
         }
       ],
       "lines": [
         {
-          "from": [-10, -28],
-          "to": [10, -28]
+          "from": [
+            -10,
+            -28
+          ],
+          "to": [
+            10,
+            -28
+          ]
         },
         {
-          "from": [10, -28],
-          "to": [10, 0]
+          "from": [
+            10,
+            -28
+          ],
+          "to": [
+            10,
+            0
+          ]
         },
         {
-          "from": [10, 0],
-          "to": [-10, 0]
+          "from": [
+            10,
+            0
+          ],
+          "to": [
+            -10,
+            0
+          ]
         },
         {
-          "from": [-10, 0],
-          "to": [-10, -28]
+          "from": [
+            -10,
+            0
+          ],
+          "to": [
+            -10,
+            -28
+          ]
         }
       ],
       "areas": [
         [
-          [-10, -28],
-          [10, -28],
-          [10, 0],
-          [-10, 0]
+          [
+            -10,
+            -28
+          ],
+          [
+            10,
+            -28
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            -10,
+            0
+          ]
         ]
       ],
       "walls": [
         {
-          "from": [-10, -28],
-          "to": [10, -28]
+          "from": [
+            -10,
+            -28
+          ],
+          "to": [
+            10,
+            -28
+          ]
         },
         {
-          "from": [10, -28],
-          "to": [10, 0],
+          "from": [
+            10,
+            -28
+          ],
+          "to": [
+            10,
+            0
+          ],
           "openings": [
             {
               "kind": "slit",
@@ -68,8 +126,14 @@
           ]
         },
         {
-          "from": [10, 0],
-          "to": [-10, 0],
+          "from": [
+            10,
+            0
+          ],
+          "to": [
+            -10,
+            0
+          ],
           "openings": [
             {
               "kind": "doorway",
@@ -80,8 +144,14 @@
           ]
         },
         {
-          "from": [-10, 0],
-          "to": [-10, -28],
+          "from": [
+            -10,
+            0
+          ],
+          "to": [
+            -10,
+            -28
+          ],
           "openings": [
             {
               "kind": "slit",
@@ -102,32 +172,50 @@
       ],
       "objects": [
         {
-          "type": "built:b0g4ukku",
-          "at": [0, -21],
+          "type": "stock-objects:b0g4ukku",
+          "at": [
+            0,
+            -21
+          ],
           "yaw": 0,
           "scale": 1,
           "footprint": {
-            "rect": [4.8, 8.4]
+            "rect": [
+              4.8,
+              8.4
+            ]
           },
           "height": 3.7
         },
         {
-          "type": "built:b0zqhliq",
-          "at": [-5.5, -11],
+          "type": "stock-objects:b0zqhliq",
+          "at": [
+            -5.5,
+            -11
+          ],
           "yaw": 0,
           "scale": 1,
           "footprint": {
-            "rect": [3.45, 8.05]
+            "rect": [
+              3.45,
+              8.05
+            ]
           },
           "height": 3.8
         },
         {
-          "type": "built:b0zqhliq",
-          "at": [5.5, -11],
+          "type": "stock-objects:b0zqhliq",
+          "at": [
+            5.5,
+            -11
+          ],
           "yaw": 0,
           "scale": 1,
           "footprint": {
-            "rect": [3.45, 8.05]
+            "rect": [
+              3.45,
+              8.05
+            ]
           },
           "height": 3.8
         }
@@ -135,31 +223,49 @@
       "doors": [
         {
           "type": "door",
-          "at": [6, -1.1],
+          "at": [
+            6,
+            -1.1
+          ],
           "up": 0,
           "yaw": 0,
           "scale": 1,
           "footprint": {
-            "rect": [6, 0.2]
+            "rect": [
+              6,
+              0.2
+            ]
           },
           "height": 9,
-          "opening": [2, 0]
+          "opening": [
+            2,
+            0
+          ]
         }
       ],
       "lights": [
         {
           "kind": "candle",
-          "at": [0, -23],
+          "at": [
+            0,
+            -23
+          ],
           "up": 3
         },
         {
           "kind": "candle",
-          "at": [0, -14],
+          "at": [
+            0,
+            -14
+          ],
           "up": 3
         },
         {
           "kind": "candle",
-          "at": [0, -5],
+          "at": [
+            0,
+            -5
+          ],
           "up": 3
         }
       ]
@@ -168,10 +274,22 @@
   "roofs": [
     {
       "outline": [
-        [-10, -28],
-        [10, -28],
-        [10, 0],
-        [-10, 0]
+        [
+          -10,
+          -28
+        ],
+        [
+          10,
+          -28
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          -10,
+          0
+        ]
       ],
       "y": 12,
       "style": "gable",

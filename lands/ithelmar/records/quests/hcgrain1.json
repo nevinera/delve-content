@@ -30,7 +30,7 @@
   "objectPools": [
     {
       "id": "gap",
-      "type": "built:b1f0d7lo",
+      "type": "stock-objects:b1f0d7lo",
       "spots": [
         {
           "at": [10633, 21340],

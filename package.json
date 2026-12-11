@@ -4,5 +4,41 @@
   "name": "Emberwake",
   "version": "0.1.0",
   "format": 1,
-  "dependencies": []
+  "dependencies": [
+    {
+      "slug": "stock-biomes",
+      "version": "0.1.0",
+      "hash": "263670755e3907fb8ac4ab5aa73ced41cc85f7443d7a801d3410a63317928ca8"
+    },
+    {
+      "slug": "stock-models",
+      "version": "0.3.1",
+      "hash": "17b697b21a25ef6039b338dcdd40f66b76030268e9282a6dcf50a919c8802266"
+    },
+    {
+      "slug": "stock-music",
+      "version": "0.2.1",
+      "hash": "d7561821c2230181eb6e8716b86ad282841a322de43e82f740c78d06ca13a11f"
+    },
+    {
+      "slug": "stock-objects",
+      "version": "0.2.1",
+      "hash": "1e306dbd40bd2a43c6b9ba02e999c4514e4e2505f2636fd981bb54d9cf06db98"
+    },
+    {
+      "slug": "stock-sounds",
+      "version": "0.1.1",
+      "hash": "9a18174222332b2049c40c12fb480b25601efad4eecd8f3979e290d9798b65dc"
+    },
+    {
+      "slug": "stock-structures",
+      "version": "0.1.2",
+      "hash": "a48200561ad9e1d26e75d8272bdef8f3921bbb61a763139f0d79475a4f71bfd6"
+    },
+    {
+      "slug": "stock-trees",
+      "version": "0.2.1",
+      "hash": "bfe133c754a9245c035dcf6156adae7914a650ed94119e2964b8c0acad6a6bea"
+    }
+  ]
 }

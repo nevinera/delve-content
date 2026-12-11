@@ -33,7 +33,7 @@
   "objectPools": [
     {
       "id": "nests",
-      "type": "built:bwood013",
+      "type": "stock-objects:bwood013",
       "show": 5,
       "spots": [
         {
