@@ -1,5 +1,6 @@
 {
   "slug": "the-sea-cave",
   "hewn": false,
-  "box": [6240, 16, 22004, 6736, 60, 22440]
+  "box": [6240, 16, 22004, 6736, 60, 22440],
+  "theme": "stock-grounds:jagged"
 }

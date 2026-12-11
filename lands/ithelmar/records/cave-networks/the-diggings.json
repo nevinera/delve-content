@@ -1,5 +1,6 @@
 {
   "slug": "the-diggings",
   "hewn": false,
-  "box": [15000, 120, 18884, 15652, 180, 19268]
+  "box": [15000, 120, 18884, 15652, 180, 19268],
+  "theme": "stock-grounds:jagged"
 }
